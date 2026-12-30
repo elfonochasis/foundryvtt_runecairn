@@ -32,7 +32,7 @@ Hooks.once("init", () => {
   ajuste("autoDano", { type: Boolean, default: true });
   ajuste("idiomas", { scope: "client", type: Boolean, default: false, onChange: () => ui.compendium?.render() });
   ajuste("descenso", { config: false, type: Object, default: { lugar: "", registro: [] }, onChange: refrescarMesa });
-  return foundry.applications.handlebars.loadTemplates(["parte-estados", "parte-mandos"].map(n => `${C.RUTA}/templates/${n}.hbs`));
+  return foundry.applications.handlebars.loadTemplates(["parte-estados", "parte-mandos", "parte-celda"].map(n => `${C.RUTA}/templates/${n}.hbs`));
 });
 
 Hooks.on("renderChatMessageHTML", prepararMensaje);

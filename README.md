@@ -23,7 +23,7 @@ Cada commit en `main` publica una versión nueva y Foundry avisa de la actualiza
 ## La hoja
 
 - **Clic** tira al momento; **Mayús+clic** abre las opciones (ventaja, desventaja, ignorar la Defensa).
-- **El túmulo** enseña los huecos del inventario. Clic en un hueco libre añade Fatiga y clic en una piedra agrietada la quita.
+- **La vitrina** enseña los huecos del inventario. Clic en un hueco libre añade Fatiga y clic en una estela al rojo la quita. Las piezas pequeñas, que no ocupan hueco, van debajo.
 - **Equipar** aplica las reglas: un objeto clave, una armadura de cada tipo, dos anillos, y avisa si no cumples el requisito. Las habilidades salen solas de lo que llevas.
 - La Resiliencia admite `-3` o `+2`.
 - **Arrastra** armas, conjuros y objetos a la barra de macros.
@@ -92,7 +92,7 @@ Install it from **Setup → Game Systems → Install System** with this manifest
 https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json
 ```
 
-It covers guided creation, attacks with resistances and dire strikes, reactions from the chat card, critical damage and omens, Fatigue as stones in your cairn, bonfires, souls and death, spells, relics and rings, the 110 creatures of the Bestiary, the delve generator and the rune oracle. **Click** rolls at once; **Shift+click** opens the options.
+It covers guided creation, attacks with resistances and dire strikes, reactions from the chat card, critical damage and omens, Fatigue that fills your inventory slots, bonfires, souls and death, spells, relics and rings, the 110 creatures of the Bestiary, the delve generator and the rune oracle. **Click** rolls at once; **Shift+click** opens the options.
 
 ![English sheet](docs/capturas/sheet-en.jpg)
 

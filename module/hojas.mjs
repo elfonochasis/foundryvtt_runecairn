@@ -2,7 +2,6 @@ import * as C from "./config.mjs";
 import * as T from "./tiradas.mjs";
 import * as A from "./acciones.mjs";
 import { confirma, esc } from "./cartas.mjs";
-import { tumulo } from "./dibujos.mjs";
 import { Creacion, ponerClase } from "./creacion.mjs";
 const { ID, RUTA, t } = C;
 const { HandlebarsApplicationMixin } = foundry.applications.api, { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
@@ -16,6 +15,12 @@ function elegirImagen() {
 }
 /** Los formularios devuelven las listas como {0: …}; se rehacen sobre la lista guardada. */
 function aLista(v, base) { return base.map((x, i) => (v[i] === undefined ? x : typeof x === "object" ? { ...x, ...v[i] } : v[i])); }
+
+/** Los desplegables abiertos siguen abiertos cuando la hoja se repinta. */
+function recordarAbiertos(hoja) {
+  hoja._abiertos ??= new Set();
+  hoja.element.querySelectorAll("details").forEach((d, i) => { d.open = hoja._abiertos.has(i); d.addEventListener("toggle", () => hoja._abiertos[d.open ? "add" : "delete"](i)); });
+}
 
 class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
   static DEFAULT_OPTIONS = {
@@ -40,7 +45,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
     });
   }
   async _onRender(ctx, o) {
-    await super._onRender(ctx, o);
+    await super._onRender(ctx, o); recordarAbiertos(this);
     this.element.querySelectorAll("[data-item-id][draggable='true']").forEach(el => el.addEventListener("dragstart", ev => { const i = this.item(el); if (i) ev.dataTransfer.setData("text/plain", JSON.stringify(i.toDragData())); }));
     // Las cantidades y cargas de la lista se editan sin abrir el objeto.
     this.element.querySelectorAll("[data-campo]").forEach(el => el.addEventListener("change", ev => { ev.stopPropagation(); return this.item(el)?.update({ [el.dataset.campo]: Math.max(0, Math.trunc(Number(el.value) || 0)) }); }));
@@ -72,20 +77,20 @@ export class HojaAventurero extends HojaBase {
 
   async _prepareContext(o) {
     const ctx = await super._prepareContext(o), a = this.actor, s = a.system, orden = l => l.sort((x, y) => x.sort - y.sort), de = (...tipos) => orden(a.items.filter(i => tipos.includes(i.type)));
-    const ver = i => ({ id: i.id, name: i.name, img: i.img, s: i.system, tipo: i.type, puesto: i.system.equipped, equipable: i.type !== "gear" ? "equipped" in i.system : i.system.key || !!i.system.casts || i.system.skills.length > 0, huecos: i.huecos, noCumple: !i.cumple, usable: !!i.system.use || i.type === "relic", cargas: i.system.charges, varios: (i.system.small && !i.system.key && "use" in i.system) || i.system.quantity !== 1, notas: [i.system.key && t("Cualidad.key"), i.system.bulky && t("Cualidad.bulky"), i.system.small && t("Cualidad.small"), i.system.scroll && t("Cualidad.scroll"), i.system.def ? t("Hoja.masDef", { n: i.system.def }) : "", i.system.holds ? t("Hoja.masHuecos", { n: i.system.holds }) : ""].filter(Boolean).join(", ") });
-    const piedras = []; for (const i of [...de("weapon"), ...de("armour"), ...de("gear", "relic", "ring"), ...de("spell")]) for (let n = 0; n < i.huecos; n++) piedras.push({ tipo: "objeto", nombre: i.name, id: i.id, img: i.img });
-    for (let n = 0; n < s.fatigue; n++) piedras.push({ tipo: "fatiga", nombre: t("Hoja.fatigue") }); for (let n = 0; n < s.toxic; n++) piedras.push({ tipo: "toxina", nombre: t("Estado.toxic") });
-    while (piedras.length < s.inv.max) piedras.push({ tipo: "libre", nombre: t("Hoja.libre") });
-    const habilidad = h => { const x = { ...h, ...T.habilidad(h.k) }; return { k: h.k, n: t(`Hab.${h.k}.n`), d: t(`Hab.${h.k}.d`), de: h.item?.name ?? "", fatiga: !!x.fatiga, reaccion: !!x.reaccion, salv: x.salv ? t(`Car.${x.salv}`) : "" }; };
-    const lamina = C.LAMINAS[s.role !== "adventurer" && !s.clase ? s.role : s.clase];
-    const todas = a.habilidades.map(habilidad), rasgos = C.RASGOS.map(k => ({ k, label: t(`Rasgo.${k}`), v: s.traits[k] }));
+    const ver = i => ({ id: i.id, name: i.name, img: i.img, ancha: C.ancha(i.img), s: i.system, tipo: i.type, puesto: i.system.equipped, equipable: i.type !== "gear" ? "equipped" in i.system : i.system.key || !!i.system.casts || i.system.skills.length > 0, huecos: i.huecos, noCumple: !i.cumple, usable: !!i.system.use || i.type === "relic", cargas: i.system.charges, varios: (i.system.small && !i.system.key && "use" in i.system) || i.system.quantity !== 1, notas: [i.system.key && t("Cualidad.key"), i.system.bulky && t("Cualidad.bulky"), i.system.small && t("Cualidad.small"), i.system.scroll && t("Cualidad.scroll"), i.system.def ? t("Hoja.masDef", { n: i.system.def }) : "", i.system.holds ? t("Hoja.masHuecos", { n: i.system.holds }) : ""].filter(Boolean).join(", ") });
+    // La vitrina: una celda por objeto (doble si es voluminoso), después la Fatiga y la toxina, y al final los huecos libres.
+    const todo = [...de("weapon"), ...de("armour"), ...de("gear", "relic", "ring"), ...de("spell")], sinHueco = todo.filter(i => !i.huecos).map(ver), vitrina = todo.filter(i => i.huecos).map(i => ({ ...ver(i), objeto: true, doble: i.huecos > 1 }));
+    for (let n = 0; n < s.fatigue; n++) vitrina.push({ fatiga: true, img: C.pieza(`parte-fatiga-${n % 2 + 1}`) }); for (let n = 0; n < s.toxic; n++) vitrina.push({ toxina: true, img: C.pieza("parte-fatiga-1") });
+    for (let n = s.inv.usados; n < s.inv.max; n++) vitrina.push({ libre: true });
+    const habilidad = h => { const x = { ...h, ...T.habilidad(h.k) }; return { k: h.k, id: h.item?.id ?? "", n: t(`Hab.${h.k}.n`), d: t(`Hab.${h.k}.d`), de: h.item?.name ?? "", fatiga: !!x.fatiga, reaccion: !!x.reaccion, salv: x.salv ? t(`Car.${x.salv}`) : "" }; };
+    const todas = a.habilidades.map(habilidad), activas = todas.filter(h => !h.reaccion), armas = new Set(de("weapon").map(i => i.id)), rasgos = C.RASGOS.map(k => ({ k, label: t(`Rasgo.${k}`), v: s.traits[k] }));
     return Object.assign(ctx, {
-      lamina: `${RUTA}/assets/${lamina}.webp`, encuadre: C.ENCUADRE[lamina], runas: C.enRunas(a.name), clase: s.clase ? t(`Clase.${s.clase}`) : "", papel: s.role !== "adventurer" ? t(`Papel.${s.role}`) : "",
+      clase: s.clase ? t(`Clase.${s.clase}`) : "", papel: s.role !== "adventurer" ? t(`Papel.${s.role}`) : "",
       sinCrear: !s.clase && !a.items.size, rasgos, frase: rasgos.map(r => r.v).filter(Boolean).join(", "), clases: mapa(Object.keys(C.CLASES), "Clase", "—"), papeles: mapa(C.ROLES, "Papel"),
       muerto: a.statuses.has("dead"), llamas: Array.from({ length: Math.max(s.vigour.max, s.vigour.value) }, (_, i) => ({ n: i + 1, viva: i < s.vigour.value })), tragos: Array.from({ length: Math.max(s.mead.max, s.mead.value) }, (_, i) => i < s.mead.value),
-      resPct: s.res.max ? Math.round(100 * Math.min(1, s.res.value / s.res.max)) : 0, armas: de("weapon").map(i => ({ ...ver(i), dado: i.system.dmg.replace(/^1d/, "d"), ventaja: i.system.dual || i.system.bulky, alcance: i.system.range })), conjuros: de("spell").map(i => ({ ...ver(i), dado: i.system.dmg.replace(/^1d/, "d"), forma: t(i.system.scroll ? "Cualidad.scroll" : `Forma.${i.system.school}`) })),
-      activas: todas.filter(h => !h.reaccion), reacciones: [...["roll", "withdraw"].map(k => habilidad({ k })), ...todas.filter(h => h.reaccion)], objetos: de("armour", "gear", "relic", "ring").map(ver),
-      tumulo: tumulo(piedras, t("Hoja.tumulo", { n: s.inv.usados, m: s.inv.max })), sobra: s.inv.usados - s.inv.max > 0 ? s.inv.usados - s.inv.max : 0, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3
+      resPct: s.res.max ? Math.round(100 * Math.min(1, s.res.value / s.res.max)) : 0, armas: de("weapon").map(i => ({ ...ver(i), habs: activas.filter(h => h.id === i.id), dado: i.system.dmg.replace(/^1d/, "d"), ventaja: i.system.dual || i.system.bulky, alcance: i.system.range })), conjuros: de("spell").map(i => ({ ...ver(i), dado: i.system.dmg.replace(/^1d/, "d"), forma: t(i.system.scroll ? "Cualidad.scroll" : `Forma.${i.system.school}`) })),
+      activas: activas.filter(h => !armas.has(h.id)), reacciones: [...["roll", "withdraw"].map(k => habilidad({ k })), ...todas.filter(h => h.reaccion)],
+      vitrina, sinHueco, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3
     });
   }
   async _onRender(ctx, o) {
@@ -130,7 +135,7 @@ export class HojaMonstruo extends HojaBase {
   async _prepareContext(o) {
     const ctx = await super._prepareContext(o), a = this.actor, s = a.system, marca = (l, claves, p) => claves.map(k => ({ k, label: t(`${p}.${k}`), puesto: l.includes(k) })), nombres = l => l.map(k => t(`Defensa.${k}`).toLowerCase()).join(", ");
     return Object.assign(ctx, {
-      ilustracion: a.img.includes("/criaturas/"), tipos: s.types.map(k => ({ k, label: t(`TipoM.${k}`), texto: t(`TipoTexto.${k}`), img: C.icono(`tipom-${k}`) })), marcasTipo: marca(s.types, C.TIPOS, "TipoM"), movimiento: s.move ? t(`Mover.${s.move}`) : "", movimientos: mapa(["fly", "swim"], "Mover", "—"),
+      tipos: s.types.map(k => ({ k, label: t(`TipoM.${k}`), texto: t(`TipoTexto.${k}`), img: C.icono(`tipom-${k}`) })), marcasTipo: marca(s.types, C.TIPOS, "TipoM"), movimiento: s.move ? t(`Mover.${s.move}`) : "", movimientos: mapa(["fly", "swim"], "Mover", "—"),
       ataques: s.attacks.map((x, i) => ({ ...x, i, dado: x.dmg.replace(/^1d/, "d"), notas: [x.magic && t("Dano.magico"), x.element && t(`Defensa.${x.element}`), x.blast && t("Dano.explosivo"), x.dual && t("Cualidad.dual"), x.range].filter(Boolean).join(", ") })),
       lineas: s.lines.map((x, i) => ({ ...x, i, boton: x.save ? t("Tirada.salvacion", { c: t(`Car.${x.save}`) }) : "" })), defensas: [["immune", nombres(s.immune)], ["resist", nombres(s.resist)], ["weak", nombres(s.weak)]].filter(x => x[1]).map(([k, v]) => ({ label: t(`Monstruo.${k}`), v })),
       marcasDef: ["immune", "resist", "weak"].map(g => ({ g, label: t(`Monstruo.${g}`), l: marca(s[g], C.DEFENSAS, "Defensa") })), elementos: mapa(C.ELEMENTOS, "Defensa", "—"), salvaciones: mapa(C.CARACTERISTICAS, "Car", "—"), efectos: mapa(Object.keys(C.ESTADOS).filter(k => !C.ESTADOS[k].bueno), "Estado", "—"), criticas: { "": "—", always: t("Monstruo.siempre"), first: t("Monstruo.primera") },
@@ -144,8 +149,9 @@ async function tabla2d6(actor, grupo, tabla) {
 }
 
 export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
-  static DEFAULT_OPTIONS = { classes: [ID, "rc-hoja", "rc-objeto"], position: { width: 520, height: 620 }, window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false }, actions: { elegirImagen } };
+  static DEFAULT_OPTIONS = { classes: [ID, "rc-hoja", "rc-objeto"], position: { width: 560, height: 640 }, window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false }, actions: { elegirImagen } };
   static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [".rc-pagina"] } };
+  async _onRender(ctx, o) { await super._onRender(ctx, o); recordarAbiertos(this); }
   _processFormData(ev, form, datos) {
     const d = super._processFormData(ev, form, datos), s = d.system; if (!s) return d;
     for (const g of ["skills", "clears"]) if (s[g] && !Array.isArray(s[g])) s[g] = Object.keys(s[g]).filter(k => s[g][k]);
@@ -156,6 +162,8 @@ export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
     return Object.assign(ctx, {
       item: i, s, fuente: i._source.system, editable: this.isEditable, tipo: t(`Tipo.${i.type}`), es: { [i.type]: true }, descripcion: await enriquecer(i, s.description), casillas, huecos: i.huecos, elementos: mapa(C.ELEMENTOS, "Defensa", "—"), salvaciones: mapa(C.CARACTERISTICAS, "Car", "—"), clasesArmadura: mapa(C.ARMADURAS, "Armadura"), escuelas: mapa(["seer", "skald", "pyre"], "Forma"), focos: mapa(["seer", "skald", "pyre"], "Foco", "—"), usos: mapa(C.USOS.filter(Boolean), "Uso", "—"), efectos: mapa(Object.keys(C.ESTADOS).filter(k => C.ESTADOS[k].bueno), "Estado", "—"),
       habilidades: "skills" in s ? Object.keys(C.HABILIDADES).filter(k => !C.HABILIDADES[k].base).map(k => ({ k, label: t(`Hab.${k}.n`), d: t(`Hab.${k}.d`), v: s.skills.includes(k) })) : null, suyas: (s.skills ?? []).map(k => ({ n: t(`Hab.${k}.n`), d: t(`Hab.${k}.d`), dire: C.HABILIDADES[k].dire ? t(`Hab.${k}.dire`) : "" })),
+      datos: [s.dmg && [t("Hoja.dano"), s.dmg.replace(/^1d/, "d")], s.heal && [t("Hoja.cura"), s.heal], s.def ? [t("Hoja.def"), s.def] : null, s.range && [t("Hoja.alcance"), s.range], s.charges && [t("Hoja.cargas"), `${s.charges.value}/${s.charges.max}`], "huecos" in i && i.type !== "class" ? [t("Hoja.huecos"), i.huecos] : null].filter(Boolean).map(([k, v]) => ({ k, v })),
+      cualidades: [s.reqMin ? `${t(`Car.${s.reqAbility}`)} ${s.reqMin}` : "", s.element ? t(`Defensa.${s.element}`) : "", ...casillas.filter(c => c.v && c.k !== "equipped").map(c => c.label)].filter(Boolean).join(", "), lamina: i.type === "class",
       claseTexto: i.type === "class" ? { car: t(`Car.${s.ability}`), equipo: s.gear } : null
     });
   }

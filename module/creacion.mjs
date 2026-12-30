@@ -12,10 +12,12 @@ async function equipar(actor, claves) {
   const l = docs.map(d => { const o = d.toObject(); delete o._id; delete o.folder; if ("equipped" in o.system) o.system.equipped = true; return o; });
   return actor.createEmbeddedDocuments("Item", l);
 }
+/** La lámina de la clase como retrato, solo si el actor conserva una de las que trae el sistema. */
+const retrato = (a, clase) => (a.img?.startsWith(`${RUTA}/assets/arte/`) || a.img?.startsWith("icons/svg/") ? { img: `${RUTA}/assets/${C.LAMINAS[clase]}.webp`, "prototypeToken.texture.src": `${RUTA}/assets/fichas/clase-${clase}.webp` } : {});
 export async function ponerClase(actor, item) {
   const s = item.system;
   if (!await confirma(item.name, t("Creacion.clase", { c: esc(item.name) }))) return null;
-  await actor.update({ "system.clase": s.clase }); await equipar(actor, s.gear.map(g => g[0])); await actor.comprobarCarga(); return null;
+  await actor.update({ "system.clase": s.clase, ...retrato(actor, s.clase) }); await equipar(actor, s.gear.map(g => g[0])); await actor.comprobarCarga(); return null;
 }
 
 export class Creacion extends foundry.applications.api.HandlebarsApplicationMixin(foundry.applications.api.ApplicationV2) {
@@ -53,7 +55,7 @@ export class Creacion extends foundry.applications.api.HandlebarsApplicationMixi
     if (a.items.size && !await confirma(t("Creacion.titulo"), t("Creacion.sustituye"))) return;
     if (a.items.size) await a.deleteEmbeddedDocuments("Item", a.items.map(i => i.id));
     const res = e.vigour + e.vitality;
-    await a.update({ name: e.nombre, "prototypeToken.name": e.nombre, "system.clase": e.clase, "system.traits": { ...e.rasgos }, ...Object.fromEntries(C.CARACTERISTICAS.map((k, i) => [`system.${k}`, { value: e.car[i], max: e.car[i] }])), "system.vigour": { value: e.vigour, max: e.vigour }, "system.vitality": e.vitality, "system.res.value": res, "system.mead": { value: 2, max: 2 }, "system.fatigue": 0, "system.souls": 0 });
+    await a.update({ name: e.nombre, "prototypeToken.name": e.nombre, ...retrato(a, e.clase), "system.clase": e.clase, "system.traits": { ...e.rasgos }, ...Object.fromEntries(C.CARACTERISTICAS.map((k, i) => [`system.${k}`, { value: e.car[i], max: e.car[i] }])), "system.vigour": { value: e.vigour, max: e.vigour }, "system.vitality": e.vitality, "system.res.value": res, "system.mead": { value: 2, max: 2 }, "system.fatigue": 0, "system.souls": 0 });
     await equipar(a, c.system.gear.map(g => (g.includes(e.elige) ? e.elige : g[0])));
     await carta(a, { titulo: e.nombre, tono: "hoguera", cuerpo: `<p>${t("Creacion.hecho", { c: esc(c.name) })}</p><p class="rc-ayuda">${C.CARACTERISTICAS.map((k, i) => `${t(`Car.${k}`)} ${e.car[i]}`).join(", ")}. ${t("Hoja.res")} ${res}.</p>` });
     await this.close(); return a.sheet.render({ force: true });

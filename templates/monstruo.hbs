@@ -1,9 +1,9 @@
 <div class="rc-pagina {{#if muerto}}rc-muerto{{/if}}">
-  <header class="rc-bicho {{#if ilustracion}}rc-lamina{{/if}}">
-    <button type="button" class="rc-retrato" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
+  <header class="rc-bicho">
+    <button type="button" class="rc-lamina" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
     {{#if editable}}<button type="button" class="rc-lapiz {{#if edicion}}rc-si{{/if}}" data-action="editar" aria-pressed="{{edicion}}" aria-label="{{localize "RC.Hoja.editar"}}"><i class="fa-solid fa-feather" inert></i></button>{{/if}}
+    <div class="rc-titular"><input class="rc-nombre" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}><p class="rc-tipos">{{#each tipos}}<span data-tooltip="{{texto}}"><img src="{{img}}" alt="">{{label}}</span>{{/each}}</p></div>
   </header>
-  <div class="rc-titular"><input class="rc-nombre" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}><div class="rc-tipos">{{#each tipos}}<span data-tooltip="{{texto}}"><img src="{{img}}" alt="">{{label}}</span>{{/each}}</div></div>
   <section class="rc-bloque">
     <div class="rc-resnum"><label for="{{actor.id}}-res">{{localize "RC.Hoja.res"}}</label><input id="{{actor.id}}-res" type="number" name="system.res.value" value="{{s.res.value}}" min="0" {{#unless editable}}disabled{{/unless}}><span>/ {{s.res.max}}</span></div>
     <div class="rc-cifras">
@@ -15,7 +15,7 @@
   </section>
   <section>
     <ul class="rc-lista rc-ataques">
-      {{#each ataques}}<li>{{#if dado}}<button type="button" class="rc-tirar {{#if magic}}rc-magico{{/if}}" data-action="atacar" data-i="{{i}}" data-tooltip="{{localize "RC.Hoja.clicAtacar"}}"><b>{{#if (gt veces 1)}}{{veces}}×{{/if}}{{dado}}</b></button>{{else}}<span class="rc-tirar rc-quieto {{#if magic}}rc-magico{{/if}}"></span>{{/if}}<span class="rc-que"><strong>{{name}}</strong><small>{{notas}}</small></span></li>{{/each}}
+      {{#each ataques}}<li class="{{#if magic}}rc-magico{{/if}}">{{#if dado}}<button type="button" class="rc-dado" data-action="atacar" data-i="{{i}}" data-tooltip="{{localize "RC.Hoja.clicAtacar"}}">{{#if (gt veces 1)}}{{veces}}×{{/if}}{{dado}}</button>{{else}}<span class="rc-dado rc-quieto" aria-hidden="true">–</span>{{/if}}<span class="rc-que"><strong>{{name}}</strong><small>{{notas}}</small></span></li>{{/each}}
     </ul>
     {{#if defensas}}<dl class="rc-defensas">{{#each defensas}}<div><dt>{{label}}</dt><dd>{{v}}</dd></div>{{/each}}</dl>{{/if}}
     <div class="rc-lineas">{{#each lineas}}<div class="{{#if dire}}rc-atroz{{/if}}"><p>{{text}}</p>{{#if boton}}<button type="button" class="rc-boton rc-peq" data-action="pedir" data-i="{{i}}"><i class="fa-solid fa-dice-d20" inert></i>{{boton}}</button>{{/if}}</div>{{/each}}</div>

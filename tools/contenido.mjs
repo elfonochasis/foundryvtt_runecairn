@@ -14,15 +14,15 @@ const claveDe = o => `${{ spell: "spell:", class: "" }[o.type] ?? ""}${slug(o.n[
 const refs = Object.fromEntries([...ARMAS, ...ARMADURAS, ...EQUIPO, ...CONJUROS].map(o => [o.n[0], claveDe(o)]));
 const poseer = { default: 0 };
 
-const item = (o, i) => { const k = claveDe(o); return { _id: idDe(k), name: o.n[i], type: o.type, img: icono(k.replace(":", "-")), system: { ...o.s, description: parrafos(p(o.d, i)), ...(o.recharge !== undefined ? { recharge: p(o.recharge, i) || "" } : {}) }, effects: [], flags: { [ID]: { key: k } }, ownership: poseer }; };
-const clase = (o, i) => ({ _id: idDe(o.k), name: o.n[i], type: "class", img: icono(`clase-${o.k}`), system: { clase: o.k, ability: o.ability, gear: o.gear.map(g => g.map(x => refs[x])), description: parrafos(o.d[i]) }, effects: [], flags: { [ID]: { key: o.k } }, ownership: poseer });
+const item = (o, i) => { const k = claveDe(o); return { _id: idDe(k), name: o.n[i], type: o.type, img: C.pieza(k.replace(":", "-")), system: { ...o.s, description: parrafos(p(o.d, i)), ...(o.recharge !== undefined ? { recharge: p(o.recharge, i) || "" } : {}) }, effects: [], flags: { [ID]: { key: k } }, ownership: poseer }; };
+const clase = (o, i) => ({ _id: idDe(o.k), name: o.n[i], type: "class", img: `${C.RUTA}/assets/${C.LAMINAS[o.k]}.webp`, system: { clase: o.k, ability: o.ability, gear: o.gear.map(g => g.map(x => refs[x])), description: parrafos(o.d[i]) }, effects: [], flags: { [ID]: { key: o.k } }, ownership: poseer });
 
 const conArte = new Set(fs.readdirSync(new URL("../assets/criaturas/", import.meta.url)).map(f => f.replace(".webp", "")));
 export const claveMonstruo = m => slug(m.name[0].replace(/ \(.*/, ""));
 /** «Fire colossus» → «colossus-fire», el nombre de su lámina. */
 const lamina = m => { const k = claveMonstruo(m), q = k.split("-"), alt = [...q.slice(1), q[0]].join("-"); return [k, alt].find(x => conArte.has(x)); };
 function monstruo(m, i) {
-  const k = `monster:${claveMonstruo(m)}`, l = lamina(m), img = l ? `${C.RUTA}/assets/criaturas/${l}.webp` : icono(`mon-${claveMonstruo(m)}`), fic = l ? `${C.RUTA}/assets/fichas/${l}.webp` : img;
+  const k = `monster:${claveMonstruo(m)}`, l = lamina(m), img = `${C.RUTA}/assets/criaturas/${l}.webp`, fic = `${C.RUTA}/assets/fichas/${l}.webp`;
   const { line, ...defeat } = m.defeat, grande = m.types.includes("colossus") || m.types.includes("legendary") ? 3 : m.types.includes("jotunn") || m.types.includes("dragon") ? 2 : 1;
   return {
     _id: idDe(k), name: m.name[i], type: "monster", img, items: [], effects: [], flags: { [ID]: { key: k } }, ownership: poseer,
@@ -36,10 +36,10 @@ function monstruo(m, i) {
   };
 }
 function personaje(o, i) {
-  const k = `hero:${slug(o.n[0])}`, todos = [...ARMAS, ...ARMADURAS, ...EQUIPO, ...CONJUROS], res = o.vigour + o.vitality, img = icono(`clase-${o.clase}`);
+  const k = `hero:${slug(o.n[0])}`, todos = [...ARMAS, ...ARMADURAS, ...EQUIPO, ...CONJUROS], res = o.vigour + o.vitality, img = `${C.RUTA}/assets/${C.LAMINAS[o.clase]}.webp`;
   const items = o.gear.map(n => item(todos.find(x => x.n[0] === n), i)).map(d => ({ ...d, _id: idDe(`${k}/${d.flags[ID].key}`), system: { ...d.system, ...(["weapon", "armour"].includes(d.type) || d.system.key ? { equipped: true } : {}) } }));
   return {
-    _id: idDe(k), name: o.n[i], type: "adventurer", img, items, effects: [], flags: { [ID]: { key: k } }, ownership: poseer, prototypeToken: { name: o.n[i], actorLink: true, disposition: o.role === "fetch" ? -1 : 1, texture: { src: img }, sight: { enabled: true }, bar1: { attribute: "res" } },
+    _id: idDe(k), name: o.n[i], type: "adventurer", img, items, effects: [], flags: { [ID]: { key: k } }, ownership: poseer, prototypeToken: { name: o.n[i], actorLink: true, disposition: o.role === "fetch" ? -1 : 1, texture: { src: `${C.RUTA}/assets/fichas/clase-${o.clase}.webp` }, sight: { enabled: true }, bar1: { attribute: "res" } },
     system: { role: o.role, clase: o.clase, ...Object.fromEntries(C.CARACTERISTICAS.map((q, j) => [q, { value: o.c[j], max: o.c[j] }])), vigour: { value: o.vigour, max: o.vigour }, vitality: o.vitality, res: { value: res }, mead: { value: o.role === "fetch" ? 1 : 2, max: o.role === "fetch" ? 1 : 2 }, traits: Object.fromEntries(Object.entries(o.traits ?? {}).map(([q, n]) => [q, TB.RASGOS[q][n][i]])) }
   };
 }

@@ -11,7 +11,7 @@ export async function beber(a) {
   const f = Math.min(2, s.fatigue);
   await a.update({ "system.mead.value": s.mead.value - 1, "system.fatigue": s.fatigue - f });
   const r = await a.curar(10);
-  return carta(a, { titulo: t("Hoguera.bebe"), tono: "bien", img: C.icono("hidromiel"), cuerpo: `<p>${t("Hoguera.trago", { r, f })}</p>`, pie: t("Hoguera.quedan", { n: a.system.mead.value }) });
+  return carta(a, { titulo: t("Hoguera.bebe"), tono: "bien", img: C.pieza("parte-cuerno"), cuerpo: `<p>${t("Hoguera.trago", { r, f })}</p>`, pie: t("Hoguera.quedan", { n: a.system.mead.value }) });
 }
 
 /** Descanso en la hoguera. Devuelve lo perdido, rellena el cuerno y permite gastar almas y quemar un fardo. */
@@ -36,7 +36,7 @@ export async function descansar(a) {
   for (const e of C.SE_VAN) await a.estado(e, false);
   await a.update(cambios); await a.update({ "system.res.value": a.system.lleno ? 0 : a.system.res.max });
   const lista = [t("Hoguera.recupera"), ...Object.entries(suben).map(([k, n]) => `${t(k === "vitality" ? "Hoja.vitality" : `Car.${k}`)} +${n}`), v.fardo ? t("Hoguera.vigor") : ""].filter(Boolean);
-  return carta(a, { titulo: v.lugar.trim() || t("Hoguera.titulo"), tono: "hoguera", img: C.icono("hoguera"), cuerpo: `<ul>${lista.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="rc-ayuda">${t("Hoguera.vuelven")}</p>`, acciones: [["revivir", t("Hoguera.revivir"), "fa-skull", "dj"]] });
+  return carta(a, { titulo: v.lugar.trim() || t("Hoguera.titulo"), tono: "hoguera", img: C.pieza("parte-caldero"), cuerpo: `<ul>${lista.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="rc-ayuda">${t("Hoguera.vuelven")}</p>`, acciones: [["revivir", t("Hoguera.revivir"), "fa-skull", "dj"]] });
 }
 /** Devuelve a la vida a los enemigos caídos de la escena que renacen con la hoguera. */
 export async function revivir() {
@@ -78,12 +78,12 @@ export async function despertar(a) {
   for (const e of C.SE_VAN) await a.estado(e, false);
   await a.update({ "system.fatigue": 0, "system.toxic": 0, "system.temp": 0, "system.bleed": { dmg: 0, left: 0 }, "system.mead.value": s.mead.max, ...Object.fromEntries(C.CARACTERISTICAS.map(k => [`system.${k}.value`, fuente[k].max])) });
   await a.update({ "system.res.value": a.system.lleno ? 0 : a.system.res.max });
-  return carta(a, { titulo: t("Muerte.despierta"), tono: "hoguera", img: C.icono("hoguera"), cuerpo: `<p>${t("Muerte.despiertaTexto", { l: esc(s.bonfire || t("Hoguera.ultima")), n: vigor })}</p>${s.souls ? `<p>${t("Muerte.caen", { n: s.souls, l: esc(donde) })}</p>` : ""}${fuente.lost.souls ? `<p>${t("Muerte.perdidas", { n: fuente.lost.souls })}</p>` : ""}`, acciones: [["revivir", t("Hoguera.revivir"), "fa-skull", "dj"]] });
+  return carta(a, { titulo: t("Muerte.despierta"), tono: "hoguera", img: C.pieza("parte-caldero"), cuerpo: `<p>${t("Muerte.despiertaTexto", { l: esc(s.bonfire || t("Hoguera.ultima")), n: vigor })}</p>${s.souls ? `<p>${t("Muerte.caen", { n: s.souls, l: esc(donde) })}</p>` : ""}${fuente.lost.souls ? `<p>${t("Muerte.perdidas", { n: fuente.lost.souls })}</p>` : ""}`, acciones: [["revivir", t("Hoguera.revivir"), "fa-skull", "dj"]] });
 }
 export async function recuperarAlmas(a) {
   const { souls } = a.system.lost; if (!souls) return;
   await a.update({ "system.souls": a.system.souls + souls, "system.lost": { souls: 0, where: "" } });
-  return carta(a, { titulo: t("Muerte.recupera", { n: souls }), tono: "alma", img: C.icono("alma") });
+  return carta(a, { titulo: t("Muerte.recupera", { n: souls }), tono: "alma", img: C.pieza("parte-alma") });
 }
 export const morir = async a => { if (await confirma(t("Muerte.titulo"), t("Muerte.confirma", { n: esc(a.name) }))) return caer(a); };
 

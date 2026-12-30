@@ -1,0 +1,6 @@
+<li data-item-id="{{id}}" draggable="true" class="{{#if doble}}rc-doble{{/if}} {{#if equipable}}{{#unless puesto}}rc-guardado{{/unless}}{{/if}}">
+  {{#if usable}}<button type="button" class="rc-pieza" data-action="usar" aria-label="{{localize "RC.Boton.usar"}} {{name}}" data-tooltip="{{localize "RC.Boton.usar"}}"><img src="{{img}}" alt=""></button>{{else}}<button type="button" class="rc-pieza" data-action="abrir" tabindex="-1" aria-hidden="true"><img src="{{img}}" alt=""></button>{{/if}}
+  <button type="button" class="rc-que" data-action="abrir"><strong>{{name}}</strong>{{#if notas}}<small>{{notas}}</small>{{/if}}{{#if noCumple}}<small class="rc-mal">{{localize "RC.Hoja.noCumple"}}</small>{{/if}}</button>
+  {{#if cargas}}<input type="number" class="rc-n" data-campo="system.charges.value" value="{{cargas.value}}" min="0" aria-label="{{localize "RC.Hoja.cargas"}}">{{else if varios}}<input type="number" class="rc-n" data-campo="system.quantity" value="{{s.quantity}}" min="0" aria-label="{{localize "RC.Hoja.cantidad"}}">{{/if}}
+  {{> "systems/runecairn/templates/parte-mandos.hbs"}}
+</li>

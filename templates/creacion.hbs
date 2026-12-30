@@ -14,7 +14,7 @@
   </section>
   <section>
     <h2>{{localize "TYPES.Item.class"}}</h2>
-    <div class="rc-clases">{{#each clases}}<button type="button" data-action="clase" data-k="{{k}}" aria-pressed="{{sel}}" class="{{#if sel}}rc-si{{/if}}"><img class="rc-fondo" src="{{lamina}}" alt=""><strong>{{n}}</strong><small>{{car}}</small></button>{{/each}}</div>
+    <div class="rc-clases">{{#each clases}}<button type="button" data-action="clase" data-k="{{k}}" aria-pressed="{{sel}}" class="{{#if sel}}rc-si{{/if}}"><img src="{{lamina}}" alt=""><strong>{{n}}</strong><small>{{car}}</small></button>{{/each}}</div>
     {{#if clase}}<div class="rc-crea-clase"><div>{{{clase.texto}}}</div><ul>{{#each clase.equipo}}<li><img src="{{img}}" alt="">{{n}}</li>{{/each}}{{#if clase.opciones}}<li class="rc-elige"><span>{{localize "RC.Creacion.elige"}}</span>{{#each clase.opciones}}<button type="button" data-action="elige" data-k="{{k}}" aria-pressed="{{sel}}" class="{{#if sel}}rc-si{{/if}}"><img src="{{img}}" alt="">{{n}}</button>{{/each}}</li>{{/if}}</ul></div>{{/if}}
   </section>
   <button type="button" class="rc-boton rc-ancho rc-fuego" data-action="acabar" {{#unless listo}}disabled{{/unless}}><i class="fa-solid fa-fire" inert></i>{{localize "RC.Creacion.acabar"}}</button>

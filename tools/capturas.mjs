@@ -39,18 +39,18 @@ const hoja = async (a, ed) => { const h = new (a.type === "monster" ? B.HojaMons
 const H = "rc-hoja rc-aventurero", M = "rc-hoja rc-monstruo", retrato = n => `systems/runecairn/assets/${n}.webp`;
 const lind = new B.RCActor(de("adventurers", "hero:lind")); lind.dueno = jugador;
 await lind.update({ img: retrato("arte/escaldo"), "system.fatigue": 2, "system.res.value": 5, "system.souls": 2, "system.dex.value": 12, "system.bonfire": l === "es" ? "Hoguera de la ladera" : "Hillside bonfire", "system.vigour": { value: 3, max: 4 } });
-await foto("hoja", ventana(H, lind.name, await hoja(lind), 940, 1290), 940, 1290);
+await foto("hoja", ventana(H, lind.name, await hoja(lind), 940, 1640), 940, 1640);
 const bodil = new B.RCActor({ ...de("adventurers", "hero:bodil"), img: retrato("criaturas/viking") }); await bodil.update({ "system.role": "adventurer", "system.lost": { souls: 3, where: l === "es" ? "Túmulo de Hrafn" : "Hrafn’s cairn" }, "system.toxic": 1, "system.fatigue": 2, "system.res.value": 1, "system.mead.max": 2 }); await bodil.estado("poisoned"); await bodil.estado("toxic"); await bodil.estado("armoured");
-await foto("hoja-guerrera", ventana(H, bodil.name, await hoja(bodil), 940, 1100), 940, 1100);
-await foto("hoja-edicion", ventana(H, lind.name, await hoja(lind, true), 940, 1400), 940, 1400);
-await foto("hoja-estrecha", ventana(H, bodil.name, await hoja(bodil), 480, 1900), 480, 1900);
+await foto("hoja-guerrera", ventana(H, bodil.name, await hoja(bodil), 940, 1900), 940, 1900);
+await foto("hoja-edicion", ventana(H, lind.name, await hoja(lind, true), 940, 1800), 940, 1800);
+await foto("hoja-estrecha", ventana(H, bodil.name, await hoja(bodil), 480, 2600), 480, 2600);
 const m1 = new B.RCActor(de("monsters", "monster:swamp-seer")), m2 = new B.RCActor(de("monsters", "monster:troll")); await m2.update({ "system.res.value": 7 });
 await foto("monstruos", `<div style="display:flex;gap:14px">${ventana(M, m1.name, await hoja(m1), 620, 1060)}${ventana(M, m2.name, await hoja(m2), 620, 1060)}</div>`, 1254, 1060);
 await foto("monstruo-edicion", ventana(M, m2.name, await hoja(m2, true), 620, 1500), 620, 1500);
 const c = new B.Creacion(new B.RCActor({ name: "Þuríður", type: "adventurer" })); Object.assign(c.e, { car: [9, 14, 13, 8], vigour: 4, vitality: 3, clase: "seer", elige: "spell:seidr-spear", rasgos: Object.fromEntries(C.RASGOS.map((k, i) => [k, (l === "es" ? ["Recio", "Curtida", "Trenzado", "Afilado", "Ronca", "Cauto", "Vengativo"] : ["Rugged", "Weathered", "Braided", "Sharp", "Gravelly", "Cautious", "Vengeful"])[i]])) });
 await foto("creacion", ventana("rc-hoja rc-creacion", c.title, parte(pintar("templates/creacion.hbs", await c._prepareContext())), 820, 1230), 820, 1230);
-const obj = async (p, k) => ventana("rc-hoja rc-objeto", "", parte(pintar("templates/objeto.hbs", await new B.HojaObjeto(new B.RCItem(de(p, k)))._prepareContext({}))), 520, 700);
-await foto("objetos", `<div style="display:flex;gap:14px">${await obj("equipment", "bearded-axe")}${await obj("spells", "spell:fireball")}</div>`, 1054, 700);
+const obj = async (p, k) => ventana("rc-hoja rc-objeto", "", parte(pintar("templates/objeto.hbs", await new B.HojaObjeto(new B.RCItem(de(p, k)))._prepareContext({}))), 560, 640);
+await foto("objetos", `<div style="display:flex;gap:14px">${await obj("equipment", "bearded-axe")}${await obj("spells", "spell:fireball")}</div>`, 1134, 640);
 /* Chat */
 const tok = a => ({ actor: a, name: a.name }), caja = m => `<li class="chat-message rc-chat"><header class="message-header"><h4 class="message-sender" style="margin:0">${m.speaker.alias ?? ""}</h4></header><div class="message-content">${ver(B, m).innerHTML}</div></li>`, L = [];
 game.messages.clear(); const draugr = new B.RCActor(de("monsters", "monster:draugr")); game.user.targets = new Set([tok(draugr)]); sim.dados.push(6); await B.atacarCon(lind, lind.items.find(i => i.type === "weapon")); const golpe = ultima(); await B.encajar(golpe, 0);

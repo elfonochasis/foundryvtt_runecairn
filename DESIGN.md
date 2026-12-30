@@ -1,14 +1,17 @@
 # Diseño
 
-**Objeto:** una piedra rúnica junto a la hoguera. Arriba, la noche; debajo, el granito tallado y pintado de rojo, como se pintaban las piedras de verdad.
+**Objeto:** el ajuar de un túmulo, expuesto sobre negro. Lo que llevas está grabado a buril, como en un libro de antigüedades de 1889, la misma mano que las láminas del manual.
 
-- **Paleta:** noche `#15161a`, granito `#d2d5d1`, hueso `#f3f5f2`, rojo almagre `#a5170f`, oro `#f0b51c`, acero `#2f5276`. El oro es solo fuego e hidromiel; el rojo, talla, Fatiga y daño; el acero, magia, Defensa, almas y reacciones.
-- **Pieza protagonista:** el túmulo del inventario. Diez huecos son diez piedras en filas de 4, 3, 2 y 1. Lo que llevas son piedras grises con su icono, la Fatiga son piedras rojas agrietadas y los huecos libres, contornos. Lleno, la Resiliencia es 0.
-- **La sierpe** bajo la cabecera lleva el nombre tallado en futhark joven, las 16 runas del oráculo. Es adorno: no tiene efecto en el juego.
-- **Menhires** para las cuatro características, llamas para el Vigor, cuerno para el hidromiel. La hoguera es el botón de descansar y lo único que se mueve solo.
-- **Monstruos:** la página del Bestiario, con tinta sobre blanco, marco rojo y título en banda.
-- **Tipografía:** Bautasteinn, propia, de palos rectos, para nombres, títulos y cifras; Jost, por la Futura de los libros, para rótulos y botones; EB Garamond para leer; Noto Sans Runic para las runas.
-- **Bordes:** contornos irregulares de piedra. Sin sombras, sin esquinas redondas y sin degradados decorativos.
-- **Chat:** el dado es una piedra tallada. Rojo con cifra de oro, golpe atroz; tachado, el descartado; negro entero, muerte.
-- **Scroll vertical** único. Por debajo de 800 px las columnas bajan y por debajo de 560 px la cabecera se apila.
-- Letra mínima de 13 px. Ningún estado depende solo del color. Sin movimiento si el sistema pide reducirlo.
+- **Regla principal:** ninguna pieza dibujada por nosotros. Los objetos salen de *The Viking Age*; las criaturas, de Kim Diaz Holm, H. J. Ford y otros grabadores. Si falta una pieza, se busca en un libro antes de inventarla.
+- **Paleta:** negro `#121113`, vitrina `#1a181a`, línea `#3d393a`, hueso `#efe8d8`, ceniza `#b8b0a1`, brasa `#f0673a`, escarcha `#9cc0d8`. La brasa es lo que se tira, la Fatiga, el fuego y el peligro; la escarcha, magia, almas y efectos favorables. Nada más lleva color.
+- **Pieza protagonista:** las armas, tendidas de lado a lado de la hoja. Se pulsa el arma o su dado para atacar, y sus habilidades van en la misma línea.
+- **Inventario:** una vitrina de diez huecos. Lo voluminoso ocupa dos, la Fatiga son estelas al rojo y los huecos libres quedan vacíos.
+- **Retratos y láminas:** sin marco. Se deshacen en el negro por los cuatro lados y nunca los pisa el texto de los atributos.
+- **Formas de cada dato:** Defensa en el escudo, hidromiel en el cuerno, descansar en el caldero sobre brasas, Vigor en llamas pequeñas.
+- **Tipografía:** IM Fell Double Pica para todo, versalitas para rótulos, cursiva para lo secundario. El 1 es de EB Garamond, porque el de Fell parece una I. Noto Sans Runic para las runas.
+- **Bordes:** filetes de 1 px y rejilla compartida. Sin esquinas redondas, sin tarjetas sueltas, sin texturas en mosaico.
+- **Monstruos:** la lámina llena la cabecera y el nombre se apoya en su sombra.
+- **Chat:** el dado es la cifra, grande. Brasa, fallo o golpe atroz (este, además, subrayado); escarcha, éxito; pequeño y tachado, el descartado.
+- **Scroll vertical** único. Por debajo de 860 px la vitrina pasa a cuatro columnas; por debajo de 640 px la cabecera se apila.
+- Letra mínima de 15 px. Ningún estado depende solo del color. Sin transiciones si el sistema pide reducir el movimiento.
+- **Descartado:** los dibujos vectoriales propios (sierpe, cuerno, escudo, piedras), la fuente propia y la textura de granito: chocaban con los grabados.

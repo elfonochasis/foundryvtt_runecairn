@@ -2,7 +2,7 @@ import * as C from "./config.mjs";
 const { t } = C;
 
 export class RCItem extends Item {
-  static getDefaultArtwork(d) { return { img: C.icono(`tipo-${d?.type ?? "gear"}`) }; }
+  static getDefaultArtwork(d) { return { img: C.pieza({ weapon: "steel-sword", armour: "chain-mail", spell: "runic-focus", relic: "mischief-horn", ring: "iron-ring", class: "linden-wood-shield" }[d?.type] ?? "leather-rucksack") }; }
   /** Huecos que ocupa: 0 si es pequeño, 2 si es voluminoso y 1 en los demás casos. */
   get huecos() {
     const s = this.system;
@@ -13,7 +13,7 @@ export class RCItem extends Item {
 }
 
 export class RCActor extends Actor {
-  static getDefaultArtwork(d) { const img = C.icono(d?.type === "monster" ? "tipo-monster" : "tipo-adventurer"); return { img, texture: { src: img } }; }
+  static getDefaultArtwork(d) { const m = d?.type === "monster"; return { img: m ? C.pieza("parte-mascara") : `${C.RUTA}/assets/arte/nave.webp`, texture: { src: m ? C.pieza("parte-mascara") : `${C.RUTA}/assets/fichas/clase-.webp` } }; }
   async _preCreate(datos, o, u) {
     if (await super._preCreate(datos, o, u) === false) return false;
     if (this.type !== "adventurer") return;

@@ -21,7 +21,7 @@ const ACCIONES = {
   rabiaTira: (m, a) => A.acabarRabia(a), rabiaFalla: (m, a) => A.acabarRabia(a, true), revivir: () => A.revivir(),
   "adverso-wit": (m, a) => T.salvacion(a, "wit", { motivo: t("Magia.adversoMotivo") }), "adverso-spi": (m, a) => T.salvacion(a, "spi", { motivo: t("Magia.adversoMotivo") }),
   recibir(m) { const a = propio(); return a && A.recibir(a, m); },
-  async almas(m) { const a = propio(), n = m.flags[ID].almas; if (!a?.esAventurero || a.getFlag(ID, "almas")?.includes(m.id)) return; await a.update({ "system.souls": a.system.souls + n }); await a.setFlag(ID, "almas", [...(a.getFlag(ID, "almas") ?? []), m.id].slice(-20)); return carta(a, { titulo: t("Muerte.almas", { n }), tono: "alma", img: C.icono("alma") }); },
+  async almas(m) { const a = propio(), n = m.flags[ID].almas; if (!a?.esAventurero || a.getFlag(ID, "almas")?.includes(m.id)) return; await a.update({ "system.souls": a.system.souls + n }); await a.setFlag(ID, "almas", [...(a.getFlag(ID, "almas") ?? []), m.id].slice(-20)); return carta(a, { titulo: t("Muerte.almas", { n }), tono: "alma", img: C.pieza("parte-alma") }); },
   async tirar(m, a, b) { const r = await T.tirar(b.dataset.f); return carta(a, { titulo: m.flags[ID].ataque?.nombre ?? b.dataset.f, rolls: [r], cuerpo: `<p class="rc-cambio"><b>${r.total}</b></p>` }); },
   async deshacer(m) { const { uuid, ...antes } = m.flags[ID].deshacer, a = fromUuidSync(uuid); if (!a) return; await a.update(antes); await a.estado("dead", false); await m.setFlag(ID, "deshecho", true); ui.notifications.info(t("Aviso.deshecho", { n: a.name })); }
 };

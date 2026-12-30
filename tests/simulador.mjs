@@ -107,7 +107,7 @@ H.registerHelper({
   gt: (a, b) => a > b, checked: v => (v ? "checked" : ""), localize: (k, o) => new H.SafeString(game.i18n.format(k, o?.hash ?? {})),
   selectOptions: (o, { hash }) => new H.SafeString(Object.entries(o).map(([k, v]) => `<option value="${k}" ${String(k) === String(hash.selected) ? "selected" : ""}>${v}</option>`).join(""))
 });
-for (const p of ["parte-estados", "parte-mandos"]) H.registerPartial(`systems/runecairn/templates/${p}.hbs`, fs.readFileSync(`${raiz}templates/${p}.hbs`, "utf8"));
+for (const p of ["parte-estados", "parte-mandos", "parte-celda"]) H.registerPartial(`systems/runecairn/templates/${p}.hbs`, fs.readFileSync(`${raiz}templates/${p}.hbs`, "utf8"));
 const cache = new Map();
 export function pintar(ruta, datos) { if (!cache.has(ruta)) cache.set(ruta, H.compile(fs.readFileSync(raiz + ruta, "utf8"))); return cache.get(ruta)(datos, { allowProtoPropertiesByDefault: true, allowProtoMethodsByDefault: true }); }
 

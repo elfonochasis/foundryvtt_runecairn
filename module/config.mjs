@@ -2,6 +2,11 @@
 export const ID = "runecairn";
 export const RUTA = `systems/${ID}`;
 export const icono = n => `${RUTA}/assets/iconos/${n}.svg`;
+/** Grabados de The Viking Age recortados con tools/grabados.py. */
+export const pieza = n => `${RUTA}/assets/piezas/${n}.webp`;
+/** Las armas largas tienen además su versión tendida, que cruza la hoja. */
+const ANCHAS = ["ash-spear", "broad-axe", "cudgel", "grave-sword", "hand-axe", "hewing-spear", "hunting-knives", "seax", "steel-sword", "yew-staff", "spell-lightning-spear", "spell-seidr-spear", "spell-swaying-spear"];
+export const ancha = img => { const k = /\/piezas\/([\w-]+)\.webp$/.exec(img)?.[1]; return ANCHAS.includes(k) ? pieza(`ancha-${k}`) : ""; };
 export const t = (k, d) => (d ? game.i18n.format(`RC.${k}`, d) : game.i18n.localize(`RC.${k}`));
 export const slug = s => s.replace(/[ðÐ]/g, "d").replace(/[þÞ]/g, "th").replace(/[øØ]/g, "o").replace(/[æÆ]/g, "ae").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -9,8 +14,6 @@ export const CARACTERISTICAS = ["str", "dex", "wit", "spi"];
 export const CLASES = { warrior: "str", skald: "spi", scout: "dex", seer: "wit", berserkr: "str", pyre: "spi" };
 /** Lámina de cabecera de cada clase (assets/). */
 export const LAMINAS = { warrior: "arte/guerrero", skald: "arte/escaldo", scout: "arte/explorador", seer: "arte/vidente", berserkr: "criaturas/bearskin", pyre: "arte/piromante", ally: "arte/espada", fetch: "criaturas/cultist-hanged", "": "arte/nave" };
-/** Altura de los rostros en cada lámina, para encuadrarla en la cabecera apaisada. */
-export const ENCUADRE = { "arte/guerrero": 15, "arte/escaldo": 22, "arte/explorador": 9, "arte/vidente": 12, "criaturas/bearskin": 34, "arte/piromante": 24, "arte/espada": 14, "criaturas/cultist-hanged": 34, "arte/nave": 16 };
 export const TIPOS = ["humanoid", "beast", "colossus", "demon", "dragon", "horror", "jotunn", "ooze", "spirit", "undead", "legendary"];
 export const ELEMENTOS = ["fire", "ice", "lightning", "poison"];
 /** Lo que puede llevar una resistencia, debilidad o inmunidad. */

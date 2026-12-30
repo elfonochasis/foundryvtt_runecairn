@@ -5,7 +5,6 @@
 Uso: python3 tools/arte.py <Bestiary.pdf> <Wardensaga.pdf>
 """
 import io, pathlib, sys
-import numpy as np
 import pymupdf
 from PIL import Image, ImageDraw, ImageOps
 
@@ -45,19 +44,8 @@ def ficha(im, nombre):
     r.resize((256, 256), Image.LANCZOS).save(RAIZ / f"assets/fichas/{nombre}.webp", quality=84, method=6)
 
 
-def granito():
-    """Grano de granito que encaja consigo mismo por los cuatro lados, para que no se vea la junta."""
-    g, n = np.random.default_rng(1), 640
-    f = np.hypot(np.fft.fftfreq(n)[:, None], np.fft.fftfreq(n)[None, :]) * n; f[0, 0] = 1
-    capa = lambda e, corte: (lambda z: z / z.std())(np.fft.ifft2(np.fft.fft2(g.normal(size=(n, n))) * f ** -e * (f > corte)).real)
-    v = 212 + 3.2 * capa(1.3, 6) + 4.2 * capa(.35, 40); motas = capa(.8, 30)
-    v = np.where(motas > 2.5, v - 26, np.where(motas < -2.7, v + 20, v))
-    Image.fromarray(np.stack([v - 2, v + 1, v - 2], -1).clip(0, 255).astype("uint8")).save(RAIZ / "assets/arte/granito.webp", quality=70, method=6)
-
-
 def main(bestiario, wardensaga):
     (RAIZ / "assets/fichas").mkdir(exist_ok=True)
-    granito()
     b, w = pymupdf.open(bestiario), pymupdf.open(wardensaga)
     for pag, nombre in CRIATURAS.items():
         im = mayor(b, pag + 1).convert("RGBA")
