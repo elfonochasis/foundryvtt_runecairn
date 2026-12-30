@@ -1,0 +1,8154 @@
+[
+ {
+  "name": [
+   "Giant ant",
+   "Hormiga gigante"
+  ],
+  "pag": 6,
+  "icon": "ant",
+  "types": [
+   "horror"
+  ],
+  "res": 3,
+  "str": 10,
+  "dex": 12,
+  "wit": 3,
+  "spi": 6,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Horse-sized, omnivorous black ant, builds colonies deep underground.",
+     "Hormiga negra omnívora del tamaño de un caballo que construye colonias a gran profundidad."
+    ]
+   },
+   {
+    "text": [
+     "When hungry, consumes anything in its path.",
+     "Cuando tiene hambre, devora todo lo que encuentra a su paso."
+    ]
+   },
+   {
+    "text": [
+     "If other giant ants are nearby, Res increases to 10.",
+     "Si hay otras hormigas gigantes cerca, su Res sube a 10."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Auroch",
+   "Uro"
+  ],
+  "pag": 6,
+  "icon": "bull",
+  "types": [
+   "beast"
+  ],
+  "res": 6,
+  "str": 15,
+  "dex": 6,
+  "wit": 3,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Horns",
+     "Cuernos"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous horned cattle, shaggy with a white stripe in their fur.",
+     "Bóvido enorme y peludo, con cuernos y una franja blanca en el pelaje."
+    ]
+   },
+   {
+    "text": [
+     "Territorial, though docile if left alone.",
+     "Territorial, aunque dócil si se le deja en paz."
+    ]
+   },
+   {
+    "text": [
+     "Charge: Runs at double their speed to gore target, attacking with damage advantage.",
+     "Carga: corre al doble de su velocidad para cornear a su objetivo y ataca con ventaja al daño."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Bandit",
+   "Bandido"
+  ],
+  "pag": 6,
+  "icon": "robber",
+  "types": [
+   "humanoid"
+  ],
+  "res": 4,
+  "str": 8,
+  "dex": 13,
+  "wit": 12,
+  "spi": 9,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Seax",
+     "Seax"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Thief who values wealth over all else.",
+     "Ladrón que valora la riqueza por encima de todo."
+    ]
+   },
+   {
+    "text": [
+     "Uses disguises, stealth, & trickery to surprise victims.",
+     "Usa disfraces, sigilo y engaños para sorprender a sus víctimas."
+    ]
+   },
+   {
+    "text": [
+     "Flees combat following a successful critical damage save.",
+     "Huye del combate tras superar una tirada contra daño crítico."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Vampire bat",
+   "Murciélago vampiro"
+  ],
+  "pag": 6,
+  "icon": "bat",
+  "types": [
+   "horror"
+  ],
+  "res": 3,
+  "str": 6,
+  "dex": 14,
+  "wit": 3,
+  "spi": 6,
+  "speed": 25,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Furred flying nocturnal mammal, feeds on the blood of their victims.",
+     "Mamífero nocturno y peludo que vuela y se alimenta de la sangre de sus víctimas."
+    ]
+   },
+   {
+    "text": [
+     "Blind, unaffected by darkness or bright lights. Loud noises frightens (1 in 6 chance).",
+     "Ciego, no le afectan la oscuridad ni la luz intensa. Los ruidos fuertes lo asustan (1 de 6)."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: If the target has blood, recover full Str & Res.",
+     "Golpe atroz: si el objetivo tiene sangre, recupera toda su Fue y su Res."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Cave bear",
+   "Oso cavernario"
+  ],
+  "pag": 6,
+  "icon": "bear-face",
+  "types": [
+   "beast"
+  ],
+  "res": 8,
+  "str": 17,
+  "dex": 13,
+  "wit": 3,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d12",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Ferocious grey bear, as tall as a pine tree; often found sleeping in caves.",
+     "Oso gris feroz, alto como un pino; suele dormir en cuevas."
+    ]
+   },
+   {
+    "text": [
+     "Excellent trackers despite poor eyesight, relying on their keen sense of smell.",
+     "Rastreador excelente pese a su mala vista, gracias a su agudo olfato."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (bite): Crushes target in a bear hug for d6 Str damage.",
+     "Golpe atroz (mordisco): aplasta al objetivo en un abrazo de oso y causa d6 de daño a la Fue."
+    ],
+    "dire": true,
+    "attack": 1,
+    "dmg": "1d6 str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Bearskin",
+   "Piel de oso"
+  ],
+  "pag": 7,
+  "icon": "bear-head",
+  "types": [
+   "spirit"
+  ],
+  "res": 12,
+  "def": 2,
+  "str": 16,
+  "dex": 8,
+  "wit": 10,
+  "spi": 13,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous humanoid bear with sharp, inquisitive eyes; able to transform into a human, bear, & something in between.",
+     "Oso humanoide enorme, de ojos agudos y curiosos; puede transformarse en humano, en oso y en algo intermedio."
+    ]
+   },
+   {
+    "text": [
+     "Often live among normal bears, protecting them from hunters.",
+     "A menudo vive entre osos normales y los protege de los cazadores."
+    ]
+   },
+   {
+    "text": [
+     "Slow to anger & willing to parley with strangers.",
+     "Tarda en enfadarse y está dispuesto a hablar con extraños."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (bite): Envelops the target in a horrifying crush; Str save or be torn apart.",
+     "Golpe atroz (mordisco): envuelve al objetivo en un abrazo espantoso; tirada de Fue o lo despedaza."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Fire beetle",
+   "Escarabajo de fuego"
+  ],
+  "pag": 8,
+  "icon": "scarab-beetle",
+  "types": [
+   "horror"
+  ],
+  "res": 2,
+  "str": 4,
+  "dex": 12,
+  "wit": 3,
+  "spi": 6,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d4",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Dog-sized orange & red beetle commonly found deep underground or buried in thick brambles.",
+     "Escarabajo naranja y rojo del tamaño de un perro, común a gran profundidad o enterrado entre zarzas densas."
+    ]
+   },
+   {
+    "text": [
+     "Drawn to magical energy, distracted by seer spells. Resistant to fire; weak to ice.",
+     "Lo atrae la energía mágica y lo distraen los conjuros de vidente. Resistente al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "Abdomen secretes viscous orange slime, spontaneously combusts on contact (2 in 6 chance of d4 damage).",
+     "Su abdomen segrega una baba naranja viscosa que arde de forma espontánea al contacto (2 de 6 de causar d4 de daño)."
+    ]
+   }
+  ],
+  "resist": [
+   "fire"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wild boar",
+   "Jabalí"
+  ],
+  "pag": 8,
+  "icon": "boar",
+  "types": [
+   "beast"
+  ],
+  "res": 3,
+  "def": 1,
+  "str": 12,
+  "dex": 10,
+  "wit": 3,
+  "spi": 6,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Tusks",
+     "Colmillos"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Omnivorous wild boar dwells primarily in dense forests; not naturally aggressive, dangerous if disturbed.",
+     "Jabalí omnívoro que vive sobre todo en bosques densos; no es agresivo por naturaleza, pero sí peligroso si se le molesta."
+    ]
+   },
+   {
+    "text": [
+     "Gather in herds of 6-8.",
+     "Se reúne en piaras de 6 a 8."
+    ]
+   },
+   {
+    "text": [
+     "Dense musculature acts as natural armour.",
+     "Su densa musculatura hace de armadura natural."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Boarskin",
+   "Piel de jabalí"
+  ],
+  "pag": 8,
+  "icon": "boar-tusks",
+  "types": [
+   "spirit"
+  ],
+  "res": 7,
+  "def": 1,
+  "str": 13,
+  "dex": 10,
+  "wit": 6,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Tusks",
+     "Colmillos"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Squat, powerful humanoid form with a boar's head & ridged spine; able to transform into a human, boar, & something in between.",
+     "Humanoide achaparrado y fuerte, con cabeza de jabalí y lomo erizado; puede transformarse en humano, en jabalí y en algo intermedio."
+    ]
+   },
+   {
+    "text": [
+     "May be found leading a wild boar herd.",
+     "A veces lidera una piara de jabalíes."
+    ]
+   },
+   {
+    "text": [
+     "Quick to anger; when taking damage, 2 in 6 chance to enrage (+2 Def & damage advantage for 3 rounds).",
+     "Se enfada pronto; al recibir daño, 2 de 6 de enfurecerse (+2 Def y ventaja al daño durante 3 asaltos)."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Brigand",
+   "Salteador"
+  ],
+  "pag": 8,
+  "icon": "bandit",
+  "types": [
+   "humanoid"
+  ],
+  "res": 4,
+  "def": 1,
+  "str": 8,
+  "dex": 11,
+  "wit": 10,
+  "spi": 10,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Seax",
+     "Seax"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Short bow",
+     "Arco corto"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": true
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Outlaw & mercenary, raids settlements & ambushes travellers.",
+     "Forajido y mercenario que saquea asentamientos y embosca a viajeros."
+    ]
+   },
+   {
+    "text": [
+     "Travel in raiding parties of at least 8.",
+     "Viaja en partidas de al menos 8."
+    ]
+   },
+   {
+    "text": [
+     "For each party of brigands, there's a leader with chainmail (2 Def) & a bearded axe (d8).",
+     "Por cada partida de salteadores hay un líder con cota de malla (2 Def) y hacha barbada (d8)."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Raven bee",
+   "Abeja cuervo"
+  ],
+  "pag": 8,
+  "icon": "wasp-sting",
+  "types": [
+   "horror"
+  ],
+  "res": 4,
+  "str": 6,
+  "dex": 12,
+  "wit": 3,
+  "spi": 8,
+  "speed": 20,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Sting",
+     "Aguijón"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Hostile raven-sized black & gold bee.",
+     "Abeja negra y dorada, hostil y del tamaño de un cuervo."
+    ]
+   },
+   {
+    "text": [
+     "Raven bee honey mead is staggeringly strong & imparts a temporary d4 Str bonus (1 day).",
+     "El hidromiel de abeja cuervo es asombrosamente fuerte y da un bono temporal de d4 a la Fue (1 día)."
+    ]
+   },
+   {
+    "text": [
+     "Attack in swarms of 4 or more, with a 1 in 6 chance of including a warrior bee (Res of the swarm increases to 10).",
+     "Ataca en enjambres de 4 o más, con 1 de 6 de que haya una abeja guerrera (la Res del enjambre sube a 10)."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Brookdweller (nokken)",
+   "Morador del arroyo (nokken)"
+  ],
+  "pag": 9,
+  "icon": "mermaid",
+  "types": [
+   "spirit"
+  ],
+  "res": 10,
+  "str": 6,
+  "dex": 12,
+  "wit": 12,
+  "spi": 8,
+  "speed": 40,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Beckon",
+     "Llamada"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Ethereal being that dwells within lakes & rivers; appears as a beautiful young woman or powerful white horse with a luxurious mane.",
+     "Ser etéreo que vive en lagos y ríos; aparece como una joven hermosa o un poderoso caballo blanco de crines exuberantes."
+    ]
+   },
+   {
+    "text": [
+     "Seeks to lure & drown travellers; when in horse form, drags the unwary underwater if touched or mounted; speaking the creature's nature (nokken) frees the target.",
+     "Busca atraer y ahogar a los viajeros; con forma de caballo, arrastra bajo el agua a los incautos que lo tocan o lo montan; decir en voz alta la naturaleza de la criatura (nokken) libera al objetivo."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane damage.",
+     "Inmune al daño mundano."
+    ]
+   },
+   {
+    "text": [
+     "Beckon: Alluring song draws travellers into the water; Wit save to avoid the lure.",
+     "Llamada: un canto seductor atrae a los viajeros al agua; tirada de Ing para resistirse."
+    ],
+    "save": "wit"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Bull of the Stone (Griðungur)",
+   "Toro de la piedra (Griðungur)"
+  ],
+  "pag": 10,
+  "icon": "bull-horns",
+  "types": [
+   "legendary",
+   "spirit"
+  ],
+  "res": 26,
+  "def": 2,
+  "str": 22,
+  "dex": 12,
+  "wit": 10,
+  "spi": 12,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Gore",
+     "Cornada"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bellow",
+     "Bramido"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Unique, one of the four legendary guardians of the known world.",
+     "Único, uno de los cuatro guardianes legendarios del mundo conocido."
+    ]
+   },
+   {
+    "text": [
+     "Colossal bull the size of a mountain, with wicked curved horns & shaggy black fur; dwells under jagged mountains, emerging from the earth to repel invaders.",
+     "Toro colosal del tamaño de una montaña, de cuernos curvos y crueles y pelaje negro; vive bajo montañas escarpadas y sale de la tierra para rechazar a los invasores."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks, resistant to physical attacks.",
+     "Inmune a los ataques mundanos, resistente a los ataques físicos."
+    ]
+   },
+   {
+    "text": [
+     "Legendary: Critical damage saves made with advantage.",
+     "Legendario: hace con ventaja las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Gore: Sweeps entire armies aside with unrelenting curved horns.",
+     "Cornada: barre ejércitos enteros con sus implacables cuernos curvos."
+    ]
+   },
+   {
+    "text": [
+     "Bellow: Dreadful roar rends the earth, sending ground-shaking tremors throughout the area and swallowing those standing nearby; Dex save (disadvantage) to avoid.",
+     "Bramido: un rugido pavoroso desgarra la tierra, provoca temblores en toda la zona y se traga a quienes están cerca; tirada de Des (con desventaja) para evitarlo."
+    ],
+    "save": "dex",
+    "dis": true
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "always",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Sabre-tooth cat",
+   "Dientes de sable"
+  ],
+  "pag": 11,
+  "icon": "saber-toothed-cat-head",
+  "types": [
+   "beast"
+  ],
+  "res": 9,
+  "str": 15,
+  "dex": 15,
+  "wit": 6,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Bear-sized aggressive cat with foot-long fangs, found in high mountains.",
+     "Felino agresivo del tamaño de un oso, con colmillos de un palmo largo, que vive en las altas montañas."
+    ]
+   },
+   {
+    "text": [
+     "Hunts via scent over vast distances.",
+     "Caza por el olor a grandes distancias."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Fangs disembowel target, forcing a critical damage save.",
+     "Golpe atroz: los colmillos destripan al objetivo y lo obligan a hacer una tirada contra daño crítico."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Panther",
+   "Pantera"
+  ],
+  "pag": 11,
+  "icon": "hollow-cat",
+  "types": [
+   "beast"
+  ],
+  "res": 4,
+  "str": 12,
+  "dex": 14,
+  "wit": 4,
+  "spi": 12,
+  "speed": 50,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Dark-furred cat hunts in forests & plains.",
+     "Felino de pelaje oscuro que caza en bosques y llanuras."
+    ]
+   },
+   {
+    "text": [
+     "Strikes from the shadows; rolls against surprise are made at disadvantage.",
+     "Ataca desde las sombras; las tiradas contra la sorpresa se hacen con desventaja."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Spined catfish",
+   "Siluro espinoso"
+  ],
+  "pag": 11,
+  "icon": "angler-fish",
+  "types": [
+   "horror"
+  ],
+  "res": 8,
+  "str": 14,
+  "dex": 8,
+  "wit": 4,
+  "spi": 10,
+  "speed": 40,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Shimmering longship-sized pale fish with cruel spines; lurks in the mud of lakes & rivers.",
+     "Pez pálido y reluciente del tamaño de un drakkar, con espinas crueles; acecha en el lodo de lagos y ríos."
+    ]
+   },
+   {
+    "text": [
+     "Often swims in groups & serves water spirits such as brookdwellers & fallsdwellers.",
+     "A menudo nada en grupo y sirve a espíritus del agua como los moradores del arroyo y de la cascada."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Swallows target whole, Str next round to escape.",
+     "Golpe atroz: se traga entero al objetivo; tirada de Fue en el siguiente asalto para escapar."
+    ],
+    "dire": true,
+    "save": "str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Cave locust",
+   "Langosta de cueva"
+  ],
+  "pag": 11,
+  "icon": "insect-jaws",
+  "types": [
+   "beast"
+  ],
+  "res": 2,
+  "def": 1,
+  "str": 6,
+  "dex": 12,
+  "wit": 3,
+  "spi": 6,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Giant, herbivorous insect that dwells in caves, blending into stone due to natural colouration.",
+     "Insecto gigante y herbívoro que vive en cuevas y se confunde con la piedra por su color natural."
+    ]
+   },
+   {
+    "text": [
+     "Emits loud shrieks when threatened, alerting other nearby creatures.",
+     "Emite chillidos fuertes cuando se siente amenazada y alerta a las criaturas cercanas."
+    ]
+   },
+   {
+    "text": [
+     "Immune to poison.",
+     "Inmune al veneno."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "poison"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Bone colossus",
+   "Coloso de hueso"
+  ],
+  "pag": 12,
+  "icon": "crossed-bones",
+  "types": [
+   "undead",
+   "colossus"
+  ],
+  "res": 20,
+  "def": 1,
+  "str": 18,
+  "dex": 8,
+  "wit": 4,
+  "spi": 4,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bone fist",
+     "Puño de hueso"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Monstrous titan formed from thousands of skeletons.",
+     "Titán monstruoso formado por miles de esqueletos."
+    ]
+   },
+   {
+    "text": [
+     "Chance to appease with rhythmic & sustained sound of hammering.",
+     "Es posible apaciguarlo con un martilleo rítmico y sostenido."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Target enveloped by fist, Str save or crushed to death next turn.",
+     "Golpe atroz: el puño envuelve al objetivo; tirada de Fue o muere aplastado en el siguiente turno."
+    ],
+    "dire": true,
+    "save": "str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Draugr colossus",
+   "Coloso draugr"
+  ],
+  "pag": 12,
+  "icon": "raise-zombie",
+  "types": [
+   "undead",
+   "colossus"
+  ],
+  "res": 18,
+  "def": 3,
+  "str": 16,
+  "dex": 10,
+  "wit": 12,
+  "spi": 4,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Broad axe",
+     "Hacha ancha"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Colossal death-blue corpse fuelled by burning hatred.",
+     "Cadáver colosal de un azul mortecino que se mueve por un odio ardiente."
+    ]
+   },
+   {
+    "text": [
+     "Taints the land in its wake; at close range, Str save vs. toxic.",
+     "Corrompe la tierra a su paso; a corta distancia, tirada de Fue contra la toxina."
+    ],
+    "save": "str",
+    "effect": "toxic"
+   },
+   {
+    "text": [
+     "Dire strike: Target is decapitated.",
+     "Golpe atroz: el objetivo es decapitado."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Giant centipede",
+   "Ciempiés gigante"
+  ],
+  "pag": 12,
+  "icon": "centipede",
+  "types": [
+   "horror"
+  ],
+  "res": 1,
+  "def": 1,
+  "str": 6,
+  "dex": 10,
+  "wit": 3,
+  "spi": 6,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Dog-sized insect with dozens of legs, lives in damp underground places.",
+     "Insecto del tamaño de un perro con docenas de patas que vive en lugares subterráneos y húmedos."
+    ]
+   },
+   {
+    "text": [
+     "Squeezes into tight spaces when threatened.",
+     "Se mete en espacios estrechos cuando se siente amenazado."
+    ]
+   },
+   {
+    "text": [
+     "Bite: Inflicts toxic on target (2 in 6 chance).",
+     "Mordisco: intoxica al objetivo (2 de 6)."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Fire colossus",
+   "Coloso de fuego"
+  ],
+  "pag": 12,
+  "icon": "burning-embers",
+  "types": [
+   "colossus"
+  ],
+  "res": 20,
+  "def": 4,
+  "str": 18,
+  "dex": 6,
+  "wit": 6,
+  "spi": 4,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Greatsword",
+     "Mandoble"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Living fire encased in heavy iron armour, towers over the landscape.",
+     "Fuego vivo encerrado en una pesada armadura de hierro que se alza sobre el paisaje."
+    ]
+   },
+   {
+    "text": [
+     "Often found guarding lost armouries.",
+     "Suele custodiar armerías perdidas."
+    ]
+   },
+   {
+    "text": [
+     "Immune to fire; weak to ice.",
+     "Inmune al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Greatsword erupts into flame, incinerating the targets.",
+     "Golpe atroz: el mandoble estalla en llamas e incinera a los objetivos."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "ice"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Frost colossus",
+   "Coloso de escarcha"
+  ],
+  "pag": 15,
+  "icon": "ice-golem",
+  "types": [
+   "colossus"
+  ],
+  "res": 14,
+  "def": 2,
+  "str": 18,
+  "dex": 8,
+  "wit": 8,
+  "spi": 12,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Greataxe",
+     "Gran hacha"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Living glaciers, with translucent blue skin & frozen white hair, leaving icy mist swirling in their wake.",
+     "Glaciar viviente, de piel azul translúcida y pelo blanco congelado, que deja un remolino de niebla helada a su paso."
+    ]
+   },
+   {
+    "text": [
+     "Often found protecting frozen cairns.",
+     "Suele proteger túmulos congelados."
+    ]
+   },
+   {
+    "text": [
+     "Immune to ice; weak to fire.",
+     "Inmune al hielo; débil al fuego."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Target is frozen solid.",
+     "Golpe atroz: el objetivo se congela por completo."
+    ],
+    "dire": true,
+    "effect": "grabbed"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "fire"
+  ],
+  "immune": [
+   "ice"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Ghost colossus",
+   "Coloso fantasma"
+  ],
+  "pag": 15,
+  "icon": "ghost",
+  "types": [
+   "undead",
+   "colossus"
+  ],
+  "res": 18,
+  "str": 18,
+  "dex": 12,
+  "wit": 6,
+  "spi": 3,
+  "speed": 30,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Hammers",
+     "Martillos"
+    ],
+    "dmg": "2d6",
+    "magic": false,
+    "blast": true,
+    "dual": true,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Transparent echo of monstrous human shape, like a cloud over the landscape.",
+     "Eco transparente de una monstruosa forma humana, como una nube sobre el paisaje."
+    ]
+   },
+   {
+    "text": [
+     "Remnant of a once-powerful being, broken by hatred & loss.",
+     "Vestigio de un ser antaño poderoso, roto por el odio y la pérdida."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks.",
+     "Inmune a los ataques mundanos."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Batter target's soul for d6 Spi damage; soul is cast adrift at 0 Spi.",
+     "Golpe atroz: machaca el alma del objetivo y causa d6 de daño al Esp; con 0 Esp, el alma queda a la deriva."
+    ],
+    "dire": true,
+    "dmg": "1d6 spi"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Stone colossus",
+   "Coloso de piedra"
+  ],
+  "pag": 15,
+  "icon": "rock-golem",
+  "types": [
+   "colossus"
+  ],
+  "res": 16,
+  "def": 3,
+  "str": 15,
+  "dex": 14,
+  "wit": 10,
+  "spi": 4,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Greatsword",
+     "Mandoble"
+    ],
+    "dmg": "1d12",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bow",
+     "Arco"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": true
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Colossal stone warrior, face worn away.",
+     "Guerrero de piedra colosal, con el rostro desgastado."
+    ]
+   },
+   {
+    "text": [
+     "Once tasked by the gods to guard sacred places, duty now lost & forgotten.",
+     "Los dioses le encargaron custodiar lugares sagrados, un deber ya perdido y olvidado."
+    ]
+   },
+   {
+    "text": [
+     "Dire Strike (greatsword): Target is cleaved in half.",
+     "Golpe atroz (mandoble): parte en dos al objetivo."
+    ],
+    "dire": true,
+    "attack": 0
+   },
+   {
+    "text": [
+     "Dire Strike (bow): Target is impaled by greatarrow & immobilised.",
+     "Golpe atroz (arco): una gran flecha empala e inmoviliza al objetivo."
+    ],
+    "dire": true,
+    "attack": 1,
+    "effect": "grabbed"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Thunder colossus",
+   "Coloso del trueno"
+  ],
+  "pag": 15,
+  "icon": "lightning-storm",
+  "types": [
+   "colossus"
+  ],
+  "res": 18,
+  "def": 2,
+  "str": 18,
+  "dex": 16,
+  "wit": 9,
+  "spi": 18,
+  "speed": 35,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Greathammer",
+     "Gran martillo"
+    ],
+    "dmg": "2d6",
+    "magic": true,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Lightning bolt",
+     "Rayo"
+    ],
+    "dmg": "3d6",
+    "magic": true,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "lightning"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Lightning courses over grey, smooth skin; storm clouds gather in their wake.",
+     "Los rayos recorren su piel gris y lisa; las nubes de tormenta se acumulan a su paso."
+    ]
+   },
+   {
+    "text": [
+     "Immune to lightning.",
+     "Inmune al rayo."
+    ]
+   },
+   {
+    "text": [
+     "Lightning bolt: Call down lightning pillar (3d6 blast).",
+     "Rayo: invoca una columna de rayos (3d6 explosivo)."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (greathammer): Target is pulverised, smashed to pieces.",
+     "Golpe atroz (gran martillo): el objetivo queda pulverizado, hecho pedazos."
+    ],
+    "dire": true,
+    "attack": 0
+   },
+   {
+    "text": [
+     "Dire strike (lightning bolt): All foes in the area are disintegrated.",
+     "Golpe atroz (rayo): todos los enemigos de la zona se desintegran."
+    ],
+    "dire": true,
+    "attack": 1
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "lightning"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Infested corpse",
+   "Cadáver infestado"
+  ],
+  "pag": 16,
+  "icon": "shambling-zombie",
+  "types": [
+   "undead"
+  ],
+  "res": 4,
+  "str": 10,
+  "dex": 6,
+  "wit": 4,
+  "spi": 2,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claw",
+     "Garra"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Spray",
+     "Rociada"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Living corpse animated by thousands of spiders.",
+     "Cadáver viviente animado por miles de arañas."
+    ]
+   },
+   {
+    "text": [
+     "When still, indistinguishable from an actual corpse.",
+     "Cuando está quieto, no se distingue de un cadáver de verdad."
+    ]
+   },
+   {
+    "text": [
+     "Spray: Project cloud of tiny, deadly spiders; Str save to avoid poison.",
+     "Rociada: proyecta una nube de arañas diminutas y mortales; tirada de Fue para evitar el veneno."
+    ],
+    "save": "str",
+    "effect": "poisoned"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Giant crab",
+   "Cangrejo gigante"
+  ],
+  "pag": 16,
+  "icon": "crab",
+  "types": [
+   "horror"
+  ],
+  "res": 3,
+  "def": 3,
+  "str": 11,
+  "dex": 4,
+  "wit": 3,
+  "spi": 6,
+  "speed": 15,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Pincers",
+     "Pinzas"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Huge, armoured crustacean dwells in coastal areas; unable to swim due to their heavy carapace.",
+     "Crustáceo enorme y acorazado que vive en zonas costeras; no puede nadar por el peso de su caparazón."
+    ]
+   },
+   {
+    "text": [
+     "Gathers in groups of 3 or 4.",
+     "Se reúne en grupos de 3 o 4."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Target must make a Dex save or lose a limb, snipped by powerful claws.",
+     "Golpe atroz: el objetivo hace una tirada de Des o pierde una extremidad, cercenada por las potentes pinzas."
+    ],
+    "dire": true,
+    "save": "dex",
+    "effect": "armLost"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Cultist",
+   "Sectario"
+  ],
+  "pag": 16,
+  "icon": "cultist",
+  "types": [
+   "humanoid"
+  ],
+  "res": 6,
+  "def": 1,
+  "str": 10,
+  "dex": 8,
+  "wit": 10,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Seax",
+     "Seax"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Fanatical zeal burns behind the eyes in worship to lost gods.",
+     "Un celo fanático arde tras sus ojos, entregados a dioses perdidos."
+    ]
+   },
+   {
+    "text": [
+     "Refuses to retreat, fights to the death.",
+     "Se niega a retirarse y lucha hasta la muerte."
+    ]
+   },
+   {
+    "text": [
+     "Roll d20 when defeated; on a 1, a black tentacle bursts from the corpse & strikes for d6 magic damage.",
+     "Tira d20 cuando caiga; con un 1, un tentáculo negro brota del cadáver y golpea por d6 de daño mágico."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {
+   "die": "1d20",
+   "max": 1,
+   "line": 2
+  }
+ },
+ {
+  "name": [
+   "Cormorant",
+   "Cormorán"
+  ],
+  "pag": 16,
+  "icon": "duck",
+  "types": [
+   "beast"
+  ],
+  "res": 8,
+  "str": 8,
+  "dex": 14,
+  "wit": 6,
+  "spi": 12,
+  "speed": 40,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Beak",
+     "Pico"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Graceful, dark-feathered bird with white belly & hooked beak.",
+     "Ave elegante de plumaje oscuro, vientre blanco y pico ganchudo."
+    ]
+   },
+   {
+    "text": [
+     "Nests in coastal regions, gathering in large colonies.",
+     "Anida en zonas costeras, en grandes colonias."
+    ]
+   },
+   {
+    "text": [
+     "Killing a cormorant is a bad omen, as they're rumoured to be the spirits of those lost at sea.",
+     "Matar un cormorán es un mal presagio: se dice que son los espíritus de quienes se perdieron en el mar."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Hanged cultist",
+   "Sectario ahorcado"
+  ],
+  "pag": 16,
+  "icon": "hanging-sign",
+  "types": [
+   "undead"
+  ],
+  "res": 10,
+  "def": 1,
+  "str": 12,
+  "dex": 6,
+  "wit": 10,
+  "spi": 4,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Broad axe",
+     "Hacha ancha"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Head lolls on a broken neck, dead eyes still burning with fanaticism.",
+     "La cabeza le cuelga del cuello roto y sus ojos muertos aún arden de fanatismo."
+    ]
+   },
+   {
+    "text": [
+     "Resilient in death, gains advantage on first critical damage save.",
+     "Resistente en la muerte, hace con ventaja su primera tirada contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Constant babble of gibberish; target must make a Wit save or lose next reaction.",
+     "Farfulla sin cesar palabras sin sentido; el objetivo hace una tirada de Ing o pierde su próxima reacción."
+    ],
+    "save": "wit",
+    "effect": "noReaction"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "first",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Deathseer",
+   "Vidente de la muerte"
+  ],
+  "pag": 18,
+  "icon": "death-juice",
+  "types": [
+   "undead"
+  ],
+  "res": 16,
+  "str": 16,
+  "dex": 12,
+  "wit": 20,
+  "spi": 6,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Spells",
+     "Conjuros"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Drain",
+     "Drenaje"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "10ft",
+    "ranged": true
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Staggeringly powerful seer refuses to die, forgotten magic fuelling their eternal body.",
+     "Vidente de poder asombroso que se niega a morir; una magia olvidada alimenta su cuerpo eterno."
+    ]
+   },
+   {
+    "text": [
+     "Source of their power is their still-beating dead heart, held within an ermine-lined lambskin pouch, usually guarded in another realm.",
+     "La fuente de su poder es su corazón muerto, que aún late, guardado en una bolsa de piel de cordero forrada de armiño, normalmente custodiada en otro reino."
+    ]
+   },
+   {
+    "text": [
+     "Seer spells: Able to cast every seer spell.",
+     "Conjuros de vidente: puede lanzar todos los conjuros de vidente."
+    ]
+   },
+   {
+    "text": [
+     "Immune to charms, illusions, & seiðr spells; magical attacks against them are made at damage disadvantage.",
+     "Inmune a los hechizos de encanto, las ilusiones y los conjuros seiðr; los ataques mágicos contra él se hacen con desventaja al daño."
+    ]
+   },
+   {
+    "text": [
+     "1 or 2 days after death, as long as their dead heart remains intact, a deathseer re-awakens at full strength.",
+     "1 o 2 días después de morir, si su corazón muerto sigue intacto, el vidente de la muerte vuelve a despertar con toda su fuerza."
+    ]
+   },
+   {
+    "text": [
+     "Drain: Draws the life-force from their foes; Spi save or lose d4 Souls, healing the deathseer for that amount. If target holds no Souls, drain Vigour instead.",
+     "Drenaje: absorbe la fuerza vital de sus enemigos; tirada de Esp o pierdes d4 almas, y él se cura esa cantidad. Si el objetivo no tiene almas, drena Vigor en su lugar."
+    ],
+    "save": "spi"
+   }
+  ],
+  "resist": [
+   "magic"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Death warden",
+   "Guardián de la muerte"
+  ],
+  "pag": 19,
+  "icon": "executioner-hood",
+  "types": [
+   "undead"
+  ],
+  "res": 14,
+  "def": 2,
+  "str": 15,
+  "dex": 12,
+  "wit": 11,
+  "spi": 2,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bearded axes",
+     "Hachas barbadas"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": true,
+    "range": "30ft",
+    "ranged": true
+   },
+   {
+    "name": [
+     "Death step",
+     "Paso de la muerte"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Glare",
+     "Mirada"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Desiccated & decayed corpse with an exposed bleached skull & burning red eyes.",
+     "Cadáver reseco y podrido, con el cráneo blanqueado al aire y ojos rojos ardientes."
+    ]
+   },
+   {
+    "text": [
+     "Warden & shepherd of the dead; chance of appearing where the dead congregate or at sites of dead desecration.",
+     "Guardián y pastor de los muertos; puede aparecer donde se congregan o donde se han profanado sus restos."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to mundane damage, immune to charm & sleep.",
+     "Resistente al daño mundano, inmune al encanto y al sueño."
+    ]
+   },
+   {
+    "text": [
+     "Capable of raising up to d4 draugr from nearby dead.",
+     "Capaz de alzar hasta d4 draugr de entre los muertos cercanos."
+    ]
+   },
+   {
+    "text": [
+     "Death step: Navigates threads of life & death; traverses space to instantly appear next to any recently dead corpse.",
+     "Paso de la muerte: recorre los hilos de la vida y la muerte y cruza el espacio para aparecer al instante junto a cualquier cadáver reciente."
+    ]
+   },
+   {
+    "text": [
+     "Glare: Burning eyes focus on one foe; Spi save or lose d4 Vigour.",
+     "Mirada: sus ojos ardientes se clavan en un enemigo; tirada de Esp o pierde d4 de Vigor."
+    ],
+    "save": "spi"
+   }
+  ],
+  "resist": [
+   "mundane"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wild dog",
+   "Perro salvaje"
+  ],
+  "pag": 21,
+  "icon": "sniffing-dog",
+  "types": [
+   "beast"
+  ],
+  "res": 3,
+  "str": 9,
+  "dex": 9,
+  "wit": 3,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Roams forests in large packs, scavenging or attacking weaker creatures.",
+     "Vaga por los bosques en grandes jaurías, carroñea o ataca a criaturas más débiles."
+    ]
+   },
+   {
+    "text": [
+     "If attacking in a pack of 4 or more, Res increases to 8 for all in the pack.",
+     "Si ataca en una jauría de 4 o más, la Res de todos sube a 8."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Bone demon",
+   "Demonio de hueso"
+  ],
+  "pag": 21,
+  "icon": "skeletal-hand",
+  "types": [
+   "undead",
+   "demon"
+  ],
+  "res": 15,
+  "def": 1,
+  "str": 13,
+  "dex": 6,
+  "wit": 1,
+  "spi": 12,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Smash",
+     "Aplastamiento"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Impale",
+     "Empalamiento"
+    ],
+    "dmg": "1d12",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Chaotic mass of broken bones in rough parody of a human shape.",
+     "Masa caótica de huesos rotos, burda parodia de una forma humana."
+    ]
+   },
+   {
+    "text": [
+     "Forms in crypts, catacombs, & ossuaries.",
+     "Se forma en criptas, catacumbas y osarios."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (impale): Str save to avoid curse.",
+     "Golpe atroz (empalamiento): tirada de Fue para evitar la maldición."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str",
+    "effect": "cursed"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Fire demon",
+   "Demonio de fuego"
+  ],
+  "pag": 21,
+  "icon": "fire-silhouette",
+  "types": [
+   "demon"
+  ],
+  "res": 18,
+  "def": 2,
+  "str": 18,
+  "dex": 8,
+  "wit": 8,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Burning fist",
+     "Puño ardiente"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Raging fire in rough humanoid shape, cascading showers of sparks.",
+     "Fuego furioso de forma vagamente humanoide que derrama lluvias de chispas."
+    ]
+   },
+   {
+    "text": [
+     "Embered in the fire realm, able to traverse the flame of a white-hot forge.",
+     "Nacido de las brasas del reino del fuego, puede atravesar la llama de una fragua al rojo blanco."
+    ]
+   },
+   {
+    "text": [
+     "Immune to fire; weak to ice.",
+     "Inmune al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Target needs to make a Dex save or lose a limb to incineration.",
+     "Golpe atroz: el objetivo hace una tirada de Des o pierde una extremidad incinerada."
+    ],
+    "dire": true,
+    "save": "dex",
+    "effect": "armLost"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "ice"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Frost demon",
+   "Demonio de escarcha"
+  ],
+  "pag": 21,
+  "icon": "frozen-orb",
+  "types": [
+   "demon"
+  ],
+  "res": 16,
+  "def": 4,
+  "str": 16,
+  "dex": 8,
+  "wit": 10,
+  "spi": 6,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Frost axe",
+     "Hacha de escarcha"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "ice"
+   },
+   {
+    "name": [
+     "Breath",
+     "Aliento"
+    ],
+    "dmg": "1d12",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "ice"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Mist drifts from jagged icebound form, deafening cracks when shifting.",
+     "La niebla emana de su forma de hielo dentado, que cruje de forma ensordecedora al moverse."
+    ]
+   },
+   {
+    "text": [
+     "Rarely ventures outside the frozen realms; filled with cold fury.",
+     "Rara vez sale de los reinos helados; lo llena una furia fría."
+    ]
+   },
+   {
+    "text": [
+     "Dense ice layer provides protection. Immune to ice; weak to fire.",
+     "Una densa capa de hielo lo protege. Inmune al hielo; débil al fuego."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (breath): Target is frozen solid, Str save to escape.",
+     "Golpe atroz (aliento): el objetivo se congela por completo; tirada de Fue para escapar."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str",
+    "effect": "grabbed"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "fire"
+  ],
+  "immune": [
+   "ice"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Stone demon",
+   "Demonio de piedra"
+  ],
+  "pag": 21,
+  "icon": "golem-head",
+  "types": [
+   "demon"
+  ],
+  "res": 9,
+  "def": 2,
+  "str": 13,
+  "dex": 6,
+  "wit": 6,
+  "spi": 6,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Club",
+     "Garrote"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Ground slam",
+     "Golpe al suelo"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Grab",
+     "Agarre"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Hulking humanoid shape, rocky, pitted flesh bloated & deformed.",
+     "Figura humanoide descomunal, rocosa, de carne picada, hinchada y deforme."
+    ]
+   },
+   {
+    "text": [
+     "Keeper of lost & forgotten places.",
+     "Guardián de lugares perdidos y olvidados."
+    ]
+   },
+   {
+    "text": [
+     "Grab: Dex save to avoid losing next turn & d6 damage from stone grip.",
+     "Agarre: tirada de Des para no perder el siguiente turno y sufrir d6 de daño por la presa de piedra."
+    ],
+    "save": "dex",
+    "effect": "dazed"
+   },
+   {
+    "text": [
+     "Dire strike (ground slam): Str save to avoid broken bones & d4 Dex damage.",
+     "Golpe atroz (golpe al suelo): tirada de Fue para evitar huesos rotos y d4 de daño a la Des."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str",
+    "dmg": "1d4 dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 1,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Dragon of the Mists (Dreki)",
+   "Dragón de las brumas (Dreki)"
+  ],
+  "pag": 22,
+  "icon": "sea-dragon",
+  "types": [
+   "legendary",
+   "dragon",
+   "spirit"
+  ],
+  "res": 30,
+  "def": 4,
+  "str": 24,
+  "dex": 16,
+  "wit": 16,
+  "spi": 14,
+  "speed": 50,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Maw",
+     "Fauces"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Poison breath",
+     "Aliento venenoso"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "poison"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Unique, one of the four legendary guardians of the known world.",
+     "Único, uno de los cuatro guardianes legendarios del mundo conocido."
+    ]
+   },
+   {
+    "text": [
+     "Colossal serpent the length of the horizon, scales shimmering in a thousand colours, blazing yellow eyes wise & alert; dwells under the sea, emerging in times of crisis.",
+     "Serpiente colosal tan larga como el horizonte, de escamas que relucen en mil colores y ojos amarillos llameantes, sabios y alerta; vive bajo el mar y emerge en tiempos de crisis."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks & poison; weak to lightning.",
+     "Inmune a los ataques mundanos y al veneno; débil al rayo."
+    ]
+   },
+   {
+    "text": [
+     "Legendary: Critical damage saves made with advantage.",
+     "Legendario: hace con ventaja las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Maw: Swallows ships & armies whole.",
+     "Fauces: se traga barcos y ejércitos enteros."
+    ]
+   },
+   {
+    "text": [
+     "Poison breath: Emits a green cloud, covering the surrounding land; anyone entering must make a Str save with disadvantage or die (lasts 1 week).",
+     "Aliento venenoso: emite una nube verde que cubre las tierras de alrededor; quien entre debe hacer una tirada de Fue con desventaja o morir (dura 1 semana)."
+    ],
+    "save": "str",
+    "dis": true
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "lightning"
+  ],
+  "immune": [
+   "mundane",
+   "poison"
+  ],
+  "critAdv": "always",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Draugr",
+   "Draugr"
+  ],
+  "pag": 22,
+  "icon": "dread-skull",
+  "types": [
+   "undead"
+  ],
+  "res": 8,
+  "def": 1,
+  "str": 11,
+  "dex": 8,
+  "wit": 9,
+  "spi": 6,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Spear",
+     "Lanza"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Hand axe",
+     "Hacha de mano"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Death-blue corpse driven by hatred for the living, eyes burn with red malice.",
+     "Cadáver de un azul mortecino movido por el odio a los vivos; sus ojos arden con malicia roja."
+    ]
+   },
+   {
+    "text": [
+     "Emits a reeking stench that marks their presence.",
+     "Desprende un hedor que delata su presencia."
+    ]
+   },
+   {
+    "text": [
+     "At close range, Str save to avoid losing a turn to vomit.",
+     "A corta distancia, tirada de Fue para no perder un turno vomitando."
+    ],
+    "save": "str",
+    "effect": "dazed"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Duergar",
+   "Duergar"
+  ],
+  "pag": 22,
+  "icon": "dwarf-helmet",
+  "types": [
+   "humanoid"
+  ],
+  "res": 10,
+  "def": 3,
+  "str": 14,
+  "dex": 8,
+  "wit": 10,
+  "spi": 11,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Breaking maul",
+     "Maza demoledora"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Stony grey skin & coarse white beard; dense, squat body.",
+     "Piel gris pétrea y barba blanca y áspera; cuerpo denso y achaparrado."
+    ]
+   },
+   {
+    "text": [
+     "Dwells underground, shimmering eyes provide perfect dark vision but sensitivity to bright lights.",
+     "Vive bajo tierra; sus ojos relucientes ven perfectamente en la oscuridad, pero son sensibles a la luz intensa."
+    ]
+   },
+   {
+    "text": [
+     "Able to blend into stone environments as per the seer spell fade.",
+     "Capaz de confundirse con la piedra como con el conjuro de vidente difuminar."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Dwarf",
+   "Enano"
+  ],
+  "pag": 22,
+  "icon": "dwarf-face",
+  "types": [
+   "humanoid"
+  ],
+  "res": 10,
+  "def": 2,
+  "str": 13,
+  "dex": 9,
+  "wit": 10,
+  "spi": 12,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Hammer",
+     "Martillo"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Short & stocky with long beard; gruff & stand-offish.",
+     "Bajo y fornido, de barba larga; brusco y distante."
+    ]
+   },
+   {
+    "text": [
+     "Weathered skin resembles stone.",
+     "Su piel curtida parece piedra."
+    ]
+   },
+   {
+    "text": [
+     "Strongest in mountains or underground.",
+     "Es más fuerte en las montañas o bajo tierra."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to most magic & poison.",
+     "Resistente a casi toda la magia y al veneno."
+    ]
+   }
+  ],
+  "resist": [
+   "magic",
+   "poison"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Eagle of the Glacier (Gammur)",
+   "Águila del glaciar (Gammur)"
+  ],
+  "pag": 25,
+  "icon": "eagle-emblem",
+  "types": [
+   "legendary",
+   "spirit"
+  ],
+  "res": 20,
+  "def": 1,
+  "str": 22,
+  "dex": 20,
+  "wit": 13,
+  "spi": 16,
+  "speed": 40,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Talons",
+     "Garras"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Gust",
+     "Ráfaga"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Unique, one of the four legendary guardians of the known world.",
+     "Única, una de las cuatro guardianas legendarias del mundo conocido."
+    ]
+   },
+   {
+    "text": [
+     "Gargantuan grey eagle, wings that span the horizon & talons as large as a jotunn.",
+     "Águila gris gigantesca, con alas que abarcan el horizonte y garras tan grandes como un jotunn."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in the skies in a lost eyrie amidst the clouds, emerging to repel invaders.",
+     "Vive en los cielos, en un nido perdido entre las nubes, y sale para rechazar a los invasores."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks, ice, & illusions; weak to fire.",
+     "Inmune a los ataques mundanos, al hielo y a las ilusiones; débil al fuego."
+    ]
+   },
+   {
+    "text": [
+     "Legendary: Critical damage saves made with advantage.",
+     "Legendaria: hace con ventaja las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Talons: Snatches mounted warriors, dashing them to the perilous earth far below.",
+     "Garras: atrapa a guerreros montados y los estrella contra la tierra, muy por debajo."
+    ]
+   },
+   {
+    "text": [
+     "Gust: Enormous wings buffet the air, sending freezing gales of wind to all those in the area; targets must make a Str save at disadvantage to avoid freezing solid.",
+     "Ráfaga: sus enormes alas azotan el aire y lanzan un vendaval helado contra todos los de la zona; los objetivos hacen una tirada de Fue con desventaja para no congelarse por completo."
+    ],
+    "save": "str",
+    "dis": true,
+    "effect": "grabbed"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "fire"
+  ],
+  "immune": [
+   "ice",
+   "mundane"
+  ],
+  "critAdv": "always",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Elf",
+   "Elfo"
+  ],
+  "pag": 25,
+  "icon": "elf-helmet",
+  "types": [
+   "humanoid"
+  ],
+  "res": 8,
+  "def": 1,
+  "str": 8,
+  "dex": 14,
+  "wit": 14,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Swords",
+     "Espadas"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": true,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Beautiful, amoral, & long-lived; ruthless & arrogant.",
+     "Hermoso, amoral y longevo; despiadado y arrogante."
+    ]
+   },
+   {
+    "text": [
+     "Rarely reveal themselves to non-elves.",
+     "Rara vez se muestra a quienes no son elfos."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to most magic.",
+     "Resistente a casi toda la magia."
+    ]
+   }
+  ],
+  "resist": [
+   "magic"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Dark elf",
+   "Elfo oscuro"
+  ],
+  "pag": 25,
+  "icon": "elf-ear",
+  "types": [
+   "humanoid"
+  ],
+  "res": 9,
+  "def": 1,
+  "str": 8,
+  "dex": 14,
+  "wit": 16,
+  "spi": 11,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Hunting knives",
+     "Cuchillos de caza"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Runestone (slow fall or web)",
+     "Piedra rúnica (caída lenta o telaraña)"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Short & slender, skin ridged with tiny black & grey bristles; shining black eyes provide perfect dark vision but sensitivity to bright lights.",
+     "Bajo y delgado, de piel erizada de diminutas cerdas negras y grises; sus ojos negros y brillantes ven perfectamente en la oscuridad, pero son sensibles a la luz intensa."
+    ]
+   },
+   {
+    "text": [
+     "Highly intelligent but wary of outsiders, lives in large colonies underground.",
+     "Muy inteligente pero desconfiado con los forasteros; vive en grandes colonias subterráneas."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to most magic.",
+     "Resistente a casi toda la magia."
+    ]
+   }
+  ],
+  "resist": [
+   "magic"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Thorned elk",
+   "Alce espinoso"
+  ],
+  "pag": 25,
+  "icon": "deer-head",
+  "types": [
+   "horror"
+  ],
+  "res": 9,
+  "str": 14,
+  "dex": 13,
+  "wit": 6,
+  "spi": 12,
+  "speed": 50,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Antlers",
+     "Astas"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous green elk, covered in thick moss & with barbed thorns entwined around its antlers.",
+     "Alce verde enorme, cubierto de musgo espeso y con espinas enredadas en las astas."
+    ]
+   },
+   {
+    "text": [
+     "Glowing green eyes tracks prey through undergrowth.",
+     "Sus ojos verdes y brillantes siguen a la presa entre la maleza."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Thorned antlers wind around target, inflicting curse.",
+     "Golpe atroz: las astas espinosas se enroscan en el objetivo y lo maldicen."
+    ],
+    "dire": true,
+    "effect": "cursed"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Fallsdweller (fossegrim)",
+   "Morador de la cascada (fossegrim)"
+  ],
+  "pag": 26,
+  "icon": "harp",
+  "types": [
+   "spirit"
+  ],
+  "res": 12,
+  "str": 6,
+  "dex": 10,
+  "wit": 12,
+  "spi": 14,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Charm",
+     "Encanto"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Ethereal being dwells within waterfalls, often takes the form of a naked young man with a magical harp playing within the running waters.",
+     "Ser etéreo que vive en las cascadas y suele tomar la forma de un joven desnudo que toca un arpa mágica entre las aguas."
+    ]
+   },
+   {
+    "text": [
+     "Willing to parley and may offer to teach travellers the charm magic of the harp.",
+     "Dispuesto a hablar; puede ofrecerse a enseñar a los viajeros la magia de encanto del arpa."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane weapons.",
+     "Inmune a las armas mundanas."
+    ]
+   },
+   {
+    "text": [
+     "Charm: Music from the harp lures those who listen into the water; Spi save to avoid the charm. Contact with the water fills remaining slots with Fatigue.",
+     "Encanto: la música del arpa atrae al agua a quienes la escuchan; tirada de Esp para evitar el encanto. El contacto con el agua llena de Fatiga los huecos libres."
+    ],
+    "save": "spi"
+   },
+   {
+    "text": [
+     "Summons a spined catfish from the deep water if their charms fail.",
+     "Si su encanto falla, invoca a un siluro espinoso de las aguas profundas."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Gargoyle",
+   "Gárgola"
+  ],
+  "pag": 26,
+  "icon": "gargoyle",
+  "types": [
+   "demon"
+  ],
+  "res": 9,
+  "def": 3,
+  "str": 14,
+  "dex": 6,
+  "wit": 6,
+  "spi": 12,
+  "speed": 25,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Club",
+     "Garrote"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Fire breath",
+     "Aliento de fuego"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": true,
+    "dual": false,
+    "range": "40ft",
+    "ranged": true,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Animated stone carvings, crude with rough features including wings & a tail.",
+     "Talla de piedra animada, tosca y de rasgos bastos, con alas y cola."
+    ]
+   },
+   {
+    "text": [
+     "Awakened at sites where old magic gathers, such as ruins or battlefields.",
+     "Despierta donde se acumula la magia antigua, como ruinas o campos de batalla."
+    ]
+   },
+   {
+    "text": [
+     "Immune to charm & sleep; weak to lightning.",
+     "Inmune al encanto y al sueño; débil al rayo."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (club): Stone shatters against target, save vs. curse.",
+     "Golpe atroz (garrote): la piedra se hace añicos contra el objetivo; tirada contra la maldición."
+    ],
+    "dire": true,
+    "attack": 0,
+    "effect": "cursed"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "lightning"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Ghost",
+   "Fantasma"
+  ],
+  "pag": 26,
+  "icon": "spectre",
+  "types": [
+   "undead"
+  ],
+  "res": 8,
+  "str": 1,
+  "dex": 14,
+  "wit": 10,
+  "spi": 3,
+  "speed": 30,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Slash",
+     "Tajo"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Withering touch",
+     "Toque marchitador"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Transparent echo of vague human shape, misery etched on a vague face.",
+     "Eco transparente de forma vagamente humana, con la desdicha grabada en un rostro borroso."
+    ]
+   },
+   {
+    "text": [
+     "Drawn to places of tragedy, mourning lost lives.",
+     "Lo atraen los lugares trágicos, donde llora las vidas perdidas."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks.",
+     "Inmune a los ataques mundanos."
+    ]
+   },
+   {
+    "text": [
+     "Touch: Spectral hand reaches out to quell the living; Dex save or gain 1 Fatigue.",
+     "Toque: una mano espectral se extiende para sofocar a los vivos; tirada de Des o ganas 1 de Fatiga."
+    ],
+    "save": "dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Hawk",
+   "Halcón"
+  ],
+  "pag": 26,
+  "icon": "hawk-emblem",
+  "types": [
+   "beast"
+  ],
+  "res": 2,
+  "str": 8,
+  "dex": 15,
+  "wit": 4,
+  "spi": 8,
+  "speed": 40,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Talons",
+     "Garras"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Beak",
+     "Pico"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Small bird of prey. Hunts small rodents & reptiles, only attack larger creatures if they appear vulnerable.",
+     "Pequeña ave de presa. Caza roedores y reptiles, y solo ataca a criaturas mayores si parecen vulnerables."
+    ]
+   },
+   {
+    "text": [
+     "Surprises their victims by diving to attack from a great height.",
+     "Sorprende a sus víctimas lanzándose en picado desde gran altura."
+    ]
+   },
+   {
+    "text": [
+     "Can be trained as hunting companions.",
+     "Puede adiestrarse como compañero de caza."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Helworm",
+   "Sierpe de Hel"
+  ],
+  "pag": 28,
+  "icon": "snake-totem",
+  "types": [
+   "demon"
+  ],
+  "res": 18,
+  "def": 2,
+  "str": 18,
+  "dex": 8,
+  "wit": 8,
+  "spi": 4,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Searing pitch",
+     "Brea abrasadora"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous skeletal serpent, covered in black pitch & with burning red eyes.",
+     "Serpiente esquelética enorme, cubierta de brea negra y de ojos rojos ardientes."
+    ]
+   },
+   {
+    "text": [
+     "Spits flame up to 20ft away.",
+     "Escupe llamas hasta a 20 pies."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (pitch): Coats the target in hardening pitch, immobilising them (Str save to escape or next pitch kills target).",
+     "Golpe atroz (brea): cubre al objetivo de una brea que se endurece y lo inmoviliza (tirada de Fue para escapar o la siguiente brea lo mata)."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str",
+    "effect": "grabbed"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Hidden folk (huldra)",
+   "Gente oculta (huldra)"
+  ],
+  "pag": 28,
+  "icon": "fairy",
+  "types": [
+   "spirit"
+  ],
+  "res": 12,
+  "str": 8,
+  "dex": 16,
+  "wit": 9,
+  "spi": 14,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Ash spear",
+     "Lanza de fresno"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Tall & lithe, with strong, delicate features; delight in revelling with travellers.",
+     "Alta y esbelta, de rasgos fuertes y delicados; le encanta divertirse con los viajeros."
+    ]
+   },
+   {
+    "text": [
+     "A beast's tail & hollow tree-like back reveals the true nature of this forest spirit.",
+     "Una cola de bestia y una espalda hueca como un tronco revelan la verdadera naturaleza de este espíritu del bosque."
+    ]
+   },
+   {
+    "text": [
+     "Peaceful unless maligned or offended.",
+     "Pacífica salvo que la calumnien o la ofendan."
+    ]
+   },
+   {
+    "text": [
+     "Able to blend into forest environments as per the seer spell fade.",
+     "Capaz de confundirse con el bosque como con el conjuro de vidente difuminar."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Hitchhiker (mare)",
+   "Polizón (mare)"
+  ],
+  "pag": 28,
+  "icon": "grim-reaper",
+  "types": [
+   "demon"
+  ],
+  "res": 10,
+  "str": 12,
+  "dex": 10,
+  "wit": 15,
+  "spi": 8,
+  "speed": 40,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Leech",
+     "Parasitar"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Incorporeal & translucent floating spectre with hideous claws & hungry teeth.",
+     "Espectro flotante, incorpóreo y translúcido, de garras horrendas y dientes hambrientos."
+    ]
+   },
+   {
+    "text": [
+     "Gathers in places of power, drawn by suffering & despair.",
+     "Se reúne en lugares de poder, atraído por el sufrimiento y la desesperación."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks.",
+     "Inmune a los ataques mundanos."
+    ]
+   },
+   {
+    "text": [
+     "Leech: Affixes itself to foe's soul (Spi save or lose 1 Str daily); at 0 Str, target transforms into a hitchhiker.",
+     "Parasitar: se adhiere al alma del enemigo (tirada de Esp o pierdes 1 Fue al día); con 0 Fue, el objetivo se transforma en polizón."
+    ],
+    "save": "spi"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Homefolk (nisse)",
+   "Gente de la casa (nisse)"
+  ],
+  "pag": 30,
+  "icon": "bad-gnome",
+  "types": [
+   "spirit"
+  ],
+  "res": 4,
+  "str": 10,
+  "dex": 12,
+  "wit": 10,
+  "spi": 13,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Transform",
+     "Transformar"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Scrump",
+     "Sisar"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Diminutive figure with a long white beard & sparkling eyes, wearing a red woollen cap & tunic, with four fingers on each hand.",
+     "Figura diminuta de larga barba blanca y ojos chispeantes, con gorro y túnica de lana roja y cuatro dedos en cada mano."
+    ]
+   },
+   {
+    "text": [
+     "Lives hidden within barns & homesteads, remaining invisible unless angered or shown disrespect; helpful & friendly if given gifts but aggressive & vengeful otherwise, stealing small items & leaving grim warnings.",
+     "Vive oculta en graneros y granjas, invisible salvo que se enfade o se le falte al respeto; servicial y amistosa si recibe regalos, y si no, agresiva y vengativa: roba objetos pequeños y deja advertencias macabras."
+    ]
+   },
+   {
+    "text": [
+     "Transform: When angered, delights in transforming foes into embarrassing forms like buckets or mice; Spi save to avoid.",
+     "Transformar: cuando se enfada, disfruta convirtiendo a sus enemigos en cosas ridículas, como cubos o ratones; tirada de Esp para evitarlo."
+    ],
+    "save": "spi"
+   },
+   {
+    "text": [
+     "Scrump: Siphons mead from foe's flask; Dex save to avoid losing 1 sip of mead (heals homefolk for d8 Res)",
+     "Sisar: sorbe hidromiel del cuerno del enemigo; tirada de Des para no perder 1 trago de hidromiel (cura d8 Res a la gente de la casa)."
+    ],
+    "save": "dex"
+   },
+   {
+    "text": [
+     "Dire strike (bite): Target must make a Str save vs. toxic.",
+     "Golpe atroz (mordisco): el objetivo hace una tirada de Fue contra la toxina."
+    ],
+    "dire": true,
+    "attack": 0,
+    "save": "str",
+    "effect": "toxic"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Fire jotunn",
+   "Jotunn de fuego"
+  ],
+  "pag": 30,
+  "icon": "flame-claws",
+  "types": [
+   "jotunn"
+  ],
+  "res": 20,
+  "def": 4,
+  "str": 18,
+  "dex": 12,
+  "wit": 13,
+  "spi": 14,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Flaming sword",
+     "Espada llameante"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Tall & broad like other jotunn, with flaming hair & eyes; arrogant & quick to anger.",
+     "Alto y ancho como otros jotunn, de pelo y ojos llameantes; arrogante y de enfado fácil."
+    ]
+   },
+   {
+    "text": [
+     "Emotions dictate strength & colour of visible flame.",
+     "Sus emociones dictan la fuerza y el color de la llama visible."
+    ]
+   },
+   {
+    "text": [
+     "Immune to fire; weak to ice.",
+     "Inmune al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Targets ignites in fire for d4 Str damage.",
+     "Golpe atroz: el objetivo estalla en llamas y sufre d4 de daño a la Fue."
+    ],
+    "dire": true,
+    "dmg": "1d4 str"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "ice"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Frost jotunn",
+   "Jotunn de escarcha"
+  ],
+  "pag": 30,
+  "icon": "frozen-body",
+  "types": [
+   "jotunn"
+  ],
+  "res": 18,
+  "def": 3,
+  "str": 18,
+  "dex": 9,
+  "wit": 10,
+  "spi": 14,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Hewing spear",
+     "Lanza de tajo"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Pale blue skin, grey eyes, silver hair; taller but thinner than other jotunn.",
+     "Piel azul pálido, ojos grises, pelo plateado; más alto pero más delgado que otros jotunn."
+    ]
+   },
+   {
+    "text": [
+     "Rarely found outside their native realm, slow to anger but never forgives transgressions.",
+     "Rara vez sale de su reino natal; tarda en enfadarse, pero nunca perdona una ofensa."
+    ]
+   },
+   {
+    "text": [
+     "Immune to ice; weak to fire.",
+     "Inmune al hielo; débil al fuego."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Targeted limb is frozen solid & useless; another strike shatters it.",
+     "Golpe atroz: la extremidad del objetivo queda congelada e inútil; otro golpe la hace añicos."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "fire"
+  ],
+  "immune": [
+   "ice"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wildwood jotunn",
+   "Jotunn del bosque salvaje"
+  ],
+  "pag": 31,
+  "icon": "giant",
+  "types": [
+   "jotunn"
+  ],
+  "res": 18,
+  "def": 3,
+  "str": 16,
+  "dex": 12,
+  "wit": 10,
+  "spi": 14,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Broad axe",
+     "Hacha ancha"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Grab",
+     "Agarre"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Human-like, but much taller & broader; intelligent & peaceful, slow to anger.",
+     "De aspecto humano, pero mucho más alto y ancho; inteligente y pacífico, tarda en enfadarse."
+    ]
+   },
+   {
+    "text": [
+     "Rarely gather in large numbers, even small settlements are rare.",
+     "Rara vez se reúnen en gran número, y hasta los asentamientos pequeños son raros."
+    ]
+   },
+   {
+    "text": [
+     "Grab: Blocks all movement & reactions; Str save to break free.",
+     "Agarre: impide todo movimiento y reacción; tirada de Fue para soltarse."
+    ],
+    "save": "str",
+    "effect": "grabbed"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Headless jotunn",
+   "Jotunn sin cabeza"
+  ],
+  "pag": 31,
+  "icon": "decapitation",
+  "types": [
+   "jotunn"
+  ],
+  "res": 24,
+  "def": 1,
+  "str": 3,
+  "dex": 11,
+  "wit": 8,
+  "spi": 16,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Breaking maul",
+     "Maza demoledora"
+    ],
+    "dmg": "2d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Muscular frame dressed in a bloodied leather smock; head missing.",
+     "Cuerpo musculoso con un delantal de cuero ensangrentado; le falta la cabeza."
+    ]
+   },
+   {
+    "text": [
+     "Rides a niflmare into combat; when mounted, uses niflmare's Str for critical damage saves.",
+     "Va al combate a lomos de una yegua de la niebla; montado, usa la Fue de esta para las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to mundane attacks.",
+     "Resistente a los ataques mundanos."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Maul crushes target's head, killing them instantly.",
+     "Golpe atroz: la maza aplasta la cabeza del objetivo y lo mata al instante."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [
+   "mundane"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Jotunn of Ash (Bergrisi)",
+   "Jotunn de ceniza (Bergrisi)"
+  ],
+  "pag": 32,
+  "icon": "volcano",
+  "types": [
+   "legendary",
+   "jotunn",
+   "spirit"
+  ],
+  "res": 25,
+  "def": 2,
+  "str": 25,
+  "dex": 10,
+  "wit": 15,
+  "spi": 12,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Molten staff",
+     "Báculo fundido"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "fire"
+   },
+   {
+    "name": [
+     "Eruption",
+     "Erupción"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Unique, one of the four legendary guardians of the known world.",
+     "Único, uno de los cuatro guardianes legendarios del mundo conocido."
+    ]
+   },
+   {
+    "text": [
+     "Colossal humanoid figure formed from living lava, towering above the mountains & with a blazing beard of fire; carries a molten iron staff that never cools.",
+     "Figura humanoide colosal de lava viva que se alza sobre las montañas, con una llameante barba de fuego; lleva un báculo de hierro fundido que nunca se enfría."
+    ]
+   },
+   {
+    "text": [
+     "Sleeps within the bed of a dormant volcano.",
+     "Duerme en el lecho de un volcán inactivo."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks & fire; weak to ice.",
+     "Inmune a los ataques mundanos y al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "Legendary: Critical damage saves made with advantage.",
+     "Legendario: hace con ventaja las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Molten staff: Lays waste to entire armies, searing through even the strongest armour.",
+     "Báculo fundido: arrasa ejércitos enteros y atraviesa hasta la armadura más fuerte."
+    ]
+   },
+   {
+    "text": [
+     "Eruption: Impossibly bright beams flash from fiery eyes, sundering the earth & drawing forth a blazing torrent of lava; all targets in the area must make a Dex save with disadvantage or immediately be incinerated.",
+     "Erupción: haces de luz imposible brotan de sus ojos ardientes, hienden la tierra y hacen surgir un torrente de lava; todos los objetivos de la zona hacen una tirada de Des con desventaja o quedan incinerados al instante."
+    ],
+    "save": "dex",
+    "dis": true
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "ice"
+  ],
+  "immune": [
+   "fire",
+   "mundane"
+  ],
+  "critAdv": "always",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Lindworm",
+   "Lindworm"
+  ],
+  "pag": 32,
+  "icon": "dragon-spiral",
+  "types": [
+   "dragon"
+  ],
+  "res": 20,
+  "def": 2,
+  "str": 16,
+  "dex": 16,
+  "wit": 16,
+  "spi": 14,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Slash",
+     "Zarpazo"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous serpent the length of a river, with two powerful forelegs.",
+     "Serpiente enorme, larga como un río, con dos poderosas patas delanteras."
+    ]
+   },
+   {
+    "text": [
+     "Balances on one leg to slash with the other.",
+     "Se apoya en una pata para dar zarpazos con la otra."
+    ]
+   },
+   {
+    "text": [
+     "Weak to lightning.",
+     "Débil al rayo."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Swallows the target, Str save to escape.",
+     "Golpe atroz: se traga al objetivo; tirada de Fue para escapar."
+    ],
+    "dire": true,
+    "save": "str"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "lightning"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Lynx",
+   "Lince"
+  ],
+  "pag": 32,
+  "icon": "lynx-head",
+  "types": [
+   "beast"
+  ],
+  "res": 4,
+  "str": 8,
+  "dex": 12,
+  "wit": 4,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "White & grey speckled cat with black tufted ears & oversized paws; found in cold regions.",
+     "Felino moteado en blanco y gris, con orejas de mechones negros y patas enormes; vive en regiones frías."
+    ]
+   },
+   {
+    "text": [
+     "Normally solitary, though will occasionally hunt in a pack, feeding on smaller prey like deer & rabbits.",
+     "Suele ser solitario, aunque a veces caza en manada y se alimenta de presas menores como ciervos y conejos."
+    ]
+   },
+   {
+    "text": [
+     "If encountered in a pack, 1 in 10 chance one of is a lynxskin.",
+     "Si se encuentra una manada, 1 de 10 de que uno de ellos sea un piel de lince."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Lynxskin",
+   "Piel de lince"
+  ],
+  "pag": 32,
+  "icon": "feline",
+  "types": [
+   "spirit"
+  ],
+  "res": 5,
+  "str": 12,
+  "dex": 16,
+  "wit": 9,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Lithe bipedal cat with clawed hands & tufted black ears; able to transform into a human, lynx, & something in between.",
+     "Felino bípedo y ágil, con manos de garras y orejas de mechones negros; puede transformarse en humano, en lince y en algo intermedio."
+    ]
+   },
+   {
+    "text": [
+     "Solitary; may hunt with normal lynxes.",
+     "Solitario; puede cazar con linces normales."
+    ]
+   },
+   {
+    "text": [
+     "Silent & stealthy; impose disadvantage on any rolls against surprise.",
+     "Silencioso y sigiloso; impone desventaja a cualquier tirada contra la sorpresa."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (bite): While biting, slash the target's legs for d6 Dex damage.",
+     "Golpe atroz (mordisco): mientras muerde, desgarra las piernas del objetivo y causa d6 de daño a la Des."
+    ],
+    "dire": true,
+    "attack": 1,
+    "dmg": "1d6 dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Many-mouthed howler",
+   "Aullador de muchas bocas"
+  ],
+  "pag": 34,
+  "icon": "hydra",
+  "types": [
+   "horror"
+  ],
+  "res": 20,
+  "def": 1,
+  "str": 16,
+  "dex": 7,
+  "wit": 6,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Club",
+     "Garrote"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Howl",
+     "Aullido"
+    ],
+    "dmg": "2d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Hunched & gnarled, many-headed tree-sized ogre with blood-red skin.",
+     "Ogro encorvado y nudoso, de muchas cabezas, del tamaño de un árbol y piel rojo sangre."
+    ]
+   },
+   {
+    "text": [
+     "1 head always alert, preventing surprise.",
+     "1 cabeza siempre está alerta, así que no se le puede sorprender."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (howl): All six mouths howl in unison, target must make a Str save or become deprived by the assault.",
+     "Golpe atroz (aullido): las seis bocas aúllan a la vez; el objetivo hace una tirada de Fue o queda privado por la acometida."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str",
+    "effect": "deprived"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Mastodon",
+   "Mastodonte"
+  ],
+  "pag": 34,
+  "icon": "mammoth",
+  "types": [
+   "beast"
+  ],
+  "res": 15,
+  "def": 2,
+  "str": 18,
+  "dex": 6,
+  "wit": 6,
+  "spi": 9,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Tusks",
+     "Colmillos"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Massive shaggy mammal with curved tusks & prehensile trunk.",
+     "Mamífero enorme y peludo, de colmillos curvos y trompa prensil."
+    ]
+   },
+   {
+    "text": [
+     "Large herds roam in cold climates.",
+     "Vaga en grandes manadas por climas fríos."
+    ]
+   },
+   {
+    "text": [
+     "Normally peaceful, though formidable if challenged or protecting young.",
+     "Normalmente pacífico, aunque formidable si se le desafía o protege a sus crías."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Tusks impale the target, causing d6 Str damage & triggering a critical damage save.",
+     "Golpe atroz: los colmillos empalan al objetivo, causan d6 de daño a la Fue y provocan una tirada contra daño crítico."
+    ],
+    "dire": true,
+    "dmg": "1d6 str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Mirth (hamingja)",
+   "Dicha (hamingja)"
+  ],
+  "pag": 36,
+  "icon": "tear-tracks",
+  "types": [
+   "spirit"
+  ],
+  "res": 6,
+  "str": 10,
+  "dex": 10,
+  "wit": 12,
+  "spi": 14,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Sorrow",
+     "Pena"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Gloom",
+     "Penumbra"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Ethereal feminine spirit, once connected to humanity & influenced luck & happiness; the worlds breaking severed this connection & twisted their nature.",
+     "Espíritu femenino etéreo que antaño estuvo unido a la humanidad e influía en la suerte y la felicidad; la ruptura del mundo cortó ese vínculo y retorció su naturaleza."
+    ]
+   },
+   {
+    "text": [
+     "Often takes the form of a shimmering translucent animal such as an otter, rabbit, or fox; delights in inflicting torment on those favoured in fortune.",
+     "A menudo toma la forma de un animal translúcido y reluciente, como una nutria, un conejo o un zorro; disfruta atormentando a los afortunados."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks.",
+     "Inmune a los ataques mundanos."
+    ]
+   },
+   {
+    "text": [
+     "Sorrow: Sings to those dreaming in slumber, inflicting a great sorrow; sleeping target must make a Spi save or have Res reduced to 1 for the following day.",
+     "Pena: canta a quienes sueñan y les inflige una gran tristeza; el objetivo dormido hace una tirada de Esp o su Res baja a 1 durante el día siguiente."
+    ],
+    "save": "spi"
+   },
+   {
+    "text": [
+     "Gloom: Summons a dark cloud that follows above, casting a grey shadow; affected target's Spi is reduced by half until the mirth chooses to lift the gloom or is slain.",
+     "Penumbra: invoca una nube oscura que sigue al objetivo desde lo alto y proyecta una sombra gris; su Esp se reduce a la mitad hasta que la dicha decida retirarla o muera."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Mimic",
+   "Mímico"
+  ],
+  "pag": 36,
+  "icon": "mimic-chest",
+  "types": [
+   "horror"
+  ],
+  "res": 8,
+  "def": 1,
+  "str": 14,
+  "dex": 10,
+  "wit": 6,
+  "spi": 6,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Kick",
+     "Patada"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Lurks cloaked in mundane forms (such as chest, barrel, or horse) to prey upon the unwary.",
+     "Acecha con formas mundanas (como un cofre, un barril o un caballo) para cazar a los incautos."
+    ]
+   },
+   {
+    "text": [
+     "True form: Voracious gaping maw & dagger-like teeth, towers on spindly legs.",
+     "Forma verdadera: unas fauces voraces con dientes como dagas que se alzan sobre patas larguiruchas."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (bite): Devours the target, Str save to escape.",
+     "Golpe atroz (mordisco): devora al objetivo; tirada de Fue para escapar."
+    ],
+    "dire": true,
+    "attack": 0,
+    "save": "str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Moose",
+   "Alce"
+  ],
+  "pag": 37,
+  "icon": "deer-track",
+  "types": [
+   "beast"
+  ],
+  "res": 8,
+  "str": 12,
+  "dex": 6,
+  "wit": 4,
+  "spi": 11,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Antlers",
+     "Astas"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Standing twice the height of a man, with dense brown fur & broad antlers.",
+     "Dobla la altura de un hombre, con denso pelaje pardo y astas anchas."
+    ]
+   },
+   {
+    "text": [
+     "Typically docile & slow-moving, extremely aggressive if provoked or frightened.",
+     "Suele ser dócil y lento, pero muy agresivo si se le provoca o se le asusta."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Knock target back 10ft, Dex save or take d8 damage.",
+     "Golpe atroz: lanza al objetivo 10 pies hacia atrás; tirada de Des o sufre d8 de daño."
+    ],
+    "dire": true,
+    "save": "dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Muskox",
+   "Buey almizclero"
+  ],
+  "pag": 37,
+  "icon": "buffalo-head",
+  "types": [
+   "beast"
+  ],
+  "res": 10,
+  "def": 1,
+  "str": 13,
+  "dex": 4,
+  "wit": 3,
+  "spi": 9,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Horns",
+     "Cuernos"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Dense & strong, covered in shaggy brown hair & with sharp curved horns.",
+     "Denso y fuerte, cubierto de pelo pardo y con cuernos curvos y afilados."
+    ]
+   },
+   {
+    "text": [
+     "Gather in herds & native to colder climates.",
+     "Se reúne en rebaños y es propio de climas fríos."
+    ]
+   },
+   {
+    "text": [
+     "Stampede: If the herd is spooked, charges the nearest target; Dex save to avoid being trampled to death.",
+     "Estampida: si el rebaño se asusta, embiste al objetivo más cercano; tirada de Des para no morir pisoteado."
+    ],
+    "save": "dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Muspelhound",
+   "Sabueso de Muspel"
+  ],
+  "pag": 37,
+  "icon": "hound",
+  "types": [
+   "demon"
+  ],
+  "res": 5,
+  "def": 1,
+  "str": 12,
+  "dex": 14,
+  "wit": 6,
+  "spi": 10,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Fire breath",
+     "Aliento de fuego"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "20ft",
+    "ranged": true,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Muscular dog-like demon the size of a pony, wreathed in fire & smoke.",
+     "Demonio musculoso con aspecto de perro, del tamaño de un poni, envuelto en fuego y humo."
+    ]
+   },
+   {
+    "text": [
+     "Normally dwells in the fire realm, may spontaneously appear near lava flows.",
+     "Suele vivir en el reino del fuego y puede aparecer de repente cerca de coladas de lava."
+    ]
+   },
+   {
+    "text": [
+     "Immune to fire; weak to ice.",
+     "Inmune al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "When defeated, 1 in 6 chance of exploding for d6 Str damage.",
+     "Cuando cae, 1 de 6 de que explote y cause d6 de daño a la Fue."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "ice"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {
+   "die": "1d6",
+   "max": 1,
+   "line": 3
+  }
+ },
+ {
+  "name": [
+   "Grave newt",
+   "Tritón de tumba"
+  ],
+  "pag": 38,
+  "icon": "gecko",
+  "types": [
+   "horror"
+  ],
+  "res": 7,
+  "def": 1,
+  "str": 12,
+  "dex": 12,
+  "wit": 4,
+  "spi": 10,
+  "speed": 25,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Curse breath",
+     "Aliento maldito"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous grey & yellow mottled amphibian the size of a longship, with a broad head & ridged skin.",
+     "Anfibio enorme, moteado en gris y amarillo, del tamaño de un drakkar, de cabeza ancha y piel rugosa."
+    ]
+   },
+   {
+    "text": [
+     "Typically found underground or in cairns, drawn by death & decay.",
+     "Suele encontrarse bajo tierra o en túmulos, atraído por la muerte y la podredumbre."
+    ]
+   },
+   {
+    "text": [
+     "Curse breath: Emits reeking black cloud (10ft, 3 rounds), causing d6 damage per round; target is cursed after 2 rounds.",
+     "Aliento maldito: emite una nube negra y hedionda (10 pies, 3 asaltos) que causa d6 de daño por asalto; el objetivo queda maldito tras 2 asaltos."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Niflmare",
+   "Yegua de la niebla"
+  ],
+  "pag": 38,
+  "icon": "horse-head",
+  "types": [
+   "demon"
+  ],
+  "res": 6,
+  "def": 2,
+  "str": 14,
+  "dex": 14,
+  "wit": 10,
+  "spi": 12,
+  "speed": 45,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Flaming hooves",
+     "Cascos llameantes"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Intelligent horse-like demon with burning red eyes, smouldering nostrils, & flaming hooves.",
+     "Demonio inteligente con aspecto de caballo, de ojos rojos ardientes, ollares humeantes y cascos en llamas."
+    ]
+   },
+   {
+    "text": [
+     "Used as steeds by powerful undead or demons.",
+     "Sirve de montura a muertos vivientes o demonios poderosos."
+    ]
+   },
+   {
+    "text": [
+     "Breathes thick cloud of acrid smoke; imposes damage disadvantage in melee.",
+     "Exhala una densa nube de humo acre; impone desventaja al daño cuerpo a cuerpo."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Giant octopus",
+   "Pulpo gigante"
+  ],
+  "pag": 39,
+  "icon": "octopus",
+  "types": [
+   "beast"
+  ],
+  "res": 8,
+  "str": 14,
+  "dex": 16,
+  "wit": 8,
+  "spi": 8,
+  "speed": 50,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Tentacles",
+     "Tentáculos"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Soft-bodied mollusc with elongated head & 8 dexterous limbs.",
+     "Molusco de cuerpo blando, cabeza alargada y 8 hábiles extremidades."
+    ]
+   },
+   {
+    "text": [
+     "Extremely intelligent; dwells in salt-water near coastal settlements, typically solitary.",
+     "Muy inteligente; vive en agua salada cerca de asentamientos costeros y suele ser solitario."
+    ]
+   },
+   {
+    "text": [
+     "Can attack up to 8 nearby creatures.",
+     "Puede atacar hasta a 8 criaturas cercanas."
+    ]
+   },
+   {
+    "text": [
+     "Weak to lightning.",
+     "Débil al rayo."
+    ]
+   },
+   {
+    "text": [
+     "When threatened, releases a cloud of ink to distract foes for an easier escape.",
+     "Cuando se siente amenazado, suelta una nube de tinta que distrae a sus enemigos y le facilita la huida."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "lightning"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Ogre",
+   "Ogro"
+  ],
+  "pag": 39,
+  "icon": "ogre",
+  "types": [
+   "horror"
+  ],
+  "res": 6,
+  "def": 1,
+  "str": 13,
+  "dex": 8,
+  "wit": 6,
+  "spi": 8,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Club",
+     "Garrote"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Brutish troll twice the size of a human, with enlarged head, gnarled muscles, & toughened skin.",
+     "Trol brutal del doble del tamaño de un humano, de cabeza enorme, músculos nudosos y piel endurecida."
+    ]
+   },
+   {
+    "text": [
+     "Dwells alone in caves, venturing out to devour smaller creatures & collect their bones.",
+     "Vive solo en cuevas y sale para devorar criaturas menores y coleccionar sus huesos."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Target's limb is broken, suffer d6 Dex damage.",
+     "Golpe atroz: se rompe una extremidad del objetivo, que sufre d6 de daño a la Des."
+    ],
+    "dire": true,
+    "dmg": "1d6 dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Bone ooze",
+   "Cieno de hueso"
+  ],
+  "pag": 40,
+  "icon": "slime",
+  "types": [
+   "undead",
+   "ooze"
+  ],
+  "res": 12,
+  "str": 11,
+  "dex": 5,
+  "wit": 3,
+  "spi": 3,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Slam",
+     "Embate"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bone spear",
+     "Lanza de hueso"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "10ft",
+    "ranged": true
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Rotting bones surrounded by pale translucent sludge.",
+     "Huesos podridos rodeados de un fango pálido y translúcido."
+    ]
+   },
+   {
+    "text": [
+     "Moves along walls & across ceilings.",
+     "Se mueve por paredes y techos."
+    ]
+   },
+   {
+    "text": [
+     "Melee attacks splits the ooze in two, sharing Res & Str.",
+     "Los ataques cuerpo a cuerpo dividen el cieno en dos, que se reparten la Res y la Fue."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Fire ooze",
+   "Cieno de fuego"
+  ],
+  "pag": 40,
+  "icon": "lava",
+  "types": [
+   "ooze"
+  ],
+  "res": 12,
+  "str": 11,
+  "dex": 5,
+  "wit": 3,
+  "spi": 3,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Slam",
+     "Embate"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Fire stream",
+     "Chorro de fuego"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "10ft",
+    "ranged": true,
+    "element": "fire"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "White-hot formless shape burns with red & orange fire.",
+     "Forma sin contorno al rojo blanco que arde con fuego rojo y naranja."
+    ]
+   },
+   {
+    "text": [
+     "Moves along walls & across ceilings.",
+     "Se mueve por paredes y techos."
+    ]
+   },
+   {
+    "text": [
+     "Melee attacks splits the ooze in two, sharing Res & Str.",
+     "Los ataques cuerpo a cuerpo dividen el cieno en dos, que se reparten la Res y la Fue."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to fire; weak to ice.",
+     "Resistente al fuego; débil al hielo."
+    ]
+   },
+   {
+    "text": [
+     "Fire stream: Coats target in burning slime, causing d6 damage every round; action to extinguish.",
+     "Chorro de fuego: cubre al objetivo de baba ardiente que causa d6 de daño cada asalto; hace falta una acción para apagarla."
+    ]
+   }
+  ],
+  "resist": [
+   "fire"
+  ],
+  "weak": [
+   "ice"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Poison ooze",
+   "Cieno venenoso"
+  ],
+  "pag": 40,
+  "icon": "vile-fluid",
+  "types": [
+   "ooze"
+  ],
+  "res": 12,
+  "str": 11,
+  "dex": 5,
+  "wit": 3,
+  "spi": 3,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Slam",
+     "Embate"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Poison stream",
+     "Chorro de veneno"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "10ft",
+    "ranged": true,
+    "element": "poison"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Formless green shape with fang fragments floating inside.",
+     "Forma verde sin contorno, con fragmentos de colmillos flotando en su interior."
+    ]
+   },
+   {
+    "text": [
+     "Moves along walls & across ceilings.",
+     "Se mueve por paredes y techos."
+    ]
+   },
+   {
+    "text": [
+     "Melee attacks splits the ooze in two, sharing Res & Str.",
+     "Los ataques cuerpo a cuerpo dividen el cieno en dos, que se reparten la Res y la Fue."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to poison.",
+     "Resistente al veneno."
+    ]
+   },
+   {
+    "text": [
+     "Poison stream: Coats target in green slime; Str save to avoid being poisoned.",
+     "Chorro de veneno: cubre al objetivo de baba verde; tirada de Fue para no quedar envenenado."
+    ],
+    "save": "str",
+    "effect": "poisoned"
+   }
+  ],
+  "resist": [
+   "poison"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Purple ooze",
+   "Cieno púrpura"
+  ],
+  "pag": 41,
+  "icon": "gooey-impact",
+  "types": [
+   "ooze"
+  ],
+  "res": 12,
+  "str": 11,
+  "dex": 5,
+  "wit": 3,
+  "spi": 3,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Slam",
+     "Embate"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Acid stream",
+     "Chorro de ácido"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "10ft",
+    "ranged": true
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Formless sickly purple shape, dented & broken metal fragments floating within.",
+     "Forma sin contorno de un púrpura enfermizo, con trozos de metal abollado y roto flotando dentro."
+    ]
+   },
+   {
+    "text": [
+     "Moves along walls & across ceilings.",
+     "Se mueve por paredes y techos."
+    ]
+   },
+   {
+    "text": [
+     "Melee attacks splits the ooze in two, sharing Res & Str.",
+     "Los ataques cuerpo a cuerpo dividen el cieno en dos, que se reparten la Res y la Fue."
+    ]
+   },
+   {
+    "text": [
+     "Acid stream: Coats key item in acid, Dex save to avoid; action to clean off.",
+     "Chorro de ácido: cubre de ácido el objeto clave, tirada de Des para evitarlo; hace falta una acción para limpiarlo."
+    ],
+    "save": "dex"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Shield ooze",
+   "Cieno de escudo"
+  ],
+  "pag": 41,
+  "icon": "shield-bash",
+  "types": [
+   "ooze"
+  ],
+  "res": 15,
+  "def": 3,
+  "str": 10,
+  "dex": 5,
+  "wit": 3,
+  "spi": 3,
+  "speed": 15,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Shield slam",
+     "Golpe de escudo"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Shimmering red sludge protected by enormous greatshield.",
+     "Fango rojo reluciente protegido por un escudo enorme."
+    ]
+   },
+   {
+    "text": [
+     "Loses armour benefit when attacked from the rear.",
+     "Pierde la protección de su armadura si se le ataca por la espalda."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Str save or be knocked to the ground.",
+     "Golpe atroz: tirada de Fue o cae al suelo."
+    ],
+    "dire": true,
+    "save": "str",
+    "effect": "prone"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Reaver",
+   "Saqueador"
+  ],
+  "pag": 42,
+  "icon": "skull-crossed-bones",
+  "types": [
+   "undead"
+  ],
+  "res": 6,
+  "def": 1,
+  "str": 10,
+  "dex": 11,
+  "wit": 9,
+  "spi": 4,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Hand axe",
+     "Hacha de mano"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": true,
+    "range": "30ft",
+    "ranged": true
+   },
+   {
+    "name": [
+     "Crush",
+     "Destrozar"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Grim-faced, grey skin & grey armour; cunning undead warrior, remnant of the great war against the living.",
+     "De rostro sombrío, piel gris y armadura gris; astuto guerrero no muerto, vestigio de la gran guerra contra los vivos."
+    ]
+   },
+   {
+    "text": [
+     "Roams the lands in packs of 6 or more, stalking & killing all living creatures.",
+     "Vaga por las tierras en manadas de 6 o más, acechando y matando a todo ser vivo."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to mundane damage.",
+     "Resistente al daño mundano."
+    ]
+   },
+   {
+    "text": [
+     "Crush: Attempts to smash their foe's mead flask; Dex save to avoid, failure means losing all remaining sips.",
+     "Destrozar: intenta romper el cuerno de hidromiel de su enemigo; tirada de Des para evitarlo; si falla, pierde todos los tragos que le quedan."
+    ],
+    "save": "dex"
+   }
+  ],
+  "resist": [
+   "mundane"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Otter",
+   "Nutria"
+  ],
+  "pag": 42,
+  "icon": "beaver",
+  "types": [
+   "beast"
+  ],
+  "res": 5,
+  "str": 4,
+  "dex": 14,
+  "wit": 4,
+  "spi": 12,
+  "speed": 30,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Tail",
+     "Cola"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Slender grey & brown sea mammal with lithe body & short limbs ending in webbed feet.",
+     "Esbelto mamífero marino gris y pardo, de cuerpo ágil y extremidades cortas con pies palmeados."
+    ]
+   },
+   {
+    "text": [
+     "Skilled water hunter, curious & playful; usually found in cold waters.",
+     "Hábil cazadora acuática, curiosa y juguetona; suele encontrarse en aguas frías."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Sasquatch",
+   "Sasquatch"
+  ],
+  "pag": 42,
+  "icon": "sasquatch",
+  "types": [
+   "spirit"
+  ],
+  "res": 4,
+  "def": 1,
+  "str": 14,
+  "dex": 10,
+  "wit": 6,
+  "spi": 12,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Reek",
+     "Hedor"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Towering, shaggy troll larger than a bear, covered in thick brown hair & with vicious claws.",
+     "Trol imponente y peludo, mayor que un oso, cubierto de pelo pardo espeso y con garras crueles."
+    ]
+   },
+   {
+    "text": [
+     "Solitary, typically found in forest or mountains.",
+     "Solitario, suele encontrarse en bosques o montañas."
+    ]
+   },
+   {
+    "text": [
+     "Reek: Coats foes in reeking breath, binding to skin for 2 days; Spi save to avoid fleeing in disgust.",
+     "Hedor: cubre a sus enemigos con un aliento apestoso que se pega a la piel 2 días; tirada de Esp para no huir de asco."
+    ],
+    "save": "spi"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Giant scorpion",
+   "Escorpión gigante"
+  ],
+  "pag": 44,
+  "icon": "scorpion",
+  "types": [
+   "horror"
+  ],
+  "res": 4,
+  "def": 2,
+  "str": 12,
+  "dex": 12,
+  "wit": 4,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Pinzas"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Sting",
+     "Aguijón"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Horse-sized arachnid, dense armour & with an enormous stinging tail.",
+     "Arácnido del tamaño de un caballo, de armadura densa y con una enorme cola con aguijón."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in drylands & within caverns; highly territorial & aggressive.",
+     "Vive en tierras áridas y dentro de cavernas; muy territorial y agresivo."
+    ]
+   },
+   {
+    "text": [
+     "Sting: Imposing tail injects venom into the target; Str save to avoid.",
+     "Aguijón: la imponente cola inyecta veneno en el objetivo; tirada de Fue para evitarlo."
+    ],
+    "save": "str",
+    "effect": "poisoned"
+   },
+   {
+    "text": [
+     "Dire strike (sting): Poison instantly kills the target.",
+     "Golpe atroz (aguijón): el veneno mata al objetivo al instante."
+    ],
+    "dire": true,
+    "attack": 1
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Seafolk (margygur/marmennill)",
+   "Gente del mar (margygur/marmennill)"
+  ],
+  "pag": 44,
+  "icon": "triton-head",
+  "types": [
+   "humanoid"
+  ],
+  "res": 6,
+  "str": 8,
+  "dex": 13,
+  "wit": 12,
+  "spi": 11,
+  "speed": 40,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Spear",
+     "Lanza"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Tail",
+     "Cola"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Grey-skinned humanoid with human head, torso, & arms but the silvery scales & wide-finned tail of a fish.",
+     "Humanoide de piel gris con cabeza, torso y brazos humanos, pero con las escamas plateadas y la ancha cola de un pez."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in the deep, cold waters of the sea; nomadic, moves in groups of 4-5.",
+     "Vive en las aguas frías y profundas del mar; nómada, se mueve en grupos de 4 o 5."
+    ]
+   },
+   {
+    "text": [
+     "Able to read patterns of the skein but can rarely interpret the visions of non-seafolk.",
+     "Puede leer los dibujos de la madeja, pero rara vez interpreta las visiones de quienes no son gente del mar."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Sealhead (selkolla)",
+   "Cabeza de foca (selkolla)"
+  ],
+  "pag": 45,
+  "icon": "walrus-head",
+  "types": [
+   "spirit"
+  ],
+  "res": 4,
+  "str": 9,
+  "dex": 14,
+  "wit": 14,
+  "spi": 12,
+  "speed": 40,
+  "move": "swim",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Slender figure with a human body but the head of a grey speckled seal, with reaching whiskers and bright eyes.",
+     "Figura esbelta de cuerpo humano pero con la cabeza de una foca gris moteada, de largos bigotes y ojos brillantes."
+    ]
+   },
+   {
+    "text": [
+     "Tragic figure once frolicked in the sea but tricked into giving up their sealskin.",
+     "Figura trágica que antaño retozaba en el mar, hasta que la engañaron para que entregara su piel de foca."
+    ]
+   },
+   {
+    "text": [
+     "Rare, occasionally found swimming in cold waters & sunning on rocky beaches.",
+     "Rara; a veces se la ve nadando en aguas frías o tomando el sol en playas rocosas."
+    ]
+   },
+   {
+    "text": [
+     "Transforms back into a seal if reunited with their sealskin.",
+     "Vuelve a convertirse en foca si recupera su piel de foca."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Sea reek (hafgufa)",
+   "Vaho del mar (hafgufa)"
+  ],
+  "pag": 47,
+  "icon": "sea-serpent",
+  "types": [
+   "legendary"
+  ],
+  "res": 4,
+  "def": 4,
+  "str": 20,
+  "dex": 3,
+  "wit": 16,
+  "spi": 16,
+  "speed": 1,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Devour",
+     "Devorar"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Steam",
+     "Vapor"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Unique, legendary sea creature often mistaken for a small island, lush trees growing on the surface, gargantuan fin protruding like a jagged mountain range on its back.",
+     "Única, criatura marina legendaria que a menudo se confunde con una isla pequeña, con árboles frondosos en la superficie y una aleta gigantesca que sobresale de su lomo como una cordillera dentada."
+    ]
+   },
+   {
+    "text": [
+     "Devious & intelligent, feeds on wayward ships & eager explorers.",
+     "Taimada e inteligente, se alimenta de barcos extraviados y exploradores impacientes."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks & resistant to magical attacks.",
+     "Inmune a los ataques mundanos y resistente a los ataques mágicos."
+    ]
+   },
+   {
+    "text": [
+     "Legendary: Critical damage saves made with advantage.",
+     "Legendaria: hace con ventaja las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Devour: All ships are swallowed whole, tumbling into the belly of the beast.",
+     "Devorar: se traga enteros todos los barcos, que caen rodando a su vientre."
+    ]
+   },
+   {
+    "text": [
+     "Steam: If attacked, expels blistering clouds of super-heated steam that billow across the nearby seas, obstructing vision for 1 day.",
+     "Vapor: si la atacan, expulsa nubes abrasadoras de vapor que se extienden por los mares cercanos y tapan la visión durante 1 día."
+    ]
+   }
+  ],
+  "resist": [
+   "magic"
+  ],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "always",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Grim seer",
+   "Vidente siniestra"
+  ],
+  "pag": 48,
+  "icon": "witch-face",
+  "types": [
+   "horror"
+  ],
+  "res": 10,
+  "str": 13,
+  "dex": 12,
+  "wit": 16,
+  "spi": 6,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Ritual knife",
+     "Cuchillo ritual"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Enfeeble",
+     "Debilitar"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Appears as stooped old woman with scraggly white hair & crooked teeth, with black eyes & horrid breath.",
+     "Parece una anciana encorvada de pelo blanco y ralo, dientes torcidos, ojos negros y aliento horrible."
+    ]
+   },
+   {
+    "text": [
+     "True form is a hunched, spindly black-skinned troll with sickly black hair & white eyes, elongated arms reaching with hideous gnarled talons.",
+     "Su forma verdadera es una trol encorvada y larguirucha de piel negra, pelo negro enfermizo y ojos blancos, con brazos alargados que acaban en espantosas garras nudosas."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in dead forests, craves human flesh.",
+     "Vive en bosques muertos y ansía carne humana."
+    ]
+   },
+   {
+    "text": [
+     "Immune to all seer spells, resistant to mundane damage.",
+     "Inmune a todos los conjuros de vidente, resistente al daño mundano."
+    ]
+   },
+   {
+    "text": [
+     "Enfeeble: While disguised, provides food & drink to travellers; if imbibed, target's Str is reduced to 1, making for an easier meal.",
+     "Debilitar: disfrazada, ofrece comida y bebida a los viajeros; si el objetivo la toma, su Fue se reduce a 1 y es una comida más fácil."
+    ]
+   }
+  ],
+  "resist": [
+   "mundane"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Swamp seer",
+   "Vidente del pantano"
+  ],
+  "pag": 49,
+  "icon": "swamp",
+  "types": [
+   "horror"
+  ],
+  "res": 12,
+  "str": 16,
+  "dex": 12,
+  "wit": 16,
+  "spi": 14,
+  "speed": 50,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Cursed talons",
+     "Garras malditas"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Whisper",
+     "Susurro"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Gaze",
+     "Mirada"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Appears as a delicate old woman with long silvery hair, bright eyes, & angelic face.",
+     "Parece una delicada anciana de largo pelo plateado, ojos brillantes y rostro angelical."
+    ]
+   },
+   {
+    "text": [
+     "True form is too hideous for a mortal mind to perceive, constantly shifting, skin bulging, hair hissing around a grotesque form.",
+     "Su forma verdadera es demasiado horrenda para una mente mortal: cambia sin cesar, con la piel abultada y el pelo siseando alrededor de una figura grotesca."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in lost & abandoned places, feeding on old magic from the broken world.",
+     "Vive en lugares perdidos y abandonados, donde se alimenta de la magia antigua del mundo roto."
+    ]
+   },
+   {
+    "text": [
+     "Immune to all seer spells, resistant to mundane damage.",
+     "Inmune a todos los conjuros de vidente, resistente al daño mundano."
+    ]
+   },
+   {
+    "text": [
+     "Whisper: While disguised, the old woman whispers suggestions to travellers; Wit save or be compelled to follow the instruction.",
+     "Susurro: disfrazada, la anciana susurra sugerencias a los viajeros; tirada de Ing o te ves obligado a obedecer."
+    ],
+    "save": "wit"
+   },
+   {
+    "text": [
+     "Gaze: Those who meet the gaze fall into nothing; target must make a Spi save or die.",
+     "Mirada: quienes la miran a los ojos caen en la nada; el objetivo hace una tirada de Esp o muere."
+    ],
+    "save": "spi"
+   },
+   {
+    "text": [
+     "Dire strike (talons): Target is cursed & permanently loses 1 Vigour.",
+     "Golpe atroz (garras): el objetivo queda maldito y pierde 1 de Vigor de forma permanente."
+    ],
+    "dire": true,
+    "attack": 0,
+    "effect": "cursed"
+   }
+  ],
+  "resist": [
+   "mundane"
+  ],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Shade",
+   "Sombra"
+  ],
+  "pag": 50,
+  "icon": "half-dead",
+  "types": [
+   "undead"
+  ],
+  "res": 3,
+  "str": 10,
+  "dex": 8,
+  "wit": 9,
+  "spi": 4,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claw",
+     "Garra"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Hollow dead devoid of humanity; a shadow of the person that was.",
+     "Muerto hueco, carente de humanidad; una sombra de la persona que fue."
+    ]
+   },
+   {
+    "text": [
+     "Drawn to the living, gathers in hordes.",
+     "Lo atraen los vivos y se reúne en hordas."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Faded shade",
+   "Sombra desvanecida"
+  ],
+  "pag": 50,
+  "icon": "haunting",
+  "types": [
+   "undead"
+  ],
+  "res": 4,
+  "str": 8,
+  "dex": 8,
+  "wit": 2,
+  "spi": 2,
+  "speed": 40,
+  "move": "fly",
+  "attacks": [
+   {
+    "name": [
+     "Spectral touch",
+     "Toque espectral"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "When a shade fades to nothing, some become an echo of their former self.",
+     "Cuando una sombra se desvanece en la nada, algunas se convierten en un eco de lo que fueron."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane attacks, charms & sleep.",
+     "Inmune a los ataques mundanos, los encantos y el sueño."
+    ]
+   },
+   {
+    "text": [
+     "Spectral touch: Ethereal hand reaches out to wrap around their foe's heart; target gains 1 Fatigue.",
+     "Toque espectral: una mano etérea se extiende y envuelve el corazón de su enemigo; el objetivo gana 1 de Fatiga."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Target loses d4 Str; if reduced to 0 Str, they become a shadow.",
+     "Golpe atroz: el objetivo pierde d4 Fue; si queda con 0 Fue, se convierte en una sombra."
+    ],
+    "dire": true,
+    "dmg": "1d4 str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Shambling mound",
+   "Montículo errante"
+  ],
+  "pag": 50,
+  "icon": "shambling-mound",
+  "types": [
+   "spirit"
+  ],
+  "res": 9,
+  "str": 15,
+  "dex": 6,
+  "wit": 4,
+  "spi": 8,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Fists",
+     "Puños"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Vine",
+     "Enredadera"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "20ft",
+    "ranged": true
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Living mound of vegetation as tall as the trees, with a rough humanoid shape.",
+     "Montículo viviente de vegetación, alto como los árboles, de forma vagamente humanoide."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in dark swamps & caverns, plant flesh home to insects & fungi.",
+     "Vive en pantanos oscuros y cavernas; su carne vegetal alberga insectos y hongos."
+    ]
+   },
+   {
+    "text": [
+     "Resistant to physical attacks; weak to fire.",
+     "Resistente a los ataques físicos; débil al fuego."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (vine): Strangles the target; Str save vs. d4 Str damage every round.",
+     "Golpe atroz (enredadera): estrangula al objetivo; tirada de Fue contra d4 de daño a la Fue cada asalto."
+    ],
+    "dire": true,
+    "attack": 1,
+    "save": "str",
+    "dmg": "1d4 str"
+   }
+  ],
+  "resist": [
+   "mundane"
+  ],
+  "weak": [
+   "fire"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Skeleton",
+   "Esqueleto"
+  ],
+  "pag": 51,
+  "icon": "skeleton-inside",
+  "types": [
+   "undead"
+  ],
+  "res": 8,
+  "str": 10,
+  "dex": 8,
+  "wit": 4,
+  "spi": 4,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Spear",
+     "Lanza"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Pale bones picked clean, maniacal grin underneath empty sockets.",
+     "Huesos pálidos y limpios, con una sonrisa maníaca bajo las cuencas vacías."
+    ]
+   },
+   {
+    "text": [
+     "A hollow clatter warns when they're near.",
+     "Un repiqueteo hueco avisa cuando está cerca."
+    ]
+   },
+   {
+    "text": [
+     "Roll d12 when defeated; on a 1, reforms at half max Res.",
+     "Tira d12 cuando caiga; con un 1, se rehace con la mitad de su Res máxima."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {
+   "die": "1d12",
+   "max": 1,
+   "reform": true,
+   "line": 2
+  }
+ },
+ {
+  "name": [
+   "Bonewheel skeleton",
+   "Esqueleto de rueda de huesos"
+  ],
+  "pag": 51,
+  "icon": "spiked-halo",
+  "types": [
+   "undead"
+  ],
+  "res": 6,
+  "str": 8,
+  "dex": 12,
+  "wit": 4,
+  "spi": 4,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Spikes",
+     "Púas"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Roll",
+     "Rodar"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false,
+    "veces": 3
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Laughing skeleton carrying a vicious spiked wheel.",
+     "Esqueleto risueño que lleva una cruel rueda con púas."
+    ]
+   },
+   {
+    "text": [
+     "Rolling attack shreds anything in its path.",
+     "Su ataque rodante hace trizas todo lo que encuentra a su paso."
+    ]
+   },
+   {
+    "text": [
+     "Roll: Roll d6 3 times & take the highest result for damage.",
+     "Rodar: tira 3 veces d6 y quédate con el resultado más alto como daño."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Giant skeleton",
+   "Esqueleto gigante"
+  ],
+  "pag": 51,
+  "icon": "raise-skeleton",
+  "types": [
+   "undead"
+  ],
+  "res": 16,
+  "str": 14,
+  "dex": 9,
+  "wit": 4,
+  "spi": 4,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Greatsword",
+     "Mandoble"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Colossal skeleton towers with slow malice.",
+     "Esqueleto colosal que se yergue con lenta malicia."
+    ]
+   },
+   {
+    "text": [
+     "Wind shrieks through hollow bones.",
+     "El viento chilla a través de sus huesos huecos."
+    ]
+   },
+   {
+    "text": [
+     "Roll d12 when defeated; on a 1-2, reforms at half max Res.",
+     "Tira d12 cuando caiga; con 1-2, se rehace con la mitad de su Res máxima."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {
+   "die": "1d12",
+   "max": 2,
+   "reform": true,
+   "line": 2
+  }
+ },
+ {
+  "name": [
+   "Adder",
+   "Víbora"
+  ],
+  "pag": 52,
+  "icon": "snake",
+  "types": [
+   "beast"
+  ],
+  "res": 4,
+  "str": 8,
+  "dex": 12,
+  "wit": 3,
+  "spi": 10,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Black, flat-headed snake as long as a spear & as thick as a forearm.",
+     "Serpiente negra de cabeza plana, larga como una lanza y gruesa como un antebrazo."
+    ]
+   },
+   {
+    "text": [
+     "Lives in tall grasses & hillsides; generally docile unless disturbed.",
+     "Vive entre hierbas altas y laderas; en general es dócil salvo que se la moleste."
+    ]
+   },
+   {
+    "text": [
+     "Can attack 2 targets in the same round, due to its great speed.",
+     "Puede atacar a 2 objetivos en el mismo asalto por su gran velocidad."
+    ]
+   },
+   {
+    "text": [
+     "Bite is venomous, 1 in 6 chance of poison.",
+     "Su mordisco es venenoso, 1 de 6 de envenenar."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Corpse spider",
+   "Araña de los cadáveres"
+  ],
+  "pag": 52,
+  "icon": "spider-alt",
+  "types": [
+   "horror"
+  ],
+  "res": 9,
+  "str": 8,
+  "dex": 12,
+  "wit": 6,
+  "spi": 6,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Wolf-sized spider with blood red markings; feeds on the dead.",
+     "Araña del tamaño de un lobo, con marcas rojo sangre; se alimenta de los muertos."
+    ]
+   },
+   {
+    "text": [
+     "Found underground & near graveyards; burrows inside corpses to feed in secret.",
+     "Se encuentra bajo tierra y cerca de cementerios; excava dentro de los cadáveres para comer en secreto."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Toxin infects the victim (d4 Str damage); if not purged, targets transforms into infested corpse upon death.",
+     "Golpe atroz: la toxina infecta a la víctima (d4 de daño a la Fue); si no se purga, el objetivo se transforma en un cadáver infestado al morir."
+    ],
+    "dire": true,
+    "dmg": "1d4 str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Crushing snake",
+   "Serpiente constrictora"
+  ],
+  "pag": 52,
+  "icon": "snake-bite",
+  "types": [
+   "beast"
+  ],
+  "res": 5,
+  "def": 1,
+  "str": 12,
+  "dex": 14,
+  "wit": 4,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Poison spit",
+     "Escupitajo venenoso"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "10ft",
+    "ranged": true,
+    "element": "poison"
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Mottled grey snake with yellow stripes & round head, the length of a longship & width of a barrel.",
+     "Serpiente gris moteada de franjas amarillas y cabeza redonda, larga como un drakkar y ancha como un barril."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in coastal regions, often hiding in rocks or sand; aggressive & territorial.",
+     "Vive en regiones costeras, a menudo oculta entre rocas o arena; agresiva y territorial."
+    ]
+   },
+   {
+    "text": [
+     "After biting, wraps around the target who must make a Str save or be pinned & take d4 Str damage every round.",
+     "Tras morder, se enrosca en el objetivo, que hace una tirada de Fue o queda inmovilizado y sufre d4 de daño a la Fue cada asalto."
+    ],
+    "save": "str",
+    "dmg": "1d4 str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Giant spider",
+   "Araña gigante"
+  ],
+  "pag": 53,
+  "icon": "hanging-spider",
+  "types": [
+   "horror"
+  ],
+  "res": 14,
+  "def": 1,
+  "str": 15,
+  "dex": 12,
+  "wit": 8,
+  "spi": 6,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claw",
+     "Garra"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Bloated & covered in oozing ulcers, spindly limbs overgrown in spiky hairs",
+     "Hinchada y cubierta de úlceras supurantes, de patas larguiruchas llenas de pelos puntiagudos."
+    ]
+   },
+   {
+    "text": [
+     "Compresses bulk to hide in unexpected places.",
+     "Comprime su cuerpo para esconderse en lugares inesperados."
+    ]
+   },
+   {
+    "text": [
+     "Bite is poisonous, Str save to avoid.",
+     "Su mordisco es venenoso; tirada de Fue para evitarlo."
+    ],
+    "save": "str",
+    "effect": "poisoned"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Realm spider",
+   "Araña de los reinos"
+  ],
+  "pag": 53,
+  "icon": "spider-eye",
+  "types": [
+   "horror"
+  ],
+  "res": 5,
+  "str": 10,
+  "dex": 14,
+  "wit": 6,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d6",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Beam",
+     "Haz"
+    ],
+    "dmg": "",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Pale, translucent spider the size of a horse, shimmering with light & glowing blue eyes.",
+     "Araña pálida y translúcida del tamaño de un caballo, que reluce con luz propia y tiene ojos azules brillantes."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in places where old magic gathers, often protecting lost secrets.",
+     "Vive donde se acumula la magia antigua, a menudo protegiendo secretos perdidos."
+    ]
+   },
+   {
+    "text": [
+     "Every turn, can either attack or phase into another realm, avoiding all damage.",
+     "Cada turno puede atacar o pasar a otro reino y evitar todo el daño."
+    ]
+   },
+   {
+    "text": [
+     "Beam: Brilliant blue beam bursts from the spider's eyes; Spi save to avoid falling into another realm.",
+     "Haz: un haz azul brillante sale de los ojos de la araña; tirada de Esp para no caer en otro reino."
+    ],
+    "save": "spi"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Treant",
+   "Ent"
+  ],
+  "pag": 54,
+  "icon": "evil-tree",
+  "types": [
+   "spirit"
+  ],
+  "res": 10,
+  "def": 1,
+  "str": 12,
+  "dex": 6,
+  "wit": 5,
+  "spi": 12,
+  "speed": 15,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Slam",
+     "Embate"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Lumbering & gangly, toughened bark & lush green foliage.",
+     "Torpe y desgarbado, de corteza endurecida y follaje verde y frondoso."
+    ]
+   },
+   {
+    "text": [
+     "Watches silently from the forests for those who cut or burn too much.",
+     "Vigila en silencio desde los bosques a quienes talan o queman demasiado."
+    ]
+   },
+   {
+    "text": [
+     "Weak to fire but risks drawing the attention of others.",
+     "Débil al fuego, pero se corre el riesgo de atraer la atención de otros."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "fire"
+  ],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Troll",
+   "Trol"
+  ],
+  "pag": 54,
+  "icon": "troll",
+  "types": [
+   "humanoid"
+  ],
+  "res": 12,
+  "def": 1,
+  "str": 14,
+  "dex": 9,
+  "wit": 10,
+  "spi": 12,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Club",
+     "Garrote"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Appearance & size varies with age, region, and temperament. Common trolls are larger than most humans, with long hair & pale skin; rarely helpful or friendly.",
+     "Su aspecto y tamaño varían con la edad, la región y el temperamento. Los troles comunes son mayores que la mayoría de humanos, de pelo largo y piel pálida; rara vez son serviciales o amistosos."
+    ]
+   },
+   {
+    "text": [
+     "Lives in close families in caves, protects the land around them.",
+     "Vive en familias unidas, en cuevas, y protege la tierra que lo rodea."
+    ]
+   },
+   {
+    "text": [
+     "As an action, recover lost Res when standing on rock or stone.",
+     "Como acción, recupera la Res perdida si está sobre roca o piedra."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Rock troll",
+   "Trol de roca"
+  ],
+  "pag": 54,
+  "icon": "rock-golem",
+  "types": [
+   "horror"
+  ],
+  "res": 4,
+  "def": 2,
+  "str": 12,
+  "dex": 6,
+  "wit": 6,
+  "spi": 10,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claw",
+     "Garra"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Hunched form with dragging arms & skin of rocky grey stone.",
+     "Figura encorvada que arrastra los brazos, con piel de roca gris."
+    ]
+   },
+   {
+    "text": [
+     "Shunned by all for their brutish nature, even their green kin.",
+     "Todos lo rehúyen por su brutalidad, incluso sus parientes verdes."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Red lichen oozes from target's wounds, Str save to avoid moving at half speed.",
+     "Golpe atroz: un liquen rojo rezuma de las heridas del objetivo; tirada de Fue para no moverse a media velocidad."
+    ],
+    "dire": true,
+    "save": "str",
+    "effect": "halved"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wayfaring turtle",
+   "Tortuga viajera"
+  ],
+  "pag": 55,
+  "icon": "sea-turtle",
+  "types": [
+   "spirit"
+  ],
+  "res": 15,
+  "def": 2,
+  "str": 15,
+  "dex": 6,
+  "wit": 10,
+  "spi": 12,
+  "speed": 10,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d10",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Tidal wave",
+     "Maremoto"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous moss-covered reptile, the size of a longship, with calm, sharp eyes.",
+     "Reptil enorme cubierto de musgo, del tamaño de un drakkar, de ojos tranquilos y agudos."
+    ]
+   },
+   {
+    "text": [
+     "Drifts in ocean currents, stopping to feed from floating sea life.",
+     "Va a la deriva en las corrientes del océano y se detiene a alimentarse de la vida marina que flota."
+    ]
+   },
+   {
+    "text": [
+     "Docile if undisturbed but dangerous if threatened.",
+     "Dócil si no se la molesta, pero peligrosa si se siente amenazada."
+    ]
+   },
+   {
+    "text": [
+     "Tidal wave: Emits enormous wave to repel attackers; if sailing, Wit save to avoid capsize.",
+     "Maremoto: levanta una ola enorme para rechazar a sus atacantes; si navegas, tirada de Ing para no zozobrar."
+    ],
+    "save": "wit"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "River turtle",
+   "Tortuga de río"
+  ],
+  "pag": 55,
+  "icon": "tortoise",
+  "types": [
+   "horror"
+  ],
+  "res": 10,
+  "def": 1,
+  "str": 12,
+  "dex": 8,
+  "wit": 5,
+  "spi": 12,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Jagged yellow & green turtle the size of a thatched house, with a sharp beak & spined tail.",
+     "Tortuga dentada, amarilla y verde, del tamaño de una casa con techo de paja, de pico afilado y cola espinosa."
+    ]
+   },
+   {
+    "text": [
+     "Found around lakes & deep rivers, often remaining motionless for hours to lure in prey.",
+     "Se encuentra en lagos y ríos profundos; a menudo permanece inmóvil durante horas para atraer a su presa."
+    ]
+   },
+   {
+    "text": [
+     "Bite can reach up to 10ft due to elongated neck.",
+     "Su mordisco alcanza hasta 10 pies gracias a su cuello alargado."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Vampire",
+   "Vampiro"
+  ],
+  "pag": 56,
+  "icon": "vampire-dracula",
+  "types": [
+   "undead"
+  ],
+  "res": 12,
+  "str": 16,
+  "dex": 12,
+  "wit": 16,
+  "spi": 6,
+  "speed": 50,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d8",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d10",
+    "magic": true,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Sharp, gangly form, pale & hairless with sharp fangs; hideous face twisted in rage.",
+     "Figura afilada y desgarbada, pálida, sin pelo y de colmillos afilados; rostro horrendo retorcido por la rabia."
+    ]
+   },
+   {
+    "text": [
+     "Sleeps buried in dirt during the day; stalks by the scent of blood at night.",
+     "Duerme enterrado en tierra durante el día; de noche acecha por el olor de la sangre."
+    ]
+   },
+   {
+    "text": [
+     "Exposure to sunlight causes d6 Str damage per round.",
+     "Exponerse a la luz del sol le causa d6 de daño a la Fue por asalto."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane damage, charms, & sleep.",
+     "Inmune al daño mundano, los encantos y el sueño."
+    ]
+   },
+   {
+    "text": [
+     "Regeneration: Regains 4 Res each round. If killed, crumbles to dust, reforming the next nightfall. Permanently killed by sunlight or decapitation.",
+     "Regeneración: recupera 4 Res cada asalto. Si muere, se deshace en polvo y se rehace al caer la noche siguiente. La luz del sol o la decapitación lo matan para siempre."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Drains the target's essence (d6 Str damage), regaining an equal amount of Str; if reduced to 0 Str, target dies & becomes a vampire.",
+     "Golpe atroz: drena la esencia del objetivo (d6 de daño a la Fue) y recupera la misma cantidad de Fue; si el objetivo queda con 0 Fue, muere y se convierte en vampiro."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 4,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Warg",
+   "Warg"
+  ],
+  "pag": 56,
+  "icon": "wolf-howl",
+  "types": [
+   "horror"
+  ],
+  "res": 18,
+  "str": 14,
+  "dex": 12,
+  "wit": 9,
+  "spi": 8,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d12",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Hill-sized wolf with burning eyes & deadly bite.",
+     "Lobo del tamaño de una colina, de ojos ardientes y mordisco mortal."
+    ]
+   },
+   {
+    "text": [
+     "One of the Sons of Fenrir, filled with hunger & vengeance towards men.",
+     "Uno de los Hijos de Fenrir, lleno de hambre y de sed de venganza contra los hombres."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: As enormous jaws can easily maim, target's arm is dismembered.",
+     "Golpe atroz: sus enormes fauces mutilan con facilidad; el objetivo pierde un brazo."
+    ],
+    "dire": true,
+    "effect": "armLost"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Viking",
+   "Vikingo"
+  ],
+  "pag": 56,
+  "icon": "viking-head",
+  "types": [
+   "humanoid"
+  ],
+  "res": 4,
+  "def": 2,
+  "str": 10,
+  "dex": 14,
+  "wit": 9,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Spear",
+     "Lanza"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Nomadic sea-faring raider who sacks coastal settlements & attacks other ships.",
+     "Saqueador nómada de los mares que arrasa asentamientos costeros y ataca otros barcos."
+    ]
+   },
+   {
+    "text": [
+     "Capable of navigating open seas & inland rivers in narrow longships.",
+     "Capaz de navegar por mar abierto y por ríos de interior en estrechos drakkars."
+    ]
+   },
+   {
+    "text": [
+     "When attacking in groups, 1 in 6 chance of including a Viking captain with 10 Res & bearded axe (d8).",
+     "Cuando atacan en grupo, 1 de 6 de que haya un capitán vikingo con 10 Res y hacha barbada (d8)."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Heather-backed whale (Lyngbakr)",
+   "Ballena de lomo de brezo (Lyngbakr)"
+  ],
+  "pag": 58,
+  "icon": "sperm-whale",
+  "types": [
+   "legendary"
+  ],
+  "res": 0,
+  "def": 2,
+  "str": 18,
+  "dex": 9,
+  "wit": 9,
+  "spi": 14,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bludgeon",
+     "Embestida"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Tail",
+     "Cola"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Unique.",
+     "Única."
+    ]
+   },
+   {
+    "text": [
+     "Gargantuan whale covered in lush & beautiful algae in vivid colours of purples, reds, blues, & yellows, appearing like a great island covered in heather floating on the sea.",
+     "Ballena gigantesca cubierta de algas frondosas y hermosas, de vivos colores púrpuras, rojos, azules y amarillos, que parece una gran isla de brezo flotando en el mar."
+    ]
+   },
+   {
+    "text": [
+     "Navigates cold waters & lone inlets, home to a wild & thriving ecosystem.",
+     "Navega por aguas frías y ensenadas solitarias, y alberga un ecosistema salvaje y próspero."
+    ]
+   },
+   {
+    "text": [
+     "Avoids any contact with the human world, preferring to drift alone in a tranquil sea, singing of times long lost.",
+     "Evita todo contacto con el mundo humano; prefiere ir sola a la deriva por un mar tranquilo, cantando sobre tiempos perdidos."
+    ]
+   },
+   {
+    "text": [
+     "Legendary: Critical damage saves made with advantage.",
+     "Legendaria: hace con ventaja las tiradas contra daño crítico."
+    ]
+   },
+   {
+    "text": [
+     "Bludgeon: Capable of destroying even the sturdiest ship that approaches; Wit save to steer ship away from destruction.",
+     "Embestida: capaz de destruir hasta el barco más robusto que se acerque; tirada de Ing para apartar el barco de la destrucción."
+    ],
+    "save": "wit"
+   },
+   {
+    "text": [
+     "Tail: Pushes ships back while simultaneously propelling itself forward & out of range.",
+     "Cola: empuja los barcos hacia atrás a la vez que se impulsa hacia delante y se aleja."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "always",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wolfskin",
+   "Piel de lobo"
+  ],
+  "pag": 60,
+  "icon": "werewolf",
+  "types": [
+   "spirit"
+  ],
+  "res": 8,
+  "def": 1,
+  "str": 14,
+  "dex": 14,
+  "wit": 8,
+  "spi": 12,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Claws",
+     "Garras"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": true,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Terrifying bipedal bear-sized wolf; able to transform into a human, wolf, & something in between.",
+     "Lobo bípedo aterrador del tamaño de un oso; puede transformarse en humano, en lobo y en algo intermedio."
+    ]
+   },
+   {
+    "text": [
+     "Ferocious hunter, tracks by scent; may hunt in packs with regular wolves.",
+     "Cazador feroz que rastrea por el olor; puede cazar en manada con lobos normales."
+    ]
+   },
+   {
+    "text": [
+     "Immune to mundane damage.",
+     "Inmune al daño mundano."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike (bite): Rend foe's throat for d6 Str damage & critical damage save.",
+     "Golpe atroz (mordisco): desgarra la garganta del enemigo, causa d6 de daño a la Fue y obliga a una tirada contra daño crítico."
+    ],
+    "dire": true,
+    "attack": 1,
+    "dmg": "1d6 str"
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [
+   "mundane"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wolf",
+   "Lobo"
+  ],
+  "pag": 60,
+  "icon": "wolf-head",
+  "types": [
+   "beast"
+  ],
+  "res": 4,
+  "str": 9,
+  "dex": 10,
+  "wit": 4,
+  "spi": 8,
+  "speed": 40,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d4",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Dense black & grey fur, yellow eyes; territorial & dangerous in any number.",
+     "Denso pelaje negro y gris, ojos amarillos; territorial y peligroso en cualquier número."
+    ]
+   },
+   {
+    "text": [
+     "Attuned to the rhythm of nature & can sense those that disrupt the balance.",
+     "En sintonía con el ritmo de la naturaleza, percibe a quienes alteran el equilibrio."
+    ]
+   },
+   {
+    "text": [
+     "When in a pack, 1 in 10 chance one is a wolfskin.",
+     "En manada, 1 de 10 de que uno sea un piel de lobo."
+    ]
+   },
+   {
+    "text": [
+     "Dire strike: Howls to signal the pack; 1 in 6 chance another wolf appears.",
+     "Golpe atroz: aúlla para avisar a la manada; 1 de 6 de que aparezca otro lobo."
+    ],
+    "dire": true
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "White worm",
+   "Gusano blanco"
+  ],
+  "pag": 60,
+  "icon": "earth-worm",
+  "types": [
+   "dragon"
+  ],
+  "res": 12,
+  "def": 2,
+  "str": 13,
+  "dex": 9,
+  "wit": 6,
+  "spi": 4,
+  "speed": 30,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d8",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   },
+   {
+    "name": [
+     "Constrict",
+     "Constreñir"
+    ],
+    "dmg": "",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Enormous serpent, with sickly pallid skin & a gaping maw.",
+     "Serpiente enorme, de piel pálida y enfermiza y fauces abiertas."
+    ]
+   },
+   {
+    "text": [
+     "Dwells in the cold & dark; blind, hunts by smell & sound.",
+     "Vive en el frío y la oscuridad; ciega, caza por el olor y el sonido."
+    ]
+   },
+   {
+    "text": [
+     "Immune to ice; weak to fire.",
+     "Inmune al hielo; débil al fuego."
+    ]
+   },
+   {
+    "text": [
+     "Constrict: Until target escapes (Str save), d4 Str damage every round.",
+     "Constreñir: hasta que el objetivo escape (tirada de Fue), d4 de daño a la Fue cada asalto."
+    ],
+    "save": "str",
+    "dmg": "1d4 str"
+   }
+  ],
+  "resist": [],
+  "weak": [
+   "fire"
+  ],
+  "immune": [
+   "ice"
+  ],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": false,
+  "souls": 0,
+  "defeat": {}
+ },
+ {
+  "name": [
+   "Wolverine",
+   "Glotón"
+  ],
+  "pag": 60,
+  "icon": "badger",
+  "types": [
+   "beast"
+  ],
+  "res": 10,
+  "str": 6,
+  "dex": 10,
+  "wit": 3,
+  "spi": 12,
+  "speed": 20,
+  "move": "",
+  "attacks": [
+   {
+    "name": [
+     "Bite",
+     "Mordisco"
+    ],
+    "dmg": "1d6",
+    "magic": false,
+    "blast": false,
+    "dual": false,
+    "range": "",
+    "ranged": false
+   }
+  ],
+  "lines": [
+   {
+    "text": [
+     "Squat, muscular mammal with thick, oily black fur & silver band around the eyes.",
+     "Mamífero achaparrado y musculoso, de pelaje negro, espeso y aceitoso, con una banda plateada alrededor de los ojos."
+    ]
+   },
+   {
+    "text": [
+     "Solitary, roaming in northern forest & mountain regions.",
+     "Solitario, vaga por bosques del norte y regiones montañosas."
+    ]
+   },
+   {
+    "text": [
+     "Fiercely territorial, capable of taking down much larger prey.",
+     "Ferozmente territorial, capaz de abatir presas mucho mayores."
+    ]
+   },
+   {
+    "text": [
+     "Once engaged, fights to the death.",
+     "Una vez entabla combate, lucha hasta la muerte."
+    ]
+   }
+  ],
+  "resist": [],
+  "weak": [],
+  "immune": [],
+  "critAdv": "",
+  "regen": 0,
+  "respawn": true,
+  "souls": 0,
+  "defeat": {}
+ }
+]

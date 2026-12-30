@@ -1,0 +1,6 @@
+<section class="rc-estados">
+  <div class="rc-puestos">{{#each estados}}{{#if puesto}}<button type="button" data-action="estado" data-k="{{k}}" class="rc-si {{#if bueno}}rc-bueno{{/if}}" aria-pressed="true" data-tooltip="{{texto}}" {{#unless ../editable}}disabled{{/unless}}><img src="{{img}}" alt="">{{label}}{{#if quedan}} <b>{{quedan}}</b>{{/if}}</button>{{/if}}{{/each}}</div>
+  {{#if editable}}<details><summary>{{localize "RC.Hoja.estados"}}</summary>
+    <div>{{#each estados}}{{#unless puesto}}<button type="button" data-action="estado" data-k="{{k}}" aria-pressed="false" data-tooltip="{{texto}}"><img src="{{img}}" alt="">{{label}}</button>{{/unless}}{{/each}}</div>
+  </details>{{/if}}
+</section>

@@ -1,0 +1,25 @@
+Runecairn para Foundry VTT / Runecairn for Foundry VTT
+
+CÓDIGO / CODE: licencia MIT. Copyright (c) 2026 elfonochasis
+
+  Se concede permiso, libre de cargos, a cualquier persona que obtenga una copia de este
+  software y de los archivos de documentación asociados para utilizarlo sin restricción,
+  incluidos los derechos a usar, copiar, modificar, fusionar, publicar, distribuir,
+  sublicenciar y vender copias, siempre que este aviso se incluya en todas las copias o
+  partes sustanciales. EL SOFTWARE SE PROPORCIONA «COMO ESTÁ», SIN GARANTÍA DE NINGÚN TIPO.
+
+TEXTO DEL JUEGO / GAME TEXT: Creative Commons BY-SA 4.0
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+  Runecairn, Runecairn: Advanced Rules y Runecairn: Bestiary, © Colin Le Sueur,
+  By Odin's Beard RPG. Runecairn se basa en Cairn, de Yochai Gal.
+  Los textos de tools/monstruos.json, tools/objetos.mjs, tools/reglas.mjs, tools/textos.mjs,
+  module/tablas.mjs, lang/ y los compendios son adaptaciones, con traducción propia al
+  español, y se publican con la misma licencia CC BY-SA 4.0.
+  Game text is adapted from the works above, with an original Spanish translation, and is
+  released under the same CC BY-SA 4.0 licence.
+
+Sistema no oficial: ni Colin Le Sueur ni By Odin's Beard RPG lo han revisado ni lo respaldan.
+Unofficial system, not reviewed or endorsed by Colin Le Sueur or By Odin's Beard RPG.
+
+Arte, iconos y tipografías / Art, icons and fonts: assets/CREDITOS.md

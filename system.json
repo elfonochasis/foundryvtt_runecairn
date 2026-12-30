@@ -1,0 +1,285 @@
+{
+  "id": "runecairn",
+  "title": "Runecairn",
+  "type": "system",
+  "description": "Runecairn, Colin Le Sueur's Soulslike Norse fantasy RPG, in English and Spanish / en español e inglés. Guided creation, reactions, critical damage and omens, Fatigue as slots in your cairn, bonfires and souls, the 110 creatures of the Bestiary, delve generator and rune oracle.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "elfonochasis",
+      "url": "https://github.com/elfonochasis"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "runecairn.mjs"
+  ],
+  "styles": [
+    "styles/runecairn.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "adventurer": {
+        "htmlFields": [
+          "notes"
+        ]
+      },
+      "monster": {
+        "htmlFields": [
+          "notes",
+          "description"
+        ]
+      }
+    },
+    "Item": {
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armour": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "spell": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "relic": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "ring": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "class": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "classes-en",
+      "label": "Classes",
+      "path": "packs/classes-en",
+      "type": "Item",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-en",
+      "label": "Equipment",
+      "path": "packs/equipment-en",
+      "type": "Item",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spells-en",
+      "label": "Spells",
+      "path": "packs/spells-en",
+      "type": "Item",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "monsters-en",
+      "label": "Bestiary",
+      "path": "packs/monsters-en",
+      "type": "Actor",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adventurers-en",
+      "label": "Adventurers and invaders",
+      "path": "packs/adventurers-en",
+      "type": "Actor",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tables-en",
+      "label": "Tables",
+      "path": "packs/tables-en",
+      "type": "RollTable",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rules-en",
+      "label": "Rules at hand",
+      "path": "packs/rules-en",
+      "type": "JournalEntry",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "classes-es",
+      "label": "Clases",
+      "path": "packs/classes-es",
+      "type": "Item",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipment-es",
+      "label": "Equipo",
+      "path": "packs/equipment-es",
+      "type": "Item",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spells-es",
+      "label": "Conjuros",
+      "path": "packs/spells-es",
+      "type": "Item",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "monsters-es",
+      "label": "Bestiario",
+      "path": "packs/monsters-es",
+      "type": "Actor",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "adventurers-es",
+      "label": "Aventureros e invasores",
+      "path": "packs/adventurers-es",
+      "type": "Actor",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tables-es",
+      "label": "Tablas",
+      "path": "packs/tables-es",
+      "type": "RollTable",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "rules-es",
+      "label": "Reglas a mano",
+      "path": "packs/rules-es",
+      "type": "JournalEntry",
+      "system": "runecairn",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Runecairn (English)",
+      "sorting": "m",
+      "color": "#8a130c",
+      "packs": [
+        "classes-en",
+        "equipment-en",
+        "spells-en",
+        "monsters-en",
+        "adventurers-en",
+        "tables-en",
+        "rules-en"
+      ]
+    },
+    {
+      "name": "Runecairn (español)",
+      "sorting": "m",
+      "color": "#8a130c",
+      "packs": [
+        "classes-es",
+        "equipment-es",
+        "spells-es",
+        "monsters-es",
+        "adventurers-es",
+        "tables-es",
+        "rules-es"
+      ]
+    }
+  ],
+  "grid": {
+    "type": 1,
+    "distance": 5,
+    "units": "ft"
+  },
+  "primaryTokenAttribute": "res",
+  "url": "https://github.com/elfonochasis/foundryvtt_runecairn",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip",
+  "license": "LICENSE.txt",
+  "bugs": "https://github.com/elfonochasis/foundryvtt_runecairn/issues",
+  "readme": "https://github.com/elfonochasis/foundryvtt_runecairn#readme"
+}

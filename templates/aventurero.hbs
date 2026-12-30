@@ -1,0 +1,134 @@
+<div class="rc-pagina {{#if muerto}}rc-muerto{{/if}}">
+  <header class="rc-noche">
+    <img class="rc-fondo" src="{{lamina}}" alt="" style="object-position:50% {{encuadre}}%">
+    <button type="button" class="rc-retrato" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
+    <div class="rc-quien">
+      <input class="rc-nombre" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}>
+      {{#if edicion}}
+      <div class="rc-fila">
+        <label class="rc-campo"><span>{{localize "TYPES.Item.class"}}</span><select name="system.clase">{{selectOptions clases selected=s.clase}}</select></label>
+        <label class="rc-campo"><span>{{localize "RC.Papel.papel"}}</span><select name="system.role">{{selectOptions papeles selected=s.role}}</select></label>
+      </div>
+      {{else}}
+      <p class="rc-clase">{{clase}}{{#if papel}} <span>{{papel}}</span>{{/if}}</p>
+      {{#if frase}}<p class="rc-frase">{{frase}}</p>{{/if}}
+      {{/if}}
+    </div>
+    <div class="rc-hogar">
+      <button type="button" class="rc-hoguera" data-action="descansar" {{#unless editable}}disabled{{/unless}}>
+        <svg viewBox="0 0 64 72" aria-hidden="true"><path class="f1" d="M32 4C36 18 52 24 50 44 49 58 40 64 32 64S14 58 14 44C14 32 24 30 24 18c6 4 8 8 8 14 4-6 4-16 0-28z"/><path class="f2" d="M33 30c1 8 9 12 8 21-1 7-5 11-10 11s-10-4-9-11c1-6 7-8 6-15 3 2 4 5 4 8 2-3 2-8 1-14z"/><path class="brasa" d="M8 62l48 8M56 62L8 70"/></svg>
+        <span>{{localize "RC.Boton.descansar"}}</span>
+      </button>
+      {{#if editable}}<button type="button" class="rc-lapiz {{#if edicion}}rc-si{{/if}}" data-action="editar" aria-pressed="{{edicion}}" data-tooltip="{{localize "RC.Hoja.editar"}}" aria-label="{{localize "RC.Hoja.editar"}}"><i class="fa-solid fa-feather" inert></i></button>{{/if}}
+    </div>
+  </header>
+  <div class="rc-sierpe" aria-hidden="true"><svg class="cabeza" viewBox="0 0 74 48"><path d="M74 10H44C30 10 24 2 12 4 4 6 1 13 3 20c8-3 15-2 21 2C17 25 10 27 5 34c10 5 22 4 32 2h37z"/><circle cx="31" cy="17" r="3"/><path class="len" d="M3 25c-2 6 4 8 0 14M3 25"/></svg><span>{{runas}}</span><svg class="cola" viewBox="0 0 74 48"><path d="M0 10h30c18 0 30 8 30 18s-10 14-17 11-7-13 0-13c4 0 5 4 3 6 6 1 7-8-3-9-9 0-13 13-13 13H0z"/></svg></div>
+
+  {{#if sinCrear}}<div class="rc-aviso"><p>{{localize "RC.Creacion.vacia"}}</p><button type="button" class="rc-boton" data-action="crear"><i class="fa-solid fa-dice" inert></i>{{localize "RC.Creacion.titulo"}}</button></div>{{/if}}
+  {{#if muerto}}<div class="rc-aviso rc-a-muerte"><p>{{localize "RC.Muerte.estas"}}</p><button type="button" class="rc-boton" data-action="despertar"><i class="fa-solid fa-fire" inert></i>{{localize "RC.Muerte.boton"}}</button></div>{{/if}}
+
+  <section class="rc-vital">
+    <div class="rc-menhires">
+      {{#each caracteristicas}}
+      <div class="rc-menhir rc-m{{i}} {{#if menos}}rc-menos{{/if}}">
+        <button type="button" data-action="salvar" data-k="{{k}}" data-tooltip="{{ayuda}}"><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><use href="#rc-piedra-{{i}}"/></svg><strong>{{v}}</strong>{{#if menos}}<s>{{max}}</s>{{/if}}<span>{{label}}</span></button>
+        {{#if ../edicion}}<div class="rc-par"><input type="number" name="system.{{k}}.value" value="{{v}}" min="0" aria-label="{{label}}"><input type="number" name="system.{{k}}.max" value="{{max}}" min="0" aria-label="{{localize "RC.Hoja.maximo" c=label}}"></div>{{/if}}
+      </div>
+      {{/each}}
+    </div>
+    <div class="rc-res {{#if pocaRes}}rc-poca{{/if}}">
+      <div class="rc-resnum"><label for="{{actor.id}}-res">{{localize "RC.Hoja.res"}}</label><input id="{{actor.id}}-res" type="text" inputmode="numeric" data-relativo value="{{s.res.value}}" data-tooltip="{{localize "RC.Hoja.relativo"}}" {{#unless editable}}disabled{{/unless}}><span>/ {{s.res.max}}</span>{{#if s.temp}}<em>+{{s.temp}}</em>{{/if}}</div>
+      <div class="rc-barra" style="--pct:{{resPct}}%"><i></i></div>
+      <dl>
+        <div><dt>{{localize "RC.Hoja.vigour"}}</dt><dd class="rc-llamas">{{#each llamas}}<button type="button" data-action="vigor" data-n="{{n}}" class="{{#unless viva}}rc-apagada{{/unless}}" {{#unless ../edicion}}tabindex="-1"{{/unless}} aria-label="{{localize "RC.Hoja.vigour"}} {{n}}"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 1c2 6 9 9 8 18-1 6-4 9-8 9s-9-3-8-9c0-5 5-6 4-12 3 2 4 4 4 7 2-3 2-7 0-13z"/></svg></button>{{/each}}</dd></div>
+        <div><dt>{{localize "RC.Hoja.vitality"}}</dt><dd>{{#if edicion}}<input type="number" name="system.vitality" value="{{s.vitality}}" min="0">{{else}}{{s.vitality}}{{/if}}</dd></div>
+        {{#if edicion}}<div><dt>{{localize "RC.Hoja.vigourMax"}}</dt><dd><input type="number" name="system.vigour.max" value="{{s.vigour.max}}" min="0"></dd></div>{{/if}}
+      </dl>
+    </div>
+    <div class="rc-defensa"><svg viewBox="0 0 90 90" aria-hidden="true"><circle cx="45" cy="45" r="42"/><path d="M45 3v84M3 45h84M15 15l60 60M75 15L15 75"/><circle class="umbo" cx="45" cy="45" r="21"/></svg><strong>{{s.def}}</strong><span>{{localize "RC.Hoja.def"}}</span></div>
+    <div class="rc-hidromiel">
+      <svg viewBox="0 0 120 84" aria-hidden="true"><path class="cuerno" d="M8 10c30-6 56-8 76-5 4 26-6 58-52 70-10 3-20 2-26-2 34-6 38-38 2-63z"/><path class="boca" d="M80 3c8 0 10 6 10 14s-4 14-9 14-7-6-7-14 1-14 6-14z"/></svg>
+      <div class="rc-tragos">{{#each tragos}}<i class="{{#unless this}}rc-vacio{{/unless}}"></i>{{/each}}</div>
+      <button type="button" class="rc-boton" data-action="beber" {{#unless editable}}disabled{{/unless}} data-tooltip="{{localize "RC.Hoguera.ayudaBeber"}}">{{localize "RC.Boton.beber"}}</button>
+      {{#if edicion}}<div class="rc-par"><input type="number" name="system.mead.value" value="{{s.mead.value}}" min="0" aria-label="{{localize "RC.Hoja.mead"}}"><input type="number" name="system.mead.max" value="{{s.mead.max}}" min="0" aria-label="{{localize "RC.Hoja.maximo" c=(localize "RC.Hoja.mead")}}"></div>{{/if}}
+    </div>
+  </section>
+
+  {{> "systems/runecairn/templates/parte-estados.hbs"}}
+
+  <div class="rc-columnas">
+    <div class="rc-hacer">
+      <section>
+        <h2>{{localize "RC.Hoja.armas"}}</h2>
+        <ul class="rc-lista">
+          {{#each armas}}<li data-item-id="{{id}}" draggable="true" class="{{#unless puesto}}rc-guardado{{/unless}}">
+            <button type="button" class="rc-tirar" data-action="atacar" data-tooltip="{{localize "RC.Hoja.clicAtacar"}}"><b>{{dado}}</b></button>
+            <button type="button" class="rc-que" data-action="abrir"><strong>{{name}}</strong><small>{{#if ventaja}}{{localize "RC.Tirada.ventaja"}}{{/if}}{{#if alcance}}{{#if ventaja}}, {{/if}}{{alcance}}{{/if}}{{#if noCumple}} {{localize "RC.Hoja.noCumple"}}{{/if}}</small></button>
+            {{> "systems/runecairn/templates/parte-mandos.hbs"}}
+          </li>{{/each}}
+          <li class="rc-puno"><button type="button" class="rc-tirar" data-action="atacar"><b>d4</b></button><span class="rc-que"><strong>{{localize "RC.Dano.sinArmas"}}</strong></span></li>
+        </ul>
+      </section>
+      <section>
+        <h2>{{localize "RC.Hoja.habilidades"}}</h2>
+        <ul class="rc-habs">
+          {{#each activas}}<li><button type="button" data-action="habilidad" data-k="{{k}}" data-tooltip="{{d}}"><strong>{{n}}</strong><small>{{de}}{{#if salv}}, {{salv}}{{/if}}</small>{{#if fatiga}}<i class="rc-coste" aria-label="{{localize "RC.Hoja.fatiga1"}}"></i>{{/if}}</button></li>{{else}}<li class="rc-vacia">{{localize "RC.Hoja.sinHabilidades"}}</li>{{/each}}
+        </ul>
+        <h3>{{localize "RC.Hoja.reacciones"}}{{#if s.sinReaccion}} <em>{{localize "RC.Hoja.sinReacciones"}}</em>{{/if}}</h3>
+        <ul class="rc-habs rc-reac {{#if s.sinReaccion}}rc-nada{{/if}}">
+          {{#each reacciones}}<li><button type="button" data-action="base" data-k="{{k}}" data-tooltip="{{d}}"><strong>{{n}}</strong><small>{{salv}}{{#if de}}, {{de}}{{/if}}</small>{{#if fatiga}}<i class="rc-coste" aria-label="{{localize "RC.Hoja.fatiga1"}}"></i>{{/if}}</button></li>{{/each}}
+        </ul>
+      </section>
+      {{#if conjuros}}<section>
+        <h2>{{localize "RC.Hoja.conjuros"}}</h2>
+        <ul class="rc-lista">
+          {{#each conjuros}}<li data-item-id="{{id}}" draggable="true">
+            <button type="button" class="rc-tirar rc-magico" data-action="lanzar" aria-label="{{localize "RC.Boton.lanzar"}} {{name}}">{{#if dado}}<b>{{dado}}</b>{{else}}<img src="{{img}}" alt="">{{/if}}</button>
+            <button type="button" class="rc-que" data-action="abrir"><strong>{{name}}</strong><small>{{forma}}{{#if s.range}}, {{s.range}}{{/if}}</small></button>
+            {{> "systems/runecairn/templates/parte-mandos.hbs"}}
+          </li>{{/each}}
+        </ul>
+      </section>{{/if}}
+    </div>
+
+    <div class="rc-llevar">
+      <section>
+        <h2>{{localize "RC.Hoja.inventario"}} <span class="rc-cuenta {{#if s.lleno}}rc-lleno{{/if}}">{{s.inv.usados}} / {{s.inv.max}}</span></h2>
+        <div class="rc-cargas">{{{tumulo}}}
+          <dl>
+            <div><dt>{{localize "RC.Hoja.fatigue"}}</dt><dd><button type="button" data-action="restaFatiga" aria-label="{{localize "RC.Hoja.menosFatiga"}}"><i class="fa-solid fa-minus" inert></i></button><b>{{s.fatigue}}</b><button type="button" data-action="sumaFatiga" aria-label="{{localize "RC.Hoja.masFatiga"}}"><i class="fa-solid fa-plus" inert></i></button></dd></div>
+            {{#if s.toxic}}<div><dt>{{localize "RC.Estado.toxic"}}</dt><dd><button type="button" data-action="restaToxina" aria-label="{{localize "RC.Hoja.menosToxina"}}"><i class="fa-solid fa-minus" inert></i></button><b>{{s.toxic}}</b></dd></div>{{/if}}
+            <div><dt>{{localize "RC.Hoja.souls"}}</dt><dd><button type="button" data-action="almas" data-n="-1" aria-label="{{localize "RC.Hoja.menosAlmas"}}"><i class="fa-solid fa-minus" inert></i></button><b class="rc-almas">{{s.souls}}</b><button type="button" data-action="almas" data-n="1" aria-label="{{localize "RC.Hoja.masAlmas"}}"><i class="fa-solid fa-plus" inert></i></button></dd></div>
+            <div><dt>{{localize "RC.Hoja.velocidad"}}</dt><dd>{{#if edicion}}<input type="number" name="system.speed" value="{{fuente.speed}}" min="0">{{else}}<b>{{s.velocidad}}</b>{{/if}} <small>ft</small></dd></div>
+            {{#if edicion}}<div><dt>{{localize "RC.Hoja.huecos"}}</dt><dd><input type="number" name="system.slots" value="{{fuente.slots}}" min="0"></dd></div>{{/if}}
+          </dl>
+        </div>
+        {{#if s.lost.souls}}<button type="button" class="rc-perdidas" data-action="recuperar"><img src="systems/runecairn/assets/iconos/alma.svg" alt=""><span>{{localize "RC.Muerte.lasPerdidas" n=s.lost.souls}}{{#if s.lost.where}}, {{s.lost.where}}{{/if}}</span></button>{{/if}}
+        <button type="button" class="rc-boton rc-ancho" data-action="calmarse" {{#unless s.fatigue}}disabled{{/unless}}>{{localize "RC.Calma.titulo"}}</button>
+        {{#if s.lleno}}<p class="rc-alerta">{{localize "RC.Hoja.lleno"}}</p>{{/if}}
+        {{#if claves}}<p class="rc-alerta">{{localize "RC.Hoja.claves"}}</p>{{/if}}
+        <ul class="rc-lista rc-cosas">
+          {{#each objetos}}<li data-item-id="{{id}}" draggable="true" class="{{#if equipable}}{{#unless puesto}}rc-guardado{{/unless}}{{/if}}">
+            {{#if usable}}<button type="button" class="rc-tirar" data-action="usar" aria-label="{{localize "RC.Boton.usar"}} {{name}}" data-tooltip="{{localize "RC.Boton.usar"}}"><img src="{{img}}" alt=""></button>{{else}}<span class="rc-tirar rc-quieto"><img src="{{img}}" alt=""></span>{{/if}}
+            <button type="button" class="rc-que" data-action="abrir"><strong>{{name}}</strong>{{#if notas}}<small>{{notas}}</small>{{/if}}{{#if noCumple}}<small>{{localize "RC.Hoja.noCumple"}}</small>{{/if}}</button>
+            {{#if cargas}}<input type="number" class="rc-n" data-campo="system.charges.value" value="{{cargas.value}}" min="0" aria-label="{{localize "RC.Hoja.cargas"}}">{{else if varios}}<input type="number" class="rc-n" data-campo="system.quantity" value="{{s.quantity}}" min="0" aria-label="{{localize "RC.Hoja.cantidad"}}">{{/if}}
+            {{> "systems/runecairn/templates/parte-mandos.hbs"}}
+          </li>{{else}}<li class="rc-vacia">{{localize "RC.Hoja.sinObjetos"}}</li>{{/each}}
+        </ul>
+        {{#if editable}}<div class="rc-anadir"><button type="button" class="rc-enlace" data-action="compendio" data-pack="equipment">{{localize "RC.Hoja.equipo"}}</button><button type="button" class="rc-enlace" data-action="compendio" data-pack="spells">{{localize "RC.Hoja.conjuros"}}</button>{{#if edicion}}<button type="button" class="rc-enlace" data-action="nuevo" data-tipo="weapon">+ {{localize "TYPES.Item.weapon"}}</button><button type="button" class="rc-enlace" data-action="nuevo" data-tipo="armour">+ {{localize "TYPES.Item.armour"}}</button><button type="button" class="rc-enlace" data-action="nuevo" data-tipo="gear">+ {{localize "TYPES.Item.gear"}}</button><button type="button" class="rc-enlace" data-action="nuevo" data-tipo="spell">+ {{localize "TYPES.Item.spell"}}</button>{{/if}}</div>{{/if}}
+      </section>
+    </div>
+  </div>
+
+  <section class="rc-saga">
+    <h2>{{localize "RC.Hoja.saga"}}</h2>
+    {{#if edicion}}<div class="rc-rasgos">{{#each rasgos}}<label class="rc-campo"><span>{{label}}</span><input type="text" name="system.traits.{{k}}" value="{{v}}"></label>{{/each}}</div>{{/if}}
+    <label class="rc-campo rc-ultima"><span>{{localize "RC.Hoja.bonfire"}}</span><input type="text" name="system.bonfire" value="{{s.bonfire}}" {{#unless editable}}disabled{{/unless}}></label>
+    <label class="rc-marca"><input type="checkbox" name="system.introspection" {{checked s.introspection}} {{#unless editable}}disabled{{/unless}}><span>{{localize "RC.Hoja.introspeccion"}}</span></label>
+    {{#if editable}}<prose-mirror name="system.notes" value="{{fuente.notes}}" toggled document-uuid="{{actor.uuid}}">{{{notas}}}</prose-mirror>{{else}}<div>{{{notas}}}</div>{{/if}}
+    {{#if editable}}<div class="rc-anadir"><button type="button" class="rc-enlace" data-action="presagio">{{localize "RC.Presagio"}}</button><button type="button" class="rc-enlace" data-action="critica">{{localize "RC.Tirada.critica"}}</button>{{#unless muerto}}<button type="button" class="rc-enlace" data-action="morir">{{localize "RC.Muerte.titulo"}}</button>{{/unless}}</div>{{/if}}
+  </section>
+  <svg class="rc-moldes" aria-hidden="true"><defs>
+    <path id="rc-piedra-0" d="M12 138 6 84 14 38 34 8 62 3 84 20 93 62 96 138z"/><path id="rc-piedra-1" d="M8 138 10 70 5 36 28 10 50 14 78 2 92 34 90 90 97 138z"/><path id="rc-piedra-2" d="M5 138 12 92 8 44 22 16 52 2 80 14 95 48 88 96 93 138z"/><path id="rc-piedra-3" d="M10 138 4 96 13 52 9 24 40 4 70 8 90 30 96 80 91 138z"/>
+  </defs></svg>
+</div>

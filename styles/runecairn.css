@@ -1,0 +1,291 @@
+/* Runecairn: una piedra rúnica junto a la hoguera. Ver DESIGN.md. */
+@font-face { font-family: "Bautasteinn"; src: url("../fonts/bautasteinn.woff2") format("woff2"); font-display: block; }
+@font-face { font-family: "RC Jost"; src: url("../fonts/jost.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "RC Jost"; src: url("../fonts/jost-ext.woff2") format("woff2"); font-weight: 100 900; unicode-range: U+0100-02AF, U+1E00-1EFF, U+2020, U+20A0-20CF; }
+@font-face { font-family: "RC Garamond"; src: url("../fonts/garamond.woff2") format("woff2"); }
+@font-face { font-family: "RC Garamond"; src: url("../fonts/garamond-ext.woff2") format("woff2"); unicode-range: U+0100-02AF, U+1E00-1EFF; }
+@font-face { font-family: "RC Garamond"; src: url("../fonts/garamond-italica.woff2") format("woff2"); font-style: italic; }
+@font-face { font-family: "RC Garamond"; src: url("../fonts/garamond-negra.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "RC Runas"; src: url("../fonts/runas.woff2") format("woff2"); }
+
+.runecairn, .rc-carta {
+  --tinta: #17181c; --granito: #d2d5d1; --hueso: #f3f5f2; --rojo: #a5170f; --rojo-hondo: #7d110b; --oro: #f0b51c; --noche: #15161a; --acero: #2f5276; --humo: #484d55;
+  --talla: "Bautasteinn", "RC Jost", sans-serif; --rotulo: "RC Jost", "Signika", sans-serif; --lee: "RC Garamond", "Palatino Linotype", serif;
+}
+
+/* ---------- Ventana ---------- */
+.application.runecairn.rc-hoja { color: var(--tinta); background: var(--noche); border: 0; border-radius: 3px; font-family: var(--rotulo); font-size: 15px; }
+.runecairn.rc-hoja > .window-header { background: var(--noche); color: var(--hueso); border: 0; font-family: var(--rotulo); }
+.runecairn.rc-hoja > .window-content, .runecairn.rc-hoja > form > .window-content { padding: 0; overflow: hidden; background: none; }
+.runecairn.rc-hoja [data-application-part="hoja"] { flex: 1; min-height: 0; height: 100%; display: flex; flex-direction: column; }
+.runecairn .rc-pagina { color-scheme: light; container: hoja / inline-size; flex: 1; min-height: 0; overflow-x: hidden; overflow-y: auto; scrollbar-gutter: stable; scrollbar-color: var(--rojo) var(--noche); background: var(--granito) url("../assets/arte/granito.webp") local; }
+.runecairn .rc-pagina ::selection { background: var(--rojo); color: var(--hueso); }
+.runecairn .rc-pagina > section, .runecairn .rc-columnas { padding: 0 22px; }
+.runecairn .rc-moldes { position: absolute; width: 0; height: 0; }
+
+/* Lo que Foundry da por supuesto en botones y campos */
+.runecairn :where(.rc-pagina) :where(button, input, select, textarea), .runecairn.rc-dialogo :is(button, input, select) { font-family: var(--rotulo); font-size: inherit; color: inherit; line-height: 1.2; }
+.runecairn :where(.rc-pagina) button { width: auto; justify-content: normal; height: auto; min-height: 0; margin: 0; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; text-shadow: none; cursor: pointer; }
+.runecairn .rc-pagina button:hover { background: none; box-shadow: none; }
+.runecairn .rc-pagina :is(button, input, select, textarea, summary, a):focus-visible, .rc-carta button:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; box-shadow: none; }
+.runecairn .rc-pagina button:disabled { cursor: default; opacity: .5; }
+.runecairn :where(.rc-pagina) :where(input[type="text"], input[type="number"], select, textarea) { width: 100%; height: 30px; margin: 0; padding: 0 8px; color: var(--tinta); background: rgb(255 255 255 / .5); border: 1px solid rgb(23 24 28 / .45); border-radius: 2px; box-shadow: none; }
+.runecairn :where(.rc-pagina) textarea { height: auto; padding: 6px 8px; resize: vertical; }
+.runecairn .rc-pagina :is(input, select):disabled { opacity: 1; }
+.runecairn .rc-pagina select option { color: var(--tinta); background: var(--hueso); }
+.runecairn :where(.rc-pagina input[type="number"]) { text-align: center; font-variant-numeric: tabular-nums; }
+.runecairn .rc-pagina :is(h2, h3) { font-family: var(--talla); font-weight: 400; line-height: 1; border: 0; margin: 0; letter-spacing: .02em; color: var(--rojo-hondo); }
+.runecairn .rc-pagina h2 { font-size: 29px; margin: 22px 0 8px; }
+.runecairn .rc-pagina h3 { font-size: 21px; margin: 16px 0 6px; }
+.runecairn .rc-pagina h3 em { font: 500 13px var(--rotulo); letter-spacing: 0; color: var(--humo); }
+.runecairn .rc-pagina :is(ul, ol, dl) { list-style: none; margin: 0; padding: 0; }
+.runecairn .rc-pagina :is(li, p, dd, dt) { margin: 0; }
+.runecairn .rc-pagina img { border: 0; }
+.runecairn .rc-boton { display: inline-flex; align-items: center; justify-content: center; gap: 7px; }
+.runecairn .rc-pagina .rc-boton { justify-content: center; min-height: 34px; padding: 5px 14px; color: var(--hueso); background: var(--tinta); font-weight: 500; clip-path: polygon(3px 0, calc(100% - 5px) 2px, 100% 45%, calc(100% - 3px) 100%, 5px calc(100% - 2px), 0 55%); transition: background-color .12s, scale .12s; }
+.runecairn .rc-pagina .rc-boton:hover:not(:disabled) { background: var(--rojo); }
+.runecairn .rc-pagina .rc-boton:active:not(:disabled) { scale: .97; }
+.runecairn .rc-pagina .rc-boton:focus-visible { outline-offset: -4px; outline-color: var(--oro); }
+.runecairn .rc-pagina .rc-peq { min-height: 28px; padding: 3px 11px; font-size: 13px; }
+.runecairn .rc-pagina .rc-ancho { width: 100%; }
+.runecairn .rc-pagina .rc-fuego { color: var(--tinta); background: var(--oro); }
+.runecairn .rc-pagina .rc-fuego:hover:not(:disabled) { color: var(--hueso); }
+.runecairn .rc-pagina .rc-enlace { color: var(--acero); font-weight: 500; font-size: 14px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; min-height: 26px; }
+.runecairn .rc-pagina .rc-enlace:hover { color: var(--rojo); }
+.runecairn .rc-campo { display: grid; gap: 3px; min-width: 0; }
+.runecairn .rc-campo > span:first-child { font-size: 13px; font-weight: 500; color: var(--humo); }
+.runecairn .rc-marca { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; }
+.runecairn .rc-marca input { margin: 0; flex: none; accent-color: var(--rojo); }
+.runecairn .rc-par { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.runecairn .rc-fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.runecairn .rc-ayuda { font-size: 14px; color: var(--humo); }
+.runecairn .rc-alerta { margin: 8px 0; padding: 7px 11px; font-size: 14px; font-weight: 500; color: var(--hueso); background: var(--rojo); }
+.runecairn .rc-alerta.rc-bien { background: var(--acero); }
+.runecairn .rc-vacia { font-size: 14px; color: var(--humo); padding: 6px 0; }
+.runecairn .rc-anadir { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; }
+
+/* ---------- Cabecera: la noche ---------- */
+.runecairn .rc-noche { position: relative; display: grid; grid-template-columns: 148px minmax(0, 1fr) auto; gap: 20px; align-items: end; min-height: 216px; padding: 18px 22px 16px; overflow: hidden; color: var(--hueso); background: var(--noche); isolation: isolate; }
+.runecairn .rc-fondo { position: absolute; z-index: -1; right: 0; top: 0; width: 72%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.15); opacity: .62; mask: linear-gradient(90deg, transparent, #000 48%, #000 78%, rgb(0 0 0 / .35)); }
+.runecairn .rc-noche::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgb(21 22 26 / .92), transparent 62%), radial-gradient(42% 90% at 96% 100%, rgb(240 130 20 / .42), transparent); }
+.runecairn .rc-pagina .rc-retrato { display: block; }
+.runecairn .rc-noche .rc-retrato { width: 148px; height: 178px; background: var(--hueso); clip-path: polygon(6% 100%, 1% 52%, 7% 18%, 26% 5%, 58% 0, 86% 9%, 98% 38%, 96% 100%); }
+.runecairn .rc-noche .rc-retrato img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+.runecairn .rc-quien { min-width: 0; padding-bottom: 4px; }
+.runecairn .rc-pagina .rc-nombre { height: auto; padding: 0; font: 400 58px/1.12 var(--talla); letter-spacing: .01em; background: none; border: 0; border-bottom: 2px solid transparent; text-overflow: ellipsis; }
+.runecairn .rc-pagina .rc-nombre:hover:not(:disabled) { border-bottom-color: currentColor; }
+.runecairn .rc-noche .rc-nombre { color: var(--hueso); text-shadow: 0 2px 10px rgb(0 0 0 / .7); }
+.runecairn .rc-clase { font: 400 25px/1.1 var(--talla); color: var(--oro); }
+.runecairn .rc-clase span { color: var(--hueso); }
+.runecairn .rc-pagina .rc-frase { margin-top: 5px; font: italic 17px/1.3 var(--lee); text-shadow: 0 1px 4px #000; }
+.runecairn .rc-noche .rc-campo > span:first-child { color: var(--hueso); }
+.runecairn .rc-noche select { min-width: 170px; background: var(--hueso); }
+.runecairn .rc-hogar { display: grid; justify-items: center; gap: 8px; align-self: stretch; align-content: space-between; }
+.runecairn .rc-pagina .rc-lapiz { order: -1; justify-self: end; display: grid; place-items: center; width: 34px; height: 34px; color: var(--hueso); background: rgb(21 22 26 / .7); border-radius: 50%; }
+.runecairn .rc-pagina .rc-lapiz:is(:hover, .rc-si) { color: var(--tinta); background: var(--oro); }
+.runecairn .rc-pagina .rc-hoguera { display: grid; justify-items: center; color: var(--hueso); font-weight: 600; text-shadow: 0 1px 4px #000; margin-top: auto; }
+.runecairn .rc-hoguera svg { width: 92px; height: 104px; overflow: visible; }
+.runecairn .rc-hoguera path { transform-origin: 32px 64px; }
+.runecairn .rc-hoguera .f1 { fill: #e2540f; } .runecairn .rc-hoguera .f2 { fill: var(--oro); }
+.runecairn .rc-hoguera .brasa { fill: none; stroke: #6b3a1c; stroke-width: 5; stroke-linecap: round; }
+.runecairn .rc-hoguera:hover:not(:disabled) :is(.f1, .f2) { scale: 1.1 1.18; }
+@media (prefers-reduced-motion: no-preference) {
+  .runecairn .rc-hoguera :is(.f1, .f2) { animation: rc-llama 2.6s ease-in-out infinite alternate; transition: scale .25s cubic-bezier(.2, .8, .2, 1); }
+  .runecairn .rc-hoguera .f2 { animation-duration: 1.7s; animation-direction: alternate-reverse; }
+}
+@keyframes rc-llama { 0% { transform: skewX(-3deg) scaleY(.96); } 45% { transform: skewX(2deg) scaleY(1.03); } 100% { transform: skewX(4deg) scaleY(.99); } }
+
+/* La sierpe de las piedras rúnicas lleva el nombre tallado */
+.runecairn .rc-sierpe { display: grid; grid-template-columns: 74px minmax(0, 1fr) 74px; height: 48px; margin-top: -10px; position: relative; z-index: 1; }
+.runecairn .rc-sierpe svg { width: 74px; height: 48px; fill: var(--rojo); }
+.runecairn .rc-sierpe circle { fill: var(--hueso); } .runecairn .rc-sierpe .len { fill: none; stroke: var(--rojo); stroke-width: 2.5; }
+.runecairn .rc-sierpe span { height: 26px; margin: 10px -1px 0; background: var(--rojo); color: var(--hueso); font: 23px/26px "RC Runas"; letter-spacing: .4em; white-space: nowrap; overflow: hidden; text-align: center; }
+
+.runecairn .rc-aviso { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; justify-content: space-between; margin: 12px 22px 0; padding: 12px 16px; background: var(--hueso); font: 17px/1.35 var(--lee); }
+.runecairn .rc-aviso p { flex: 1 1 260px; }
+.runecairn .rc-a-muerte { color: var(--hueso); background: var(--rojo-hondo); }
+
+/* ---------- Constantes ---------- */
+.runecairn .rc-pagina > .rc-vital { display: grid; grid-template-columns: minmax(300px, 1.35fr) minmax(210px, 1fr) 104px 118px; gap: 22px; align-items: end; padding-top: 10px; }
+.runecairn .rc-menhires { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; align-items: end; }
+.runecairn .rc-pagina .rc-menhir > button { position: relative; display: grid; justify-items: center; align-content: end; width: 100%; height: 128px; padding-bottom: 8px; }
+.runecairn .rc-m1 > button { height: 118px !important; } .runecairn .rc-m2 > button { height: 134px !important; } .runecairn .rc-m3 > button { height: 122px !important; }
+.runecairn .rc-menhir svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: #a9aeab; stroke: var(--tinta); stroke-width: 2.5; transition: fill .12s; }
+.runecairn .rc-menhir use { vector-effect: non-scaling-stroke; }
+.runecairn .rc-menhir > button:hover svg { fill: var(--hueso); }
+.runecairn .rc-menhir strong { position: relative; font: 400 50px/1 var(--talla); color: var(--rojo-hondo); }
+.runecairn .rc-menhir s { position: absolute; top: 24px; right: 20%; font-size: 14px; color: var(--tinta); }
+.runecairn .rc-menhir span { position: relative; font-size: 15px; font-weight: 600; }
+.runecairn .rc-menos strong { color: var(--tinta); }
+.runecairn .rc-menhir .rc-par { margin-top: 5px; } .runecairn .rc-pagina .rc-menhir .rc-par input { padding: 0 2px; }
+.runecairn .rc-resnum { display: grid; grid-template-columns: auto auto 1fr; align-items: baseline; column-gap: 7px; }
+.runecairn .rc-resnum label { grid-column: 1 / -1; font-size: 15px; font-weight: 600; }
+.runecairn .rc-pagina .rc-resnum input { width: 1.1em; field-sizing: content; min-width: .5em; max-width: 2em; height: auto; padding: 0; font: 400 74px/1 var(--talla); text-align: left; background: none; border: 0; border-bottom: 2px solid transparent; appearance: textfield; }
+.runecairn .rc-pagina .rc-resnum input:hover:not(:disabled) { border-bottom-color: var(--tinta); }
+.runecairn .rc-resnum span { font: 400 34px/1 var(--talla); color: var(--humo); }
+.runecairn .rc-resnum em { font: 600 17px var(--rotulo); color: var(--acero); }
+.runecairn .rc-pagina .rc-poca .rc-resnum input { color: var(--rojo); }
+.runecairn .rc-barra { height: 9px; background: rgb(23 24 28 / .22); clip-path: polygon(0 20%, 30% 0, 70% 14%, 100% 0, 99.4% 80%, 60% 100%, 24% 84%, .4% 100%); }
+.runecairn .rc-barra i { display: block; height: 100%; width: var(--pct); background: var(--rojo); transition: width .35s cubic-bezier(.2, .8, .2, 1); }
+.runecairn .rc-res dl { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 8px; }
+.runecairn .rc-res dl > div { display: flex; align-items: center; gap: 7px; }
+.runecairn .rc-pagina dt { font-size: 14px; font-weight: 500; color: var(--humo); }
+.runecairn .rc-res dd { font-weight: 600; font-size: 17px; } .runecairn .rc-pagina .rc-res dd input { width: 48px; }
+.runecairn .rc-llamas { display: flex; flex-wrap: wrap; } .runecairn .rc-llamas svg { display: block; width: 19px; height: 25px; fill: #d5480c; stroke: var(--tinta); stroke-width: 1.6; }
+.runecairn .rc-apagada svg { fill: none; opacity: .5; }
+.runecairn .rc-defensa { position: relative; display: grid; justify-items: center; }
+.runecairn .rc-defensa svg { width: 100px; height: 100px; fill: var(--acero); stroke: var(--tinta); stroke-width: 2.5; }
+.runecairn .rc-defensa path { fill: none; stroke-width: 1.6; } .runecairn .rc-defensa .umbo { fill: var(--hueso); }
+.runecairn .rc-defensa strong { position: absolute; top: 32px; font: 400 38px/1 var(--talla); }
+.runecairn .rc-defensa span { font-size: 15px; font-weight: 600; }
+.runecairn .rc-hidromiel { position: relative; display: grid; justify-items: center; gap: 6px; }
+.runecairn .rc-hidromiel > svg { width: 112px; height: 78px; } .runecairn .cuerno { fill: #b9b3a4; stroke: var(--tinta); stroke-width: 2.5; stroke-linejoin: round; } .runecairn .boca { fill: var(--oro); stroke: var(--tinta); stroke-width: 2.5; }
+.runecairn .rc-tragos { position: absolute; top: 34px; left: 38px; padding: 2px; display: flex; gap: 3px; }
+.runecairn .rc-tragos i { width: 13px; height: 13px; border-radius: 50% 50% 50% 8%; rotate: 135deg; background: var(--oro); border: 2px solid var(--tinta); }
+.runecairn .rc-tragos .rc-vacio { background: none; opacity: .55; }
+
+/* ---------- Estados ---------- */
+.runecairn .rc-pagina > .rc-estados { margin-top: 14px; }
+.runecairn .rc-estados summary { width: max-content; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--humo); }
+.runecairn .rc-puestos:not(:empty) { margin-bottom: 8px; } .runecairn .rc-estados div { display: flex; flex-wrap: wrap; gap: 5px; } .runecairn .rc-estados details > div { margin-top: 6px; }
+.runecairn .rc-pagina .rc-estados button { display: inline-flex; align-items: center; gap: 5px; min-height: 28px; padding: 2px 9px 2px 5px; font-size: 13px; border: 1px solid rgb(23 24 28 / .4); }
+.runecairn .rc-estados img { width: 18px; height: 18px; }
+.runecairn .rc-pagina .rc-estados button:hover:not(:disabled) { border-color: var(--tinta); background: rgb(255 255 255 / .4); }
+.runecairn .rc-pagina .rc-estados .rc-si { order: -1; color: var(--hueso); background: var(--rojo); border-color: var(--rojo); font-weight: 600; }
+.runecairn .rc-pagina .rc-estados .rc-si.rc-bueno { background: var(--acero); border-color: var(--acero); }
+.runecairn .rc-estados .rc-si img { filter: invert(1); }
+
+/* ---------- Dos columnas ---------- */
+.runecairn .rc-columnas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 34px; }
+.runecairn .rc-lista { display: grid; }
+.runecairn .rc-lista > li { display: grid; grid-template-columns: 46px minmax(0, 1fr) auto auto; gap: 10px; align-items: center; min-height: 50px; padding: 4px 0; border-bottom: 1px solid rgb(23 24 28 / .25); }
+.runecairn .rc-pagina .rc-tirar { display: grid; place-items: center; width: 46px; height: 42px; color: var(--hueso); background: var(--tinta); clip-path: polygon(14% 4%, 62% 0, 92% 12%, 100% 56%, 88% 96%, 34% 100%, 4% 84%, 0 32%); transition: background-color .12s, scale .12s; }
+.runecairn .rc-pagina .rc-tirar b { font: 400 23px/1 var(--talla); } .runecairn .rc-tirar img { width: 30px; height: 30px; }
+.runecairn .rc-pagina button.rc-tirar:hover { background: var(--rojo); } .runecairn .rc-pagina button.rc-tirar:active { scale: .95; } .runecairn .rc-pagina .rc-tirar:focus-visible { outline-color: var(--oro); outline-offset: -5px; }
+.runecairn .rc-pagina .rc-tirar.rc-magico { background: var(--acero); } .runecairn .rc-pagina button.rc-tirar.rc-magico:hover { background: var(--rojo); }
+.runecairn .rc-pagina .rc-tirar:has(img) { background: none; clip-path: none; } .runecairn .rc-tirar:has(img) img { width: 40px; height: 40px; } .runecairn .rc-pagina button.rc-tirar:has(img):hover { background: none; scale: 1.06; }
+.runecairn .rc-pagina .rc-que { display: grid; min-width: 0; text-align: left; justify-items: start; } .runecairn .rc-que strong { font-weight: 600; font-size: 16px; overflow-wrap: anywhere; } .runecairn .rc-pagina button.rc-que:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.runecairn .rc-que small { font-size: 13px; color: var(--humo); }
+.runecairn .rc-mandos { display: flex; gap: 2px; }
+.runecairn .rc-pagina .rc-mandos button { display: grid; place-items: center; width: 30px; height: 34px; color: var(--humo); font-size: 14px; } .runecairn .rc-pagina .rc-mandos button:hover { color: var(--rojo); }
+.runecairn .rc-pagina .rc-mandos .rc-si { color: var(--rojo); }
+.runecairn .rc-guardado :is(.rc-que strong) { font-weight: 400; } .runecairn .rc-guardado .rc-tirar { opacity: .55; }
+.runecairn .rc-puno .rc-que { display: block; }
+.runecairn .rc-pagina .rc-n { width: 46px; padding: 0 2px; }
+.runecairn .rc-habs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.runecairn .rc-habs .rc-vacia { grid-column: 1 / -1; }
+.runecairn .rc-pagina .rc-habs button { position: relative; display: grid; align-content: center; justify-items: start; width: 100%; height: 100%; min-height: 48px; padding: 5px 26px 5px 11px; text-align: left; background: rgb(255 255 255 / .38); border: 1px solid rgb(23 24 28 / .5); transition: background-color .12s; }
+.runecairn .rc-habs strong { font-size: 15px; font-weight: 600; } .runecairn .rc-habs small { font-size: 13px; color: var(--humo); }
+.runecairn .rc-pagina .rc-habs button:hover { color: var(--hueso); background: var(--rojo); } .runecairn .rc-pagina .rc-habs button:hover small { color: inherit; }
+.runecairn .rc-pagina .rc-reac button { border-color: var(--acero); } .runecairn .rc-pagina .rc-reac button:hover { background: var(--acero); } .runecairn .rc-nada { opacity: .5; }
+/* Marca de Fatiga: una piedra agrietada */
+.runecairn .rc-coste { position: absolute; top: 8px; right: 8px; width: 13px; height: 11px; background: currentColor; clip-path: polygon(10% 10%, 44% 0, 52% 40%, 40% 52%, 56% 100%, 14% 92%, 0 50%, 60% 0, 92% 14%, 100% 60%, 82% 98%, 66% 100%, 54% 54%, 66% 42%, 58% 0); }
+
+/* ---------- El túmulo ---------- */
+.runecairn .rc-cuenta { font-size: 25px; color: var(--tinta); margin-left: 8px; white-space: nowrap; } .runecairn .rc-lleno { color: var(--rojo); }
+.runecairn .rc-cargas { display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 14px; align-items: end; }
+.runecairn .rc-tumulo { width: 100%; height: auto; max-height: 250px; display: block; }
+.runecairn .rc-canto polygon { stroke: var(--tinta); stroke-width: 2; stroke-linejoin: round; transition: fill .2s; }
+.runecairn .rc-c-libre polygon { fill: rgb(255 255 255 / .28); stroke-dasharray: 4 4; stroke-width: 1.4; } .runecairn .rc-c-objeto polygon { fill: #a2a8a5; } .runecairn .rc-c-fatiga polygon { fill: var(--rojo); } .runecairn .rc-c-toxina polygon { fill: #5e7a1f; }
+.runecairn .rc-c-fatiga path { fill: none; stroke: var(--hueso); stroke-width: 1.8; stroke-linejoin: round; }
+.runecairn .rc-canto[data-action] { cursor: pointer; } .runecairn .rc-canto[data-action]:hover polygon { fill: var(--hueso); } .runecairn .rc-c-fatiga:hover path { stroke: var(--rojo); }
+.runecairn .rc-asta { stroke: var(--tinta); stroke-width: 2.5; } .runecairn .rc-pendon { fill: var(--rojo); stroke: var(--tinta); stroke-width: 1.4; }
+.runecairn .rc-cargas dl { display: grid; gap: 5px; } .runecairn .rc-cargas dl > div { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px; } .runecairn .rc-cargas dd { display: flex; align-items: center; } .runecairn .rc-cargas dd b { min-width: 24px; text-align: center; font: 400 25px/1 var(--talla); } .runecairn .rc-cargas .rc-almas { color: var(--acero); }
+.runecairn .rc-pagina .rc-cargas dd button { display: grid; place-items: center; width: 24px; height: 28px; font-size: 11px; color: var(--humo); } .runecairn .rc-pagina .rc-cargas dd button:hover { color: var(--rojo); } .runecairn .rc-pagina .rc-cargas dd input { width: 54px; }
+.runecairn .rc-pagina .rc-perdidas { display: flex; align-items: center; gap: 9px; width: 100%; margin: 10px 0 0; padding: 7px 11px; text-align: left; color: var(--hueso); background: var(--acero); font-weight: 500; } .runecairn .rc-perdidas img { width: 28px; height: 28px; } .runecairn .rc-pagina .rc-perdidas:hover { background: var(--tinta); }
+.runecairn .rc-llevar .rc-ancho { margin: 10px 0 4px; }
+
+.runecairn .rc-saga { padding-bottom: 26px !important; }
+.runecairn .rc-rasgos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 8px; align-items: end; margin-bottom: 10px; }
+.runecairn .rc-ultima { max-width: 420px; margin-bottom: 8px; }
+.runecairn .rc-saga prose-mirror, .runecairn .rc-saga > div:not([class]) { display: block; min-height: 90px; margin-top: 8px; font: 17px/1.45 var(--lee); }
+.runecairn .rc-saga prose-mirror.active { min-height: 240px; }
+.runecairn .rc-muerto .rc-fondo, .runecairn .rc-muerto .rc-retrato img { filter: grayscale(1) brightness(.55); }
+
+/* ---------- Monstruos: la página del bestiario ---------- */
+.runecairn.rc-monstruo .rc-pagina { background: var(--hueso); border: solid var(--rojo); border-width: 0 10px 10px; }
+.runecairn .rc-bicho { position: relative; height: 96px; }
+.runecairn .rc-bicho .rc-retrato { position: absolute; right: 28px; top: 14px; width: 136px; height: 136px; z-index: 3; } .runecairn .rc-bicho .rc-retrato img { width: 100%; height: 100%; object-fit: contain; }
+.runecairn .rc-bicho.rc-lamina { height: 330px; overflow: hidden; } .runecairn .rc-bicho.rc-lamina .rc-retrato { mix-blend-mode: multiply; inset: 0; z-index: 1; width: 100%; height: 100%; } .runecairn .rc-lamina .rc-retrato img { object-fit: contain; object-position: 50% 0; }
+.runecairn .rc-pagina .rc-bicho .rc-lapiz { position: absolute; z-index: 2; left: 12px; top: 10px; background: var(--tinta); } .runecairn .rc-pagina .rc-bicho .rc-lapiz:is(:hover, .rc-si) { background: var(--oro); }
+.runecairn .rc-titular { position: relative; z-index: 2; margin: 0 14px; padding: 7px 14px 8px; color: var(--hueso); background: var(--rojo); }
+.runecairn .rc-pagina .rc-titular .rc-nombre { font-size: 42px; color: var(--hueso); }
+.runecairn .rc-tipos { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 14px; font-weight: 500; } .runecairn .rc-tipos span { display: inline-flex; align-items: center; gap: 5px; } .runecairn .rc-tipos img { width: 19px; height: 19px; }
+.runecairn .rc-pagina > .rc-bloque { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 24px; align-items: end; margin-top: 12px; } .runecairn .rc-bloque .rc-barra { grid-column: 1 / -1; }
+.runecairn.rc-monstruo .rc-resnum input { font-size: 58px !important; } .runecairn.rc-monstruo .rc-resnum span { font-size: 28px; }
+.runecairn .rc-cifras { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.runecairn .rc-pagina .rc-cifra { display: grid; justify-items: center; align-content: end; gap: 2px; padding: 4px 2px; min-width: 0; } .runecairn .rc-cifra strong { font: 400 33px/1 var(--talla); } .runecairn .rc-cifra span { font-size: 13px; font-weight: 500; color: var(--humo); text-align: center; }
+.runecairn .rc-pagina button.rc-cifra:hover { background: var(--rojo); color: var(--hueso); } .runecairn .rc-pagina button.rc-cifra:hover :is(strong, span) { color: inherit; }
+.runecairn .rc-ataques { margin-top: 12px !important; } .runecairn .rc-pagina .rc-ataques > li { grid-template-columns: 58px minmax(0, 1fr); } .runecairn .rc-pagina .rc-ataques .rc-tirar { width: 58px; } .runecairn .rc-ataques .rc-quieto { opacity: .25; }
+.runecairn .rc-defensas { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 12px 0 !important; } .runecairn .rc-defensas > div { display: flex; gap: 6px; } .runecairn .rc-pagina .rc-defensas dt { color: var(--rojo); font-weight: 600; }
+.runecairn .rc-lineas > div { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; justify-content: space-between; padding: 7px 0; border-bottom: 1px dotted var(--humo); } .runecairn .rc-lineas p { flex: 1 1 280px; font: 17px/1.35 var(--lee); } .runecairn .rc-atroz p { font-weight: 700; color: var(--rojo-hondo); }
+.runecairn .rc-rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; align-items: end; margin-top: 12px; } .runecairn .rc-todo { grid-column: 1 / -1; }
+.runecairn .rc-edicion fieldset { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 12px 0 0; padding: 8px 10px; border: 1px solid rgb(23 24 28 / .35); border-radius: 0; } .runecairn .rc-edicion legend { font-size: 13px; font-weight: 600; padding: 0 5px; }
+.runecairn .rc-ficha-ed { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px 10px; align-items: center; padding: 9px 0; border-bottom: 1px dotted var(--humo); } .runecairn .rc-ficha-ed textarea { grid-column: 1 / -1; } .runecairn .rc-pagina .rc-ficha-ed .rc-enlace { justify-self: start; }
+
+/* ---------- Objetos ---------- */
+.runecairn .rc-cosa { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; align-items: center; padding: 16px 22px; color: var(--hueso); background: var(--noche); } .runecairn .rc-cosa .rc-retrato img { width: 104px; height: 104px; object-fit: contain; } .runecairn .rc-pagina .rc-cosa .rc-nombre { font-size: 40px; color: var(--hueso); } .runecairn .rc-cosa p { font-size: 15px; color: var(--oro); }
+.runecairn .rc-pagina > .rc-alerta { margin: 14px 22px 0; }
+.runecairn .rc-marcas { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 12px; } .runecairn .rc-suyas p { font: 17px/1.4 var(--lee); margin-bottom: 6px; } .runecairn .rc-suyas em { color: var(--rojo-hondo); } .runecairn .rc-mas { margin: 0 22px 24px; } .runecairn .rc-mas summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+
+/* ---------- Creación ---------- */
+.runecairn .rc-crea-cabeza { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; padding: 16px 22px 0; font: 18px/1.35 var(--lee); } .runecairn .rc-crea-cabeza p { flex: 1 1 320px; }
+.runecairn.rc-creacion .rc-fila .rc-nombre { flex: 1; width: auto; min-width: 0; font-size: 50px; color: var(--tinta); border-bottom-color: var(--tinta); }
+.runecairn .rc-tallado { margin: 4px 0 12px !important; min-height: 30px; font: 24px/30px "RC Runas"; letter-spacing: .22em; color: var(--rojo); }
+.runecairn .rc-crea-car { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 8px; align-items: center; margin-top: 8px; } .runecairn .rc-pagina .rc-crea-car .rc-cifra { min-height: 74px; background: #a9aeab; clip-path: polygon(5% 100%, 2% 40%, 14% 6%, 60% 0, 92% 12%, 98% 100%); } .runecairn .rc-crea-car .rc-cifra span { color: var(--tinta); } .runecairn .rc-crea-car .rc-cifra strong { min-height: 33px; color: var(--rojo-hondo); }
+.runecairn .rc-pagina .rc-crea-car .rc-cifra.rc-si { background: var(--oro); } .runecairn .rc-crea-res { grid-template-columns: repeat(3, minmax(0, 1fr)); } .runecairn .rc-pagina .rc-crea-car .rc-suma { background: var(--hueso); }
+.runecairn .rc-clases { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px; }
+.runecairn .rc-pagina .rc-clases button { position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: end; justify-items: center; height: 168px; padding: 8px 4px; color: var(--hueso); background: var(--noche); } .runecairn .rc-clases .rc-fondo { inset: 0; width: 100%; opacity: .7; mask: linear-gradient(#000 45%, transparent 92%); transition: opacity .15s; } .runecairn .rc-clases strong { font: 400 21px/1 var(--talla); } .runecairn .rc-clases small { font-size: 13px; }
+.runecairn .rc-pagina .rc-clases button:hover .rc-fondo { opacity: 1; } .runecairn .rc-pagina .rc-clases .rc-si { background: var(--rojo); box-shadow: 0 0 0 3px var(--rojo); } .runecairn .rc-clases .rc-si .rc-fondo { mix-blend-mode: luminosity; }
+.runecairn .rc-crea-clase { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px; margin-top: 14px; font: 17px/1.42 var(--lee); } .runecairn .rc-crea-clase p + p { margin-top: 8px !important; } .runecairn .rc-crea-clase li { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 4px 0; font: 500 15px var(--rotulo); } .runecairn .rc-crea-clase img { width: 30px; height: 30px; }
+.runecairn .rc-elige span { width: 100%; font-size: 13px; color: var(--humo); } .runecairn .rc-pagina .rc-elige button { display: flex; align-items: center; gap: 7px; padding: 4px 10px 4px 5px; border: 1px solid var(--humo); } .runecairn .rc-pagina .rc-elige .rc-si { background: var(--oro); border-color: var(--tinta); }
+.runecairn.rc-creacion .rc-pagina > .rc-ancho { width: calc(100% - 44px); min-height: 48px; margin: 22px; font: 400 25px/1 var(--talla); }
+
+/* ---------- Fuego del Guardián ---------- */
+.runecairn.rc-mesa .rc-pagina { padding: 14px 20px 22px; }
+.runecairn .rc-pestanas { display: flex; gap: 20px; border-bottom: 2px solid var(--tinta); margin-bottom: 14px; } .runecairn .rc-pagina .rc-pestanas button { padding: 4px 0 7px; font: 400 25px/1 var(--talla); color: var(--humo); border-bottom: 4px solid transparent; } .runecairn .rc-pagina .rc-pestanas button:hover { color: var(--tinta); } .runecairn .rc-pagina .rc-pestanas [aria-selected="true"] { color: var(--rojo-hondo); border-bottom-color: var(--rojo); }
+.runecairn .rc-grupo { display: grid; gap: 12px; margin-bottom: 16px !important; } .runecairn .rc-grupo > li:not(.rc-vacia) { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 2px 12px; } .runecairn .rc-grupo > li > img { grid-row: 1 / 4; width: 56px; height: 64px; object-fit: cover; object-position: 50% 15%; } .runecairn .rc-grupo .rc-muerto { opacity: .6; } .runecairn .rc-gdatos { display: flex; flex-wrap: wrap; gap: 3px 13px; font-size: 14px; } .runecairn .rc-gdatos img { width: 18px; height: 18px; } .runecairn .rc-pagina .rc-gdatos button { display: inline-flex; padding: 0 5px; font-size: 11px; color: var(--acero); }
+.runecairn .rc-objetivo { font: 21px/1.35 var(--lee); margin-bottom: 12px !important; } .runecairn .rc-zonas { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; } .runecairn .rc-zonas i { width: 24px; height: 20px; border: 2px solid var(--tinta); clip-path: polygon(12% 0, 80% 4%, 100% 46%, 90% 100%, 18% 96%, 0 40%); background: #a9aeab; } .runecairn .rc-zonas .rc-si { background: var(--tinta); }
+.runecairn.rc-mesa .rc-fila { margin: 12px 0; } .runecairn.rc-mesa select { width: auto; min-width: 200px; height: 34px !important; } .runecairn.rc-mesa .rc-aviso { margin: 12px 0; }
+.runecairn .rc-registro { margin: 14px 0 !important; } .runecairn .rc-registro li { padding: 7px 0; border-bottom: 1px solid rgb(23 24 28 / .22); font: 17px/1.35 var(--lee); } .runecairn .rc-registro strong { font: 600 14px var(--rotulo); margin-right: 5px; } .runecairn :is(.rc-r-conflict, .rc-r-reves) strong { color: var(--rojo); } .runecairn :is(.rc-r-treasure, .rc-r-pista, .rc-r-objetivo) strong { color: var(--acero); }
+.runecairn .rc-norna { height: 210px; margin: -14px -20px 0; background: var(--noche) url("../assets/arte/raiz.webp") 50% 26% / cover; } .runecairn .rc-pestanas + .rc-norna { margin-top: -14px; }
+.runecairn .rc-preguntas { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 26px; } .runecairn .rc-preguntas > div { display: grid; justify-items: start; align-content: start; } .runecairn .rc-preguntas p { font: 17px/1.35 var(--lee); margin-bottom: 9px; } .runecairn .rc-preguntas .rc-boton { min-width: 90px; }
+
+/* ---------- Diálogos ---------- */
+.application.runecairn.rc-dialogo { color: var(--tinta); background: var(--granito); border: 0; border-radius: 3px; font-family: var(--rotulo); } .runecairn.rc-dialogo > .window-header { color: var(--hueso); background: var(--noche); border: 0; } .runecairn.rc-dialogo .window-title { font: 400 22px/1 var(--talla); }
+.runecairn.rc-dialogo .window-content { background: var(--granito) url("../assets/arte/granito.webp"); color: var(--tinta); } .runecairn.rc-dialogo .dialog-content { display: grid; gap: 12px; font: 17px/1.4 var(--lee); max-height: 60vh; overflow-y: auto; } .runecairn.rc-dialogo :is(p, ul) { margin: 0; }
+.runecairn.rc-dialogo :is(input[type="text"], input[type="number"]) { height: 32px; color: var(--tinta); background: rgb(255 255 255 / .55); border: 1px solid rgb(23 24 28 / .5); border-radius: 2px; }
+.runecairn.rc-dialogo .form-footer button { min-height: 38px; color: var(--hueso); background: var(--tinta); border: 0; border-radius: 0; font-weight: 500; clip-path: polygon(3px 0, calc(100% - 5px) 2px, 100% 45%, calc(100% - 3px) 100%, 5px calc(100% - 2px), 0 55%); } .runecairn.rc-dialogo .form-footer button:is(:hover, :focus-visible) { background: var(--rojo); outline: 0; }
+.runecairn .rc-opciones { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; } .runecairn .rc-opciones input { position: absolute; opacity: 0; width: 1px; height: 1px; } .runecairn .rc-opciones span { display: grid; place-items: center; min-height: 38px; padding: 4px 10px; font: 500 15px/1.25 var(--rotulo); text-align: center; background: rgb(255 255 255 / .4); border: 1px solid rgb(23 24 28 / .5); cursor: pointer; } .runecairn .rc-opciones label:hover span { border-color: var(--tinta); } .runecairn .rc-opciones input:checked + span { color: var(--hueso); background: var(--rojo); border-color: var(--rojo); } .runecairn .rc-opciones input:focus-visible + span { outline: 2px solid var(--tinta); outline-offset: 2px; }
+.runecairn .rc-largas { grid-auto-flow: row; } .runecairn .rc-largas span { justify-items: start; text-align: left; padding: 7px 12px; } .runecairn .rc-largas small { font-size: 13px; font-weight: 400; }
+.runecairn .rc-gasto { margin: 0; padding: 10px 12px; border: 1px solid var(--acero); } .runecairn .rc-gasto legend { padding: 0 6px; font: 600 15px var(--rotulo); color: var(--acero); } .runecairn .rc-gasto label { display: grid; grid-template-columns: 1fr 40px 72px; gap: 10px; align-items: center; padding: 3px 0; font: 500 15px var(--rotulo); } .runecairn .rc-gasto small { text-align: right; font-size: 15px; } .runecairn .rc-gasto input { text-align: center; }
+
+/* ---------- Chat ---------- */
+.chat-message.rc-chat { padding: 0; border: 0; border-radius: 3px; background: var(--noche, #15161a); overflow: hidden; } .chat-message.rc-chat .message-header { padding: 5px 9px; color: #dfe2de; font-size: 13px; } .chat-message.rc-chat .message-header :is(a, .message-timestamp, .whisper-to, .message-sender) { color: inherit; } .chat-message.rc-chat .message-content { padding: 0; }
+.rc-carta { --tono: var(--tinta); color: var(--tinta); background: var(--granito) url("../assets/arte/granito.webp"); font: 15px/1.35 var(--rotulo); }
+.rc-t-mal, .rc-t-atroz, .rc-t-peligro { --tono: var(--rojo); } .rc-t-magia, .rc-t-alma { --tono: var(--acero); } .rc-t-muerte { --tono: #000; }
+.rc-carta > header { display: flex; align-items: center; gap: 10px; padding: 7px 11px; color: var(--hueso); background: var(--tono); } .rc-carta > header img { width: 42px; height: 42px; object-fit: cover; object-position: 50% 15%; border: 0; flex: none; } .rc-carta h3 { margin: 0; border: 0; font: 400 24px/1.02 var(--talla); color: inherit; overflow-wrap: anywhere; } .rc-carta > header p { margin: 1px 0 0; font-size: 13px; }
+.rc-t-hoguera > header { color: var(--tinta); background: var(--oro); }
+.rc-t-muerte { color: var(--hueso); background: #000; } .rc-t-muerte h3 { color: #d5281c; font-size: 32px; }
+.rc-carta .rc-cuerpo { padding: 10px 12px; } .rc-carta .rc-cuerpo:empty { display: none; } .rc-carta .rc-cuerpo p { margin: 0 0 7px; font: 16px/1.38 var(--lee); } .rc-carta .rc-cuerpo > :last-child, .rc-carta .rc-cuerpo p:last-child { margin-bottom: 0; } .rc-carta ul { margin: 0 0 7px; padding: 0 0 0 18px; font: 16px/1.4 var(--lee); } .rc-carta h4 { margin: 8px 0 3px; font: 600 14px var(--rotulo); border: 0; } .rc-carta .rc-ayuda { color: var(--humo); } .rc-t-muerte .rc-ayuda { color: #c3c7c3; }
+.rc-carta .rc-motivo { font-style: italic; }
+.rc-carta .rc-tirada { display: flex; align-items: center; gap: 8px; margin: 2px 0 8px; } .rc-carta .rc-tirada > div { display: grid; min-width: 0; } .rc-carta .rc-tirada strong { font-size: 17px; font-weight: 600; line-height: 1.15; } .rc-carta .rc-tirada small { font-size: 13px; color: var(--humo); }
+.rc-piedra { flex: none; display: grid; place-items: center; min-width: 54px; height: 54px; padding: 0 6px; font: 400 35px/1 var(--talla); color: var(--hueso); background: var(--tinta); clip-path: polygon(16% 3%, 60% 0, 92% 14%, 100% 58%, 86% 97%, 32% 100%, 4% 82%, 0 30%); } .rc-p-bien { background: var(--acero); } .rc-p-mal, .rc-p-atroz { background: var(--rojo); } .rc-piedra.rc-p-atroz { color: var(--oro); } .rc-piedra.rc-fuera { min-width: 38px; height: 38px; font-size: 21px; opacity: .55; text-decoration: line-through; } .rc-t-muerte .rc-piedra { background: #2b2d33; }
+.rc-carta .rc-dire { padding: 7px 10px; color: var(--hueso); background: var(--rojo); } .rc-carta .rc-cambio { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 9px; font: 500 15px var(--rotulo); } .rc-carta .rc-cambio b { font: 400 28px/1 var(--talla); } .rc-carta .rc-cambio s { color: var(--humo); }
+.rc-carta .rc-golpe { display: grid; gap: 5px; padding: 7px 0 0; margin-top: 6px; border-top: 1px solid rgb(23 24 28 / .3); font-weight: 600; } .rc-carta .rc-golpe > div { display: flex; gap: 6px; } .rc-hecho { grid-template-columns: 1fr auto; } .rc-hecho small { font-size: 13px; font-weight: 500; color: var(--humo); }
+.rc-carta > footer { padding: 5px 12px 7px; font-size: 13px; color: var(--humo); border-top: 1px solid rgb(23 24 28 / .25); } .rc-carta .rc-botones { display: grid; gap: 6px; padding: 0 12px 11px; } .rc-carta .rc-botones:empty { display: none; }
+.rc-carta button { display: flex; align-items: center; justify-content: center; gap: 7px; flex: 1; width: 100%; height: auto; min-height: 34px; margin: 0; padding: 5px 10px; font: 500 14px/1.2 var(--rotulo); color: var(--hueso); background: var(--tinta); border: 0; border-radius: 0; clip-path: polygon(3px 0, calc(100% - 5px) 2px, 100% 45%, calc(100% - 3px) 100%, 5px calc(100% - 2px), 0 55%); } .rc-carta button:hover:not(:disabled) { background: var(--rojo); box-shadow: none; } .rc-carta button:disabled { opacity: .5; } .rc-carta button:focus-visible { outline-color: var(--oro); outline-offset: -4px; } .rc-t-muerte button { background: #35373e; } .rc-carta button[data-rc="despertar"] { color: var(--tinta); background: var(--oro); } .rc-carta button[data-rc="deshacer"] { min-height: 28px; color: var(--tinta); background: rgb(23 24 28 / .14); } .rc-carta button[data-rc="deshacer"]:hover { color: var(--hueso); }
+.rc-oraculo { display: flex; align-items: center; gap: 14px; } .rc-oraculo > div { display: grid; } .rc-oraculo strong { font: 700 19px/1.2 var(--lee); } .rc-oraculo small { font-size: 14px; color: var(--humo); } .rc-runa { font: 64px/1 "RC Runas"; color: var(--rojo); }
+
+/* ---------- Ventana estrecha ---------- */
+@container hoja (max-width: 800px) {
+  .rc-vital { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; } .rc-menhires { grid-column: 1 / -1; } .rc-res { grid-column: 1 / -1; } .rc-defensa, .rc-hidromiel { justify-self: center; }
+  .rc-columnas { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@container hoja (max-width: 560px) {
+  .rc-noche { grid-template-columns: 96px minmax(0, 1fr) !important; gap: 12px !important; } .rc-noche .rc-retrato { width: 96px !important; height: 122px !important; } .rc-pagina .rc-noche .rc-nombre { font-size: 40px; } .rc-hogar { grid-column: 1 / -1; display: flex !important; justify-content: space-between; } .rc-hoguera svg { width: 52px !important; height: 58px !important; }
+  .rc-cargas { grid-template-columns: minmax(0, 1fr) !important; } .rc-clases { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } .rc-crea-clase, .rc-preguntas { grid-template-columns: minmax(0, 1fr) !important; } .rc-bloque { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (prefers-reduced-motion: reduce) { .runecairn *, .rc-carta * { transition: none !important; animation: none !important; } }
+
+@supports (field-sizing: content) { .runecairn .rc-pagina .rc-resnum input { width: auto; } }

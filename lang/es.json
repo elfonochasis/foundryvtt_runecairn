@@ -1,0 +1,703 @@
+{
+  "TYPES": {
+    "Actor": {
+      "adventurer": "Aventurero",
+      "monster": "Monstruo"
+    },
+    "Item": {
+      "weapon": "Arma",
+      "armour": "Armadura",
+      "gear": "Objeto",
+      "spell": "Conjuro",
+      "relic": "Reliquia",
+      "ring": "Anillo",
+      "class": "Clase"
+    }
+  },
+  "RC": {
+    "Presagio": "Presagio",
+    "Tipo": {
+      "weapon": "Arma",
+      "armour": "Armadura",
+      "gear": "Objeto",
+      "spell": "Conjuro",
+      "relic": "Reliquia",
+      "ring": "Anillo",
+      "class": "Clase"
+    },
+    "Car": {
+      "str": "Fue",
+      "dex": "Des",
+      "wit": "Ing",
+      "spi": "Esp"
+    },
+    "CarTexto": {
+      "str": "Fuerza. Potencia física: levantar rejas, doblar barrotes, resistir venenos. Clic para tirar, Mayús para ver opciones.",
+      "dex": "Destreza. Agilidad, velocidad y reflejos: esquivar, trepar, moverse con sigilo, mantener el equilibrio. Clic para tirar, Mayús para ver opciones.",
+      "wit": "Ingenio. Interrogar, investigar, provocar, manipular conjuros. Clic para tirar, Mayús para ver opciones.",
+      "spi": "Espíritu. Encanto, autocontrol, intimidación, persuasión, fe. Clic para tirar, Mayús para ver opciones."
+    },
+    "Clase": {
+      "warrior": "Guerrero",
+      "skald": "Escalda",
+      "scout": "Explorador",
+      "seer": "Vidente",
+      "berserkr": "Berserkr",
+      "pyre": "Piromante"
+    },
+    "Papel": {
+      "papel": "Papel",
+      "adventurer": "Aventurero",
+      "ally": "Aliado invocado",
+      "fetch": "Espectro negro"
+    },
+    "Rasgo": {
+      "physique": "Físico",
+      "skin": "Piel",
+      "hair": "Pelo",
+      "face": "Rostro",
+      "speech": "Voz",
+      "virtue": "Virtud",
+      "vice": "Vicio"
+    },
+    "Hab": {
+      "roll": {
+        "n": "Rodar",
+        "d": "Ruedas para apartarte de un ataque y evitas todo el daño."
+      },
+      "withdraw": {
+        "n": "Retirarse",
+        "d": "Abandonas el combate y te retiras sin sufrir daño. Si fallas, escapas igualmente pero sufres el daño."
+      },
+      "backstab": {
+        "n": "Puñalada trapera",
+        "d": "Te lanzas tras tu enemigo y golpeas por el doble de daño. Si fallas, el objetivo te ataca.",
+        "dire": "Encadena un ataque adicional que ignora la Defensa."
+      },
+      "barrier": {
+        "n": "Barrera",
+        "d": "Alzas un escudo mágico que anula todo el daño. Si fallas, el ataque tiene desventaja al daño."
+      },
+      "block": {
+        "n": "Bloquear",
+        "d": "Alzas el escudo y evitas todo el daño físico."
+      },
+      "charge": {
+        "n": "Carga",
+        "d": "Embistes a tu rival con el hombro, interrumpes el ataque y no sufres daño."
+      },
+      "cleave": {
+        "n": "Hender",
+        "d": "Un barrido devastador por el doble de daño. Si fallas, el objetivo contraataca con el doble de daño.",
+        "dire": "Haz un ataque adicional contra el objetivo más cercano a 10 pies o menos."
+      },
+      "clobber": {
+        "n": "Aporrear",
+        "d": "Golpeas la cabeza del enemigo con ventaja al daño. Tirada de Fue o queda aturdido y pierde su próximo turno."
+      },
+      "dash": {
+        "n": "Quiebro",
+        "d": "Esquivas con destreza y evitas todo el daño. Si fallas, el ataque se reduce a d4."
+      },
+      "disarm": {
+        "n": "Desarmar",
+        "d": "Enganchas la mano del arma de tu rival. Tirada de Des o queda desarmado."
+      },
+      "flameshield": {
+        "n": "Escudo de llamas",
+        "d": "Manifiestas un escudo de fuego en la otra mano y evitas todo el daño."
+      },
+      "flurry": {
+        "n": "Ráfaga",
+        "d": "Lanzas dos piedras seguidas: tiras dos veces el dado de daño.",
+        "dire": "Lanzas una tercera piedra: un dado de daño más, ya sumado."
+      },
+      "frenzy": {
+        "n": "Frenesí",
+        "d": "Tu ferocidad hace vacilar a tu rival. Los que no sean no muertos hacen una tirada de Esp o vacilan y puedes hacer un ataque adicional."
+      },
+      "greystone": {
+        "n": "Piedra gris",
+        "d": "Lanzas una piedra mágica como con una honda. Alcance de 30 pies."
+      },
+      "hack": {
+        "n": "Tajar",
+        "d": "Atacas con frenesí por el doble de daño.",
+        "dire": "Tirada de Fue o retrocede 5 pies tambaleándose y pierde su próximo turno."
+      },
+      "ignite": {
+        "n": "Prender",
+        "d": "Tu arma o tus guantes arden: mientras dure el combate, los ataques cuerpo a cuerpo hacen el doble de daño e ignoran la Defensa mundana."
+      },
+      "lacerate": {
+        "n": "Lacerar",
+        "d": "Abres una herida profunda por d6 de daño. Un d4 fija a la vez el daño de la hemorragia y los asaltos que dura."
+      },
+      "lightningKnife": {
+        "n": "Cuchillo de rayos",
+        "d": "Manifiestas una daga hecha de rayos, para empuñarla o arrojarla. Alcance de 20 pies."
+      },
+      "parry": {
+        "n": "Parada",
+        "d": "Desvías el ataque, evitas todo el daño físico y contraatacas. Si fallas, el ataque es peor."
+      },
+      "rage": {
+        "n": "Rabia",
+        "d": "Durante d4 asaltos ganas 3 Def y haces todos los ataques cuerpo a cuerpo con el doble de daño. Al acabar, haz una tirada de Esp."
+      },
+      "rend": {
+        "n": "Desgarrar",
+        "d": "Infliges una herida grave por d6 de daño. Tirada de Des o media velocidad mientras dure el combate."
+      },
+      "shout": {
+        "n": "Grito",
+        "d": "Tu voz lanza una onda que hace tambalear a un enemigo cuerpo a cuerpo; no sufres daño."
+      },
+      "shove": {
+        "n": "Empellón",
+        "d": "Agarras el arma con ambas manos y empujas para detener el golpe."
+      },
+      "smash": {
+        "n": "Machacar",
+        "d": "Golpeas a tu rival con ventaja al daño. Tirada de Fue o cae derribado."
+      },
+      "sunder": {
+        "n": "Quebrantar",
+        "d": "Atraviesas la armadura de tu rival; la primera vez, el objetivo pierde 1 Def."
+      },
+      "thrust": {
+        "n": "Estocada",
+        "d": "Te lanzas hacia delante y golpeas a objetivos a 10 pies o menos."
+      },
+      "volley": {
+        "n": "Andanada",
+        "d": "Disparas dos flechas sin vacilar: tiras dos veces el dado de daño.",
+        "dire": "Disparas otra flecha: un dado de daño más, ya sumado."
+      }
+    },
+    "Estado": {
+      "cursed": "Maldito",
+      "deprived": "Privado",
+      "poisoned": "Envenenado",
+      "toxic": "Toxina",
+      "bleeding": "Hemorragia",
+      "burning": "En llamas",
+      "armLost": "Sin un brazo",
+      "legLost": "Sin una pierna",
+      "dazed": "Aturdido",
+      "prone": "Derribado",
+      "disarmed": "Desarmado",
+      "halved": "Media velocidad",
+      "grabbed": "Inmovilizado",
+      "noReaction": "Sin reacción",
+      "sundered": "Quebrantado",
+      "raging": "Rabia",
+      "ignited": "Arma prendida",
+      "armoured": "Acorazado",
+      "innerFire": "Fuego interior",
+      "muspell": "Hijo de Muspell",
+      "fortune": "Fortuna",
+      "rebirth": "Renacer",
+      "replenishment": "Reposición",
+      "resistMagic": "Resistir magia",
+      "magicProtection": "Protección mágica",
+      "seidrShield": "Escudo seiðr",
+      "justice": "Justicia",
+      "temper": "Arma templada",
+      "haste": "Celeridad",
+      "sanctuary": "Santuario",
+      "dead": "Muerto"
+    },
+    "EstadoTexto": {
+      "cursed": "La Resiliencia se reduce a la mitad hasta que se levante la maldición.",
+      "deprived": "No puedes recuperar Resiliencia ni reaccionar hasta que descanses en una hoguera.",
+      "poisoned": "Sufres daño cada turno, sin contar la Def. Una tirada de Fue con éxito o descansar en una hoguera lo limpia. El manual no da la cifra: el daño lo fija el Guardián.",
+      "toxic": "Cada punto ocupa 1 hueco y te cuesta 1 Fue cada turno. Descansa en una hoguera para purgarla.",
+      "bleeding": "Daño al empezar cada turno hasta que pare.",
+      "burning": "Gasta una acción en apagarlo.",
+      "armLost": "La Fue baja d4, pierdes 1 hueco y solo empuñas un objeto a la vez. Se recupera en una hoguera.",
+      "legLost": "La Des baja d6 y la velocidad se reduce a la mitad. Se recupera en una hoguera.",
+      "dazed": "Pierde el próximo turno.",
+      "prone": "En el suelo.",
+      "disarmed": "Recuperar el arma cuesta una acción.",
+      "halved": "Se mueve a media velocidad.",
+      "grabbed": "No puede moverse ni reaccionar.",
+      "noReaction": "No puede reaccionar este turno.",
+      "sundered": "-1 Def.",
+      "raging": "+3 Def y doble de daño cuerpo a cuerpo.",
+      "ignited": "Doble de daño cuerpo a cuerpo, ignorando la Def mundana.",
+      "armoured": "+2 Def.",
+      "innerFire": "+1 Def y d6 de Res temporal.",
+      "muspell": "Inmune al fuego. Quien te ataque cuerpo a cuerpo sufre d6 de daño de fuego.",
+      "fortune": "Próxima tirada con ventaja.",
+      "rebirth": "Próxima tirada fallida contra daño crítico: recuperas toda la Res y quitas 2 de Fatiga.",
+      "replenishment": "Recupera 1 Res al empezar cada turno.",
+      "resistMagic": "Los ataques mágicos contra ti tienen desventaja al daño.",
+      "magicProtection": "Ignora hasta 8 de daño mágico; ventaja en las tiradas contra magia.",
+      "seidrShield": "Anula todo el daño físico del próximo ataque.",
+      "justice": "La próxima criatura que te golpee físicamente sufre d12 de daño mágico.",
+      "temper": "El daño del arma pasa a d12.",
+      "haste": "Doble velocidad y una acción adicional cada turno.",
+      "sanctuary": "No puede atacar durante un turno.",
+      "dead": "Ha caído."
+    },
+    "Defensa": {
+      "mundane": "Mundano",
+      "magic": "Magia",
+      "fire": "Fuego",
+      "ice": "Hielo",
+      "lightning": "Rayo",
+      "poison": "Veneno"
+    },
+    "Cualidad": {
+      "key": "Objeto clave",
+      "bulky": "Voluminoso",
+      "small": "Pequeño",
+      "rare": "Raro",
+      "dual": "Doble",
+      "ranged": "A distancia",
+      "magic": "Mágico",
+      "scroll": "Pergamino",
+      "blast": "Explosivo",
+      "equipped": "Equipado",
+      "reroll": "Repite los 1 cuerpo a cuerpo",
+      "noArmour": "Anula la Def de la armadura"
+    },
+    "Armadura": {
+      "armadura": "Se lleva como",
+      "body": "Cuerpo",
+      "helmet": "Yelmo o capucha",
+      "shield": "Escudo"
+    },
+    "Forma": {
+      "forma": "Clase",
+      "seer": "Piedra rúnica",
+      "skald": "Saga",
+      "pyre": "Runa ígnea"
+    },
+    "Foco": {
+      "foco": "Permite lanzar",
+      "seer": "Piedras rúnicas",
+      "skald": "Sagas",
+      "pyre": "Runas ígneas"
+    },
+    "Uso": {
+      "uso": "Al usarlo",
+      "apple": "Quita 1 de Fatiga",
+      "stockfish": "Recupera 1 de Espíritu",
+      "waters": "Cura o daña a no muertos",
+      "oil": "Se arroja, d8 explosivo",
+      "bundle": "Se quema por 1 de Vigor",
+      "bale": "Enciende una hoguera",
+      "skeletonKey": "Prueba una cerradura",
+      "jawbone": "Llama a los antepasados",
+      "effigy": "Invoca a un aliado",
+      "memento": "Vuelve a la hoguera"
+    },
+    "Hoja": {
+      "nombre": "Nombre",
+      "retrato": "Cambiar imagen",
+      "editar": "Editar valores",
+      "res": "Resiliencia",
+      "relativo": "Escribe un número, o +3 y -2 para sumar y restar.",
+      "vigour": "Vigor",
+      "vigourMax": "Vigor inicial",
+      "vitality": "Vitalidad",
+      "def": "Defensa",
+      "mead": "Hidromiel",
+      "maximo": "{c}, máximo",
+      "estados": "Añadir estado",
+      "armas": "Armas",
+      "clicAtacar": "Clic para tirar el daño contra tus objetivos. Mayús para ver opciones.",
+      "noCumple": "No cumples el requisito",
+      "habilidades": "Habilidades",
+      "sinHabilidades": "Equipa un arma o un objeto clave para tener sus habilidades.",
+      "reacciones": "Reacciones",
+      "sinReacciones": "ahora no disponibles",
+      "conjuros": "Conjuros",
+      "inventario": "Inventario",
+      "tumulo": "{n} de {m} huecos ocupados",
+      "libre": "Hueco libre. Clic para añadir Fatiga",
+      "fatigue": "Fatiga",
+      "fatiga1": "1 de Fatiga",
+      "menosFatiga": "Quitar 1 de Fatiga",
+      "masFatiga": "Añadir 1 de Fatiga",
+      "menosToxina": "Quitar 1 de toxina",
+      "souls": "Almas",
+      "menosAlmas": "Quitar 1 alma",
+      "masAlmas": "Añadir 1 alma",
+      "velocidad": "Velocidad",
+      "huecos": "Huecos",
+      "anadeHuecos": "Huecos que añade",
+      "ocupa": "huecos: {n}",
+      "lleno": "Todos los huecos están ocupados: tu Resiliencia es 0 hasta que liberes uno.",
+      "claves": "Llevas más de un objeto clave. Las reglas permiten uno a la vez.",
+      "sinObjetos": "Arrastra aquí objetos desde los compendios.",
+      "equipo": "Equipo",
+      "cargas": "Cargas",
+      "cantidad": "Cantidad",
+      "masDef": "{n} Def",
+      "masHuecos": "+{n} huecos",
+      "saga": "Saga",
+      "bonfire": "Última hoguera",
+      "introspeccion": "Hoy ya ha intentado la introspección",
+      "borrar": "Eliminar",
+      "borrarTexto": "¿Eliminar «{i}»?",
+      "dano": "Daño",
+      "alcance": "Alcance",
+      "elemento": "Elemento",
+      "cura": "Cura",
+      "efecto": "Efecto",
+      "recarga": "Recarga",
+      "requisito": "Requiere",
+      "descripcion": "Descripción",
+      "elegirHabilidades": "Elegir sus habilidades",
+      "notas": "Notas"
+    },
+    "Boton": {
+      "si": "Sí",
+      "no": "Cancelar",
+      "tirar": "Tirar",
+      "atacar": "Atacar",
+      "usar": "Usar",
+      "lanzar": "Lanzar",
+      "equipar": "Equipar o guardar",
+      "reaccionar": "Reaccionar",
+      "encajar": "Encajar {n}",
+      "resolver": "Tirar",
+      "deshacer": "Deshacer",
+      "beber": "Beber",
+      "descansar": "Descansar",
+      "recoger": "Recoger las almas"
+    },
+    "Tirada": {
+      "salvacion": "Tirada de {c}",
+      "critica": "Tirada contra daño crítico",
+      "pide": "Hace falta una tirada de {c}",
+      "pasa": "Superada",
+      "falla": "Fallada",
+      "contra": "{c} {n} o menos",
+      "ventaja": "Ventaja",
+      "normal": "Normal",
+      "desventaja": "Desventaja",
+      "motivo": "Motivo",
+      "torpe": "Armadura voluminosa: desventaja",
+      "legendaria": "Ventaja contra daño crítico"
+    },
+    "Dano": {
+      "sinArmas": "Sin armas",
+      "cuando": "Ventaja: con dos armas, a dos manos, contra un enemigo indefenso o si varios atacan al mismo objetivo. Desventaja: a través de cobertura o con las manos atadas.",
+      "ignora": "Ignora la Defensa",
+      "magico": "Mágico",
+      "explosivo": "Explosivo",
+      "dano": "{n} de daño",
+      "sangra": "Sangra por {n} de daño durante {n} asaltos.",
+      "atroz": "Golpe atroz",
+      "resuelto": "Resuelto",
+      "asaltos": "Asaltos: {n}",
+      "resiste": "resistente ({q})",
+      "debil": "débil ({q})",
+      "inmune": "Inmune ({q})",
+      "def": "La Def absorbe {n}",
+      "absorbe": "Protección mágica absorbe {n}",
+      "recibe": "Recibe {n}",
+      "nada": "Sin daño",
+      "pierde": "Pierde {n} de {c}",
+      "contra": {
+        "adv": "Fallas. El objetivo te ataca con ventaja al daño.",
+        "double": "Fallas. El objetivo contraataca con el doble de daño."
+      }
+    },
+    "Reaccion": {
+      "titulo": "Reaccionar a {n}",
+      "llega": "Llegan {n} de daño; tu Defensa quita {d}.",
+      "falla": {
+        "d4": "El ataque se reduce a d4",
+        "adv": "El ataque gana ventaja",
+        "dis": "El ataque tiene desventaja",
+        "double": "El ataque hace el doble de daño"
+      }
+    },
+    "Combate": {
+      "sorpresa": "¿Te ha sorprendido el enemigo?",
+      "noSorpresa": "No, actúo antes",
+      "siSorpresa": "Sí, tirada de Des",
+      "motivoSorpresa": "Sorpresa: actuar antes que tus rivales",
+      "renace": "Recupera toda la Resiliencia y quita 2 de Fatiga.",
+      "regenera": "Regenera {n} de Res"
+    },
+    "Rabia": {
+      "acaba": "La rabia se acaba",
+      "texto": "Supera una tirada de Esp para recuperar el control y ganar 2 de Fatiga. Si fallas, o si lo prefieres, pierdes 1 de Espíritu y sigues con la rabia, con un 50 % de atacar a tus amigos.",
+      "falla": "Dejar que gane la bestia",
+      "bestia": "La bestia toma el control",
+      "bestiaTexto": "Pierde 1 de Espíritu. Sigue con la rabia, con un 50 % de atacar a objetivos amigos."
+    },
+    "Hoguera": {
+      "titulo": "Descansar en la hoguera",
+      "texto": "Recuperas toda la Resiliencia y las características, quitas la Fatiga y rellenas el hidromiel. Los enemigos caídos vuelven a la vida.",
+      "lugar": "Nombre de esta hoguera",
+      "ultima": "la última hoguera",
+      "gasta": "Gasta almas para crecer. Quedan:",
+      "fardo": "Quemar un fardo de sacrificio: +1 de Vigor",
+      "recupera": "Resiliencia, características e hidromiel recuperados; sin Fatiga",
+      "vigor": "Vigor +1",
+      "vuelven": "Casi todos los enemigos caídos se levantan. Los poderosos y los únicos, no.",
+      "revivir": "Levantar a los enemigos caídos",
+      "revividos": "Enemigos levantados: {n}",
+      "bebe": "Bebe hidromiel",
+      "ayudaBeber": "Una acción: 10 de Res y quita 2 de Fatiga.",
+      "trago": "Recupera {r} de Res y quita {f} de Fatiga.",
+      "quedan": "Tragos que quedan: {n}"
+    },
+    "Calma": {
+      "titulo": "Quitar Fatiga",
+      "texto": "Llevas {n} de Fatiga. En un momento de calma puedes:",
+      "almaTexto": "Gastar 1 alma para quitar d4 de Fatiga.",
+      "introTexto": "Probar la introspección, una vez al día: tira d6. Por debajo de tu Vigor ({n}) quitas esa Fatiga; por encima, pierdes 1 de Vigor.",
+      "alma": "Gastar un alma",
+      "intro": "Introspección",
+      "quita": "Quita {n} de Fatiga",
+      "pierde": "Pierde 1 de Vigor",
+      "nada": "No pasa nada"
+    },
+    "Muerte": {
+      "titulo": "Has muerto",
+      "adventurer": "El mundo se funde en negro. Te espera la última hoguera.",
+      "ally": "El espíritu se disipa en la niebla y vuelve a su hogar. Se le puede volver a invocar con el mismo coste.",
+      "fetch": "La forma espectral se disipa y el espíritu queda desterrado de la zona para siempre. Deja 1 alma o un objeto importante que tuvo en vida.",
+      "boton": "Despertar en la hoguera",
+      "confirma": "¿Muere {n}?",
+      "estas": "Has muerto. Despertarás en la última hoguera con todos tus objetos, 1 de Vigor menos y sin almas.",
+      "despierta": "Despierta en la hoguera",
+      "despiertaTexto": "Despierta en {l}. Vigor que le queda: {n}.",
+      "caen": "{n} almas yacen donde cayó. {l}",
+      "perdidas": "{n} almas de la muerte anterior se pierden para siempre.",
+      "lasPerdidas": "Recuperar {n} almas caídas",
+      "recupera": "Recupera {n} almas",
+      "perdido": "Perdido en la oscuridad",
+      "perdidoTexto": "A {n} no le queda Vigor y se convierte en una sombra, ni viva ni muerta.",
+      "cae": "Cae",
+      "reforma": "Se rehace",
+      "almas": "Gana {n} alma"
+    },
+    "Magia": {
+      "adverso": "Tirada de {c} contra efectos adversos",
+      "adversoMotivo": "Lanzar un conjuro privado o en peligro",
+      "recibir": "Recibir el efecto",
+      "hogar": "Volver",
+      "vuelve": "Vuelve a {l}",
+      "lanzado": "Tras lanzarlo",
+      "cura": "Recupera {n} de Res",
+      "purga": "Purgado",
+      "cargas": "Cargas: {n} de {m}"
+    },
+    "Usa": {
+      "comer": "Comerlo",
+      "dar": "Dárselo a un animal",
+      "comido": "Recupera 1 punto de Espíritu.",
+      "dado": "El animal salvaje es tu amigo hasta la puesta de sol.",
+      "beber": "Beber",
+      "lanzar": "Arrojar",
+      "fardo": "Quémalo al descansar en una hoguera.",
+      "hoguera": "Enciende una hoguera",
+      "habla": "Tus antepasados responden",
+      "venga": "Acude un espíritu vengativo",
+      "calla": "Silencio",
+      "abre": "La cerradura se abre",
+      "rompe": "La llave se rompe",
+      "nada": "No se abre",
+      "efigie": "¿Gastar 1 de Vigor para invocar al héroe tallado en la piedra? Tienes que estar descansando en una hoguera.",
+      "llamado": "Un héroe se une a ti en la hoguera, con 1 trago de hidromiel.",
+      "recuerdo": "Perderás tus {n} almas y despertarás en la última hoguera."
+    },
+    "Creacion": {
+      "titulo": "Crear Aventurero",
+      "vacia": "Este Aventurero aún no tiene pasado.",
+      "intro": "Tira o escribe cada parte. La clase inicial decide tu primer equipo, no quién puedes llegar a ser.",
+      "todo": "Tirarlo todo",
+      "rasgos": "Tirar rasgos",
+      "car": "Características",
+      "cambia": "Tira 3d6 en orden. Puedes intercambiar dos: pulsa una y luego la otra.",
+      "cambiado": "Ya has hecho tu intercambio.",
+      "elige": "Elige una",
+      "acabar": "Encender la primera hoguera",
+      "hecho": "Despierta un nuevo {c}.",
+      "sustituye": "Esto sustituye los objetos y las cifras del Aventurero. ¿Continuar?",
+      "clase": "¿Poner la clase {c} y añadir su equipo inicial?",
+      "arrastra": "Arrastra esta clase a un Aventurero para darle su equipo."
+    },
+    "TipoM": {
+      "humanoid": "Humanoide",
+      "beast": "Bestia",
+      "colossus": "Coloso",
+      "demon": "Demonio",
+      "dragon": "Dragón",
+      "horror": "Horror",
+      "jotunn": "Jotunn",
+      "ooze": "Cieno",
+      "spirit": "Espíritu",
+      "undead": "No muerto",
+      "legendary": "Legendario"
+    },
+    "TipoTexto": {
+      "humanoid": "Piensa y tiene conciencia de sí; suele organizarse en comunidades. Intenta huir si su vida peligra.",
+      "beast": "Animal salvaje. No suele atacar salvo que cace o lo provoquen. Intenta huir si su vida peligra.",
+      "colossus": "Figura imponente que los dioses crearon como guardián y que ahora vaga sin control.",
+      "demon": "Hijo del caos, formado por la magia, a menudo con propiedades elementales.",
+      "dragon": "Serpiente gigantesca, a menudo milenaria. Ataca si la desafían; es raro que huya.",
+      "horror": "Forma natural retorcida y corrompida por la magia antigua o por la injerencia de los dioses.",
+      "jotunn": "Poderoso ser sobrenatural opuesto a los dioses. Impredecible, pero se defiende si lo atacan.",
+      "ooze": "Residuo informe de la magia antigua; absorbe la esencia de su entorno.",
+      "spirit": "Ser sobrenatural de las fuerzas primordiales de la naturaleza. Muchos disfrutan atormentando a los aventureros.",
+      "undead": "Camina tras la muerte. Inmune al sueño y a otra magia que altere la mente.",
+      "legendary": "Titán gigantesco, de un poder asombroso y casi inmortal."
+    },
+    "Mover": {
+      "mover": "Movimiento",
+      "fly": "vuela",
+      "swim": "nada"
+    },
+    "Monstruo": {
+      "immune": "Inmune",
+      "resist": "Resistente",
+      "weak": "Débil",
+      "critAdv": "Ventaja contra daño crítico",
+      "siempre": "Siempre",
+      "primera": "Solo la primera",
+      "regen": "Res que regenera por asalto",
+      "respawn": "Vuelve cuando alguien descansa en una hoguera",
+      "tipos": "Tipos",
+      "ataques": "Ataques",
+      "masAtaque": "Añadir ataque",
+      "rasgos": "Rasgos",
+      "masRasgo": "Añadir rasgo",
+      "salva": "Tirada que pide",
+      "sufre": "Lo que sufre quien falla",
+      "restaurar": "Restaurar"
+    },
+    "Accion": {
+      "titulo": "Acción del enemigo",
+      "disarm": "Desarmar",
+      "grab": "Agarrar",
+      "attack": "Atacar",
+      "feint": "Finta",
+      "wild": "Ataque salvaje"
+    },
+    "AccionTexto": {
+      "disarm": "Tirada de Fue o sueltas el arma o el objeto clave; recuperarlo cuesta una acción",
+      "grab": "Tirada de Des o pierdes la reacción durante 1 turno",
+      "attack": "",
+      "feint": "Tirada de Ing o malgastas una reacción en esquivar un ataque falso",
+      "wild": "Tirada de Esp o vacilas ante el feroz ataque y sufres el doble de daño"
+    },
+    "Reaccion2": {
+      "titulo": "Primera reacción",
+      "helpful": "Servicial",
+      "talkative": "Hablador",
+      "unsure": "Indeciso",
+      "unfriendly": "Antipático",
+      "hostile": "Hostil"
+    },
+    "Mesa": {
+      "titulo": "Fuego del Guardián",
+      "miHoja": "Abrir mi Aventurero",
+      "grupo": "Aventureros",
+      "descenso": "Descenso",
+      "oraculo": "Oráculo",
+      "nadie": "Da a un jugador la propiedad de un Aventurero para verlo aquí.",
+      "dia": "Nuevo día",
+      "diaHecho": "Todos pueden volver a intentar la introspección."
+    },
+    "Oraculo": {
+      "titulo": "Oráculo",
+      "favor": "Favor o pesar",
+      "favorTexto": "Para una pregunta de sí o no.",
+      "runas": "Leer las runas",
+      "runasTexto": "Foco, emoción y runa para una pregunta más compleja.",
+      "destino": "Dado del destino",
+      "destinoTexto": "Cuando quieras un elemento de azar.",
+      "destinoBien": "Favorece al jugador",
+      "destinoMal": "Mala suerte",
+      "presagioTexto": "Un mensaje de los espíritus, los dioses o la tierra."
+    },
+    "Favor": {
+      "favour": "Favor",
+      "favourBut": "Favor con complicación",
+      "complication": "Complicación",
+      "sorrow": "Pesar",
+      "sorrowBut": "Pesar con complicación"
+    },
+    "Lugar": {
+      "cairn": "Túmulo",
+      "outpost": "Puesto avanzado",
+      "ruins": "Ruinas",
+      "village": "Aldea",
+      "cave": "Cueva",
+      "stronghold": "Fortaleza"
+    },
+    "Encuentro": {
+      "treasure": "Tesoro",
+      "mystery": "Misterio",
+      "mundane": "Mundano",
+      "obstacle": "Obstáculo",
+      "conflict": "Conflicto"
+    },
+    "Resolucion": {
+      "titulo": "Resolución",
+      "objetivo": "Objetivo alcanzado",
+      "pista": "Pista: -1 a la próxima Resolución",
+      "reves": "Revés: +1 a la próxima Resolución",
+      "fracaso": "Cuatro reveses: el descenso fracasa."
+    },
+    "Descenso": {
+      "intro": "Una mazmorra al azar: el lugar, su tamaño y lo que os lleva allí.",
+      "lugar": "Lugar",
+      "azar": "Al azar (d6)",
+      "nuevo": "Empezar un descenso",
+      "zonas": "{n} zonas",
+      "quedan": "Tamaño que queda: {n}.",
+      "cuenta": "Pistas: {p}. Reveses: {r}.",
+      "entrar": "Entrar en una zona",
+      "despejar": "Zona despejada",
+      "desafio": "Habéis localizado vuestro objetivo. Empieza el verdadero desafío.",
+      "cumplir": "Objetivo cumplido",
+      "cumplido": "Objetivo cumplido",
+      "premio": "Cada Aventurero gana 1 alma.",
+      "dejar": "Abandonar este descenso"
+    },
+    "Aviso": {
+      "lleno": "{n} no tiene huecos libres: su Resiliencia se reduce a 0.",
+      "privado": "{n} está privado y no puede recuperar Resiliencia.",
+      "requisito": "{i} requiere {c} {n}.",
+      "anillos": "Puedes llevar dos anillos, uno en cada mano.",
+      "reaccion": "Úsala desde la tarjeta del ataque en el chat.",
+      "sinReaccion": "{n} no puede reaccionar ahora.",
+      "sinHidromiel": "El cuerno está vacío. Descansa en una hoguera para rellenarlo.",
+      "sinFatiga": "No tienes Fatiga.",
+      "sinCargas": "A {i} no le quedan cargas.",
+      "soloNoMuertos": "Las aguas sagradas solo dañan a los no muertos.",
+      "nadaPerdido": "No has perdido puntos de característica.",
+      "foco": {
+        "seer": "Para lanzar desde una piedra rúnica necesitas un báculo en la otra mano.",
+        "skald": "Para recitar una saga necesitas sostener un foco rúnico.",
+        "pyre": "Para lanzar una runa ígnea necesitas llevar guanteletes de fuego."
+      },
+      "elige": "Selecciona una ficha tuya o elige un personaje en tu configuración de usuario.",
+      "deshecho": "Deshecho para {n}.",
+      "unaRuna": "Los guanteletes guardan una sola runa ígnea. ¿Cambiar {a} por {b}?",
+      "noCabe": "{i} no cabe: quedan {n} huecos.",
+      "noTiene": "{n} no tiene {i}."
+    },
+    "Ajuste": {
+      "variante": "Valores de las habilidades",
+      "varianteNota": "El manual da cifras distintas para algunas habilidades en las páginas de clase y en la lista de equipo: Quebrantar, Piedra gris, Parada, Puñalada trapera y Sanar.",
+      "varianteClase": "Páginas de clase",
+      "varianteLista": "Listas de equipo y conjuros",
+      "autoDano": "Aplicar solo el daño a los monstruos",
+      "autoDanoNota": "Cuando un ataque tiene objetivos, el cliente del Guardián lo aplica a los monstruos. Los Aventureros siempre eligen antes su reacción.",
+      "idiomas": "Mostrar los compendios en los dos idiomas",
+      "idiomasNota": "Por defecto solo ves los de tu idioma."
+    }
+  }
+}

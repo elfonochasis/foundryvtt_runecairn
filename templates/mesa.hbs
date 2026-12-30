@@ -1,0 +1,25 @@
+<div class="rc-pagina">
+  {{#if dj}}<nav class="rc-pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-p="{{k}}" aria-selected="{{sel}}">{{label}}</button>{{/each}}</nav>{{/if}}
+  {{#if p.grupo}}
+  <ul class="rc-grupo">{{#each grupo}}<li class="{{#if muerto}}rc-muerto{{/if}}"><img src="{{img}}" alt=""><button type="button" class="rc-que" data-action="abrir" data-uuid="{{uuid}}"><strong>{{name}}</strong><small>{{clase}}</small></button><div class="rc-gdatos"><span>{{localize "RC.Hoja.res"}} <b>{{s.res.value}}/{{s.res.max}}</b></span><span>{{localize "RC.Hoja.def"}} <b>{{s.def}}</b></span><span>{{localize "RC.Hoja.vigour"}} <b>{{s.vigour.value}}</b></span><span>{{localize "RC.Hoja.fatigue"}} <b>{{s.fatigue}}</b></span><span>{{localize "RC.Hoja.mead"}} <b>{{s.mead.value}}</b></span><span>{{localize "RC.Hoja.souls"}} <b>{{s.souls}}</b> <button type="button" data-action="alma" data-uuid="{{uuid}}" aria-label="{{localize "RC.Hoja.masAlmas"}}"><i class="fa-solid fa-plus" inert></i></button></span>{{#each estados}}<img src="{{img}}" alt="{{n}}" data-tooltip="{{n}}">{{/each}}</div><div class="rc-barra" style="--pct:{{pct}}%"><i></i></div></li>{{else}}<li class="rc-vacia">{{localize "RC.Mesa.nadie"}}</li>{{/each}}</ul>
+  <div class="rc-fila"><button type="button" class="rc-boton" data-action="dia"><i class="fa-solid fa-sun" inert></i>{{localize "RC.Mesa.dia"}}</button><button type="button" class="rc-boton" data-action="revivir"><i class="fa-solid fa-skull" inert></i>{{localize "RC.Hoguera.revivir"}}</button></div>
+  {{/if}}
+  {{#if p.descenso}}
+  {{#if d}}
+  <h2>{{d.nombre}}</h2><p class="rc-objetivo">{{d.texto}}.</p>
+  <div class="rc-zonas" role="img" aria-label="{{localize "RC.Descenso.quedan" n=d.quedan}}">{{#each d.zonas}}<i class="{{#if this}}rc-si{{/if}}"></i>{{/each}}</div>
+  <p class="rc-ayuda">{{localize "RC.Descenso.quedan" n=d.quedan}} {{localize "RC.Descenso.cuenta" p=d.pistas r=d.reveses}}</p>
+  {{#if d.activo}}<div class="rc-fila"><button type="button" class="rc-boton rc-fuego" data-action="encuentro"><i class="fa-solid fa-door-open" inert></i>{{localize "RC.Descenso.entrar"}}</button><button type="button" class="rc-boton" data-action="despejar"><i class="fa-solid fa-check" inert></i>{{localize "RC.Descenso.despejar"}}</button></div>{{/if}}
+  {{#if d.desafio}}<div class="rc-aviso"><p>{{localize "RC.Descenso.desafio"}}</p><button type="button" class="rc-boton rc-fuego" data-action="cumplir">{{localize "RC.Descenso.cumplir"}}</button></div>{{/if}}
+  {{#if d.fracaso}}<p class="rc-alerta">{{localize "RC.Resolucion.fracaso"}}</p>{{/if}}{{#if d.cumplido}}<p class="rc-alerta rc-bien">{{localize "RC.Descenso.cumplido"}}</p>{{/if}}
+  <ol class="rc-registro">{{#each d.registro}}<li class="rc-r-{{tipo}}"><strong>{{label}}</strong> {{texto}}</li>{{/each}}</ol>
+  <button type="button" class="rc-enlace" data-action="dejar">{{localize "RC.Descenso.dejar"}}</button>
+  {{else}}
+  <p>{{localize "RC.Descenso.intro"}}</p><div class="rc-fila"><select name="lugar" aria-label="{{localize "RC.Descenso.lugar"}}">{{selectOptions lugares}}</select><button type="button" class="rc-boton rc-fuego" data-action="nuevo"><i class="fa-solid fa-dungeon" inert></i>{{localize "RC.Descenso.nuevo"}}</button></div>
+  {{/if}}
+  {{/if}}
+  {{#if p.oraculo}}
+  <div class="rc-norna"></div>
+  <div class="rc-preguntas"><div><h2>{{localize "RC.Oraculo.favor"}}</h2><p>{{localize "RC.Oraculo.favorTexto"}}</p><button type="button" class="rc-boton" data-action="favor">2d6</button></div><div><h2>{{localize "RC.Oraculo.runas"}}</h2><p>{{localize "RC.Oraculo.runasTexto"}}</p><button type="button" class="rc-boton" data-action="runas">d10, d8, d20</button></div><div><h2>{{localize "RC.Oraculo.destino"}}</h2><p>{{localize "RC.Oraculo.destinoTexto"}}</p><button type="button" class="rc-boton" data-action="destino">d6</button></div><div><h2>{{localize "RC.Presagio"}}</h2><p>{{localize "RC.Oraculo.presagioTexto"}}</p><button type="button" class="rc-boton" data-action="presagio">d8</button></div></div>
+  {{/if}}
+</div>

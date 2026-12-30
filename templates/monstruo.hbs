@@ -1,0 +1,55 @@
+<div class="rc-pagina {{#if muerto}}rc-muerto{{/if}}">
+  <header class="rc-bicho {{#if ilustracion}}rc-lamina{{/if}}">
+    <button type="button" class="rc-retrato" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
+    {{#if editable}}<button type="button" class="rc-lapiz {{#if edicion}}rc-si{{/if}}" data-action="editar" aria-pressed="{{edicion}}" aria-label="{{localize "RC.Hoja.editar"}}"><i class="fa-solid fa-feather" inert></i></button>{{/if}}
+  </header>
+  <div class="rc-titular"><input class="rc-nombre" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}><div class="rc-tipos">{{#each tipos}}<span data-tooltip="{{texto}}"><img src="{{img}}" alt="">{{label}}</span>{{/each}}</div></div>
+  <section class="rc-bloque">
+    <div class="rc-resnum"><label for="{{actor.id}}-res">{{localize "RC.Hoja.res"}}</label><input id="{{actor.id}}-res" type="number" name="system.res.value" value="{{s.res.value}}" min="0" {{#unless editable}}disabled{{/unless}}><span>/ {{s.res.max}}</span></div>
+    <div class="rc-cifras">
+      <div class="rc-cifra"><strong>{{s.def}}</strong><span>{{localize "RC.Hoja.def"}}</span></div>
+      {{#each caracteristicas}}<button type="button" class="rc-cifra {{#if menos}}rc-menos{{/if}}" data-action="salvar" data-k="{{k}}" data-tooltip="{{ayuda}}"><strong>{{v}}</strong><span>{{label}}</span></button>{{/each}}
+      <div class="rc-cifra"><strong>{{s.velocidad}}</strong><span>ft{{#if movimiento}}, {{movimiento}}{{/if}}</span></div>
+    </div>
+    <div class="rc-barra" style="--pct:{{resPct}}%"><i></i></div>
+  </section>
+  <section>
+    <ul class="rc-lista rc-ataques">
+      {{#each ataques}}<li>{{#if dado}}<button type="button" class="rc-tirar {{#if magic}}rc-magico{{/if}}" data-action="atacar" data-i="{{i}}" data-tooltip="{{localize "RC.Hoja.clicAtacar"}}"><b>{{#if (gt veces 1)}}{{veces}}×{{/if}}{{dado}}</b></button>{{else}}<span class="rc-tirar rc-quieto {{#if magic}}rc-magico{{/if}}"></span>{{/if}}<span class="rc-que"><strong>{{name}}</strong><small>{{notas}}</small></span></li>{{/each}}
+    </ul>
+    {{#if defensas}}<dl class="rc-defensas">{{#each defensas}}<div><dt>{{label}}</dt><dd>{{v}}</dd></div>{{/each}}</dl>{{/if}}
+    <div class="rc-lineas">{{#each lineas}}<div class="{{#if dire}}rc-atroz{{/if}}"><p>{{text}}</p>{{#if boton}}<button type="button" class="rc-boton rc-peq" data-action="pedir" data-i="{{i}}"><i class="fa-solid fa-dice-d20" inert></i>{{boton}}</button>{{/if}}</div>{{/each}}</div>
+    <div class="rc-anadir">
+      <button type="button" class="rc-enlace" data-action="tactica">{{localize "RC.Accion.titulo"}}</button><button type="button" class="rc-enlace" data-action="animo">{{localize "RC.Reaccion2.titulo"}}</button><button type="button" class="rc-enlace" data-action="critica">{{localize "RC.Tirada.critica"}}</button>{{#if editable}}<button type="button" class="rc-enlace" data-action="restaurar">{{localize "RC.Monstruo.restaurar"}}</button>{{/if}}
+    </div>
+  </section>
+  {{> "systems/runecairn/templates/parte-estados.hbs"}}
+  {{#if edicion}}
+  <section class="rc-edicion">
+    <h2>{{localize "RC.Hoja.editar"}}</h2>
+    <div class="rc-rejilla">
+      <label class="rc-campo"><span>{{localize "RC.Hoja.maximo" c=(localize "RC.Hoja.res")}}</span><input type="number" name="system.res.max" value="{{s.res.max}}" min="0"></label>
+      <label class="rc-campo"><span>{{localize "RC.Hoja.def"}}</span><input type="number" name="system.defBase" value="{{s.defBase}}" min="0"></label>
+      <label class="rc-campo"><span>{{localize "RC.Hoja.velocidad"}}</span><input type="number" name="system.speed" value="{{fuente.speed}}" min="0"></label>
+      <label class="rc-campo"><span>{{localize "RC.Mover.mover"}}</span><select name="system.move">{{selectOptions movimientos selected=s.move}}</select></label>
+      {{#each caracteristicas}}<label class="rc-campo"><span>{{label}}</span><span class="rc-par"><input type="number" name="system.{{k}}.value" value="{{v}}" min="0"><input type="number" name="system.{{k}}.max" value="{{max}}" min="0" aria-label="{{localize "RC.Hoja.maximo" c=label}}"></span></label>{{/each}}
+      <label class="rc-campo"><span>{{localize "RC.Monstruo.critAdv"}}</span><select name="system.critAdv">{{selectOptions criticas selected=s.critAdv}}</select></label>
+      <label class="rc-campo"><span>{{localize "RC.Monstruo.regen"}}</span><input type="number" name="system.regen" value="{{s.regen}}" min="0"></label>
+      <label class="rc-campo"><span>{{localize "RC.Hoja.souls"}}</span><input type="number" name="system.souls" value="{{s.souls}}" min="0"></label>
+      <label class="rc-marca"><input type="checkbox" name="system.respawn" {{checked s.respawn}}><span>{{localize "RC.Monstruo.respawn"}}</span></label>
+    </div>
+    <fieldset><legend>{{localize "RC.Monstruo.tipos"}}</legend>{{#each marcasTipo}}<label class="rc-marca"><input type="checkbox" name="system.types.{{k}}" {{checked puesto}}><span>{{label}}</span></label>{{/each}}</fieldset>
+    {{#each marcasDef}}<fieldset><legend>{{label}}</legend>{{#each l}}<label class="rc-marca"><input type="checkbox" name="system.{{../g}}.{{k}}" {{checked puesto}}><span>{{label}}</span></label>{{/each}}</fieldset>{{/each}}
+    <h3>{{localize "RC.Monstruo.ataques"}}</h3>
+    {{#each ataques}}<div class="rc-ficha-ed"><input type="text" name="system.attacks.{{i}}.name" value="{{name}}" placeholder="{{localize "RC.Hoja.nombre"}}"><input type="text" name="system.attacks.{{i}}.dmg" value="{{dmg}}" placeholder="1d6" aria-label="{{localize "RC.Hoja.dano"}}"><input type="text" name="system.attacks.{{i}}.range" value="{{range}}" placeholder="30ft" aria-label="{{localize "RC.Hoja.alcance"}}"><select name="system.attacks.{{i}}.element" aria-label="{{localize "RC.Hoja.elemento"}}">{{selectOptions ../elementos selected=element}}</select>
+      <label class="rc-marca"><input type="checkbox" name="system.attacks.{{i}}.magic" {{checked magic}}><span>{{localize "RC.Cualidad.magic"}}</span></label><label class="rc-marca"><input type="checkbox" name="system.attacks.{{i}}.blast" {{checked blast}}><span>{{localize "RC.Cualidad.blast"}}</span></label><label class="rc-marca"><input type="checkbox" name="system.attacks.{{i}}.dual" {{checked dual}}><span>{{localize "RC.Cualidad.dual"}}</span></label><label class="rc-marca"><input type="checkbox" name="system.attacks.{{i}}.ranged" {{checked ranged}}><span>{{localize "RC.Cualidad.ranged"}}</span></label>
+      <button type="button" class="rc-enlace" data-action="quitarFila" data-g="attacks" data-i="{{i}}">{{localize "RC.Hoja.borrar"}}</button></div>{{/each}}
+    <button type="button" class="rc-boton rc-peq" data-action="fila" data-g="attacks">{{localize "RC.Monstruo.masAtaque"}}</button>
+    <h3>{{localize "RC.Monstruo.rasgos"}}</h3>
+    {{#each lineas}}<div class="rc-ficha-ed"><textarea name="system.lines.{{i}}.text" rows="2" aria-label="{{localize "RC.Monstruo.rasgos"}}">{{text}}</textarea><label class="rc-marca"><input type="checkbox" name="system.lines.{{i}}.dire" {{checked dire}}><span>{{localize "RC.Dano.atroz"}}</span></label><select name="system.lines.{{i}}.save" aria-label="{{localize "RC.Monstruo.salva"}}">{{selectOptions ../salvaciones selected=save}}</select><label class="rc-marca"><input type="checkbox" name="system.lines.{{i}}.dis" {{checked dis}}><span>{{localize "RC.Tirada.desventaja"}}</span></label><select name="system.lines.{{i}}.effect" aria-label="{{localize "RC.Monstruo.sufre"}}">{{selectOptions ../efectos selected=effect}}</select>
+      <button type="button" class="rc-enlace" data-action="quitarFila" data-g="lines" data-i="{{i}}">{{localize "RC.Hoja.borrar"}}</button></div>{{/each}}
+    <button type="button" class="rc-boton rc-peq" data-action="fila" data-g="lines">{{localize "RC.Monstruo.masRasgo"}}</button>
+  </section>
+  {{/if}}
+  <section class="rc-saga"><h2>{{localize "RC.Hoja.notas"}}</h2>{{#if editable}}<prose-mirror name="system.notes" value="{{fuente.notes}}" toggled document-uuid="{{actor.uuid}}">{{{notas}}}</prose-mirror>{{else}}<div>{{{notas}}}</div>{{/if}}</section>
+</div>

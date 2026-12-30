@@ -1,0 +1,703 @@
+{
+  "TYPES": {
+    "Actor": {
+      "adventurer": "Adventurer",
+      "monster": "Monster"
+    },
+    "Item": {
+      "weapon": "Weapon",
+      "armour": "Armour",
+      "gear": "Item",
+      "spell": "Spell",
+      "relic": "Relic",
+      "ring": "Ring",
+      "class": "Class"
+    }
+  },
+  "RC": {
+    "Presagio": "Omen",
+    "Tipo": {
+      "weapon": "Weapon",
+      "armour": "Armour",
+      "gear": "Item",
+      "spell": "Spell",
+      "relic": "Relic",
+      "ring": "Ring",
+      "class": "Class"
+    },
+    "Car": {
+      "str": "Str",
+      "dex": "Dex",
+      "wit": "Wit",
+      "spi": "Spi"
+    },
+    "CarTexto": {
+      "str": "Strength. Physical power: lifting gates, bending bars, resisting poison. Click to save, Shift for options.",
+      "dex": "Dexterity. Agility, speed and reflexes: dodging, climbing, sneaking, balancing. Click to save, Shift for options.",
+      "wit": "Wits. Interrogating, investigating, provoking, manipulating spells. Click to save, Shift for options.",
+      "spi": "Spirit. Charm, self-control, intimidation, persuasion, belief. Click to save, Shift for options."
+    },
+    "Clase": {
+      "warrior": "Warrior",
+      "skald": "Skald",
+      "scout": "Scout",
+      "seer": "Seer",
+      "berserkr": "Berserkr",
+      "pyre": "Pyre"
+    },
+    "Papel": {
+      "papel": "Role",
+      "adventurer": "Adventurer",
+      "ally": "Summoned ally",
+      "fetch": "Black fetch"
+    },
+    "Rasgo": {
+      "physique": "Physique",
+      "skin": "Skin",
+      "hair": "Hair",
+      "face": "Face",
+      "speech": "Speech",
+      "virtue": "Virtue",
+      "vice": "Vice"
+    },
+    "Hab": {
+      "roll": {
+        "n": "Roll",
+        "d": "Roll away from an attack and avoid all damage."
+      },
+      "withdraw": {
+        "n": "Withdraw",
+        "d": "Disengage from combat and retreat, avoiding all damage. If you fail you still escape but take the damage."
+      },
+      "backstab": {
+        "n": "Backstab",
+        "d": "Dash behind your enemy and strike for double damage. If you fail, the target attacks you.",
+        "dire": "Follow up with an extra attack that bypasses Defence."
+      },
+      "barrier": {
+        "n": "Barrier",
+        "d": "Raise a magical shield and negate all damage. If you fail, the attack has damage disadvantage."
+      },
+      "block": {
+        "n": "Block",
+        "d": "Raise your shield and avoid all physical damage."
+      },
+      "charge": {
+        "n": "Charge",
+        "d": "Drive your shoulder into your opponent, disrupt the attack and take no damage."
+      },
+      "cleave": {
+        "n": "Cleave",
+        "d": "A devastating sweeping attack for double damage. If you fail, the target retaliates at double damage.",
+        "dire": "Make an extra attack against the nearest target within 10ft."
+      },
+      "clobber": {
+        "n": "Clobber",
+        "d": "Smash the enemy’s head with damage advantage. Str save or be dazed, losing their next turn."
+      },
+      "dash": {
+        "n": "Dash",
+        "d": "Deftly evade an attack and avoid all damage. If you fail, the attack is reduced to d4."
+      },
+      "disarm": {
+        "n": "Disarm",
+        "d": "Hook your opponent’s weapon hand. Dex save or be disarmed."
+      },
+      "flameshield": {
+        "n": "Flameshield",
+        "d": "Manifest a fiery shield in your offhand and avoid all damage."
+      },
+      "flurry": {
+        "n": "Flurry",
+        "d": "Sling two stones rapidly: roll the damage die twice.",
+        "dire": "Sling a third stone: extra damage die, already added."
+      },
+      "frenzy": {
+        "n": "Frenzy",
+        "d": "Your ferocity staggers your opponent. Non-undead targets make a Spi save or falter, allowing you an extra attack."
+      },
+      "greystone": {
+        "n": "Greystone",
+        "d": "Cast a magical stone as if from a sling. Range 30ft."
+      },
+      "hack": {
+        "n": "Hack",
+        "d": "Attack in a frenzy for double damage.",
+        "dire": "Str save or stagger back 5 feet and lose the next turn."
+      },
+      "ignite": {
+        "n": "Ignite",
+        "d": "Your weapon or gloves blaze: for the duration of the fight, melee attacks do double damage and ignore mundane Defence."
+      },
+      "lacerate": {
+        "n": "Lacerate",
+        "d": "Slice a deep wound for d6 damage. A d4 sets both the bleed damage and how many rounds it lasts."
+      },
+      "lightningKnife": {
+        "n": "Lightning knife",
+        "d": "Manifest and wield or throw a dagger made of lightning. Range 20ft."
+      },
+      "parry": {
+        "n": "Parry",
+        "d": "Deflect the attack, avoid all physical damage and retaliate. If you fail, the attack is worse."
+      },
+      "rage": {
+        "n": "Rage",
+        "d": "For d4 rounds, gain 3 Def and make all melee attacks at double damage. When it ends, make a Spi save."
+      },
+      "rend": {
+        "n": "Rend",
+        "d": "Inflict a vital wound for d6 damage. Dex save or half speed for the duration of the fight."
+      },
+      "shout": {
+        "n": "Shout",
+        "d": "Your voice propels a shockwave that staggers a foe within melee range; take no damage."
+      },
+      "shove": {
+        "n": "Shove",
+        "d": "Take your weapon in both hands and push back, halting the strike."
+      },
+      "smash": {
+        "n": "Smash",
+        "d": "Bludgeon your opponent with damage advantage. Str save or be knocked down."
+      },
+      "sunder": {
+        "n": "Sunder",
+        "d": "Tear through your opponent’s armour; the first time, the target loses 1 Def."
+      },
+      "thrust": {
+        "n": "Thrust",
+        "d": "Lunge forward and strike targets up to 10 feet away."
+      },
+      "volley": {
+        "n": "Volley",
+        "d": "Fire two arrows without hesitation: roll the damage die twice.",
+        "dire": "Fire another arrow: extra damage die, already added."
+      }
+    },
+    "Estado": {
+      "cursed": "Cursed",
+      "deprived": "Deprived",
+      "poisoned": "Poisoned",
+      "toxic": "Toxic",
+      "bleeding": "Bleeding",
+      "burning": "Burning",
+      "armLost": "Arm lost",
+      "legLost": "Leg lost",
+      "dazed": "Dazed",
+      "prone": "Knocked down",
+      "disarmed": "Disarmed",
+      "halved": "Half speed",
+      "grabbed": "Held fast",
+      "noReaction": "No reaction",
+      "sundered": "Sundered",
+      "raging": "Raging",
+      "ignited": "Ignited",
+      "armoured": "Armoured",
+      "innerFire": "Inner Fire",
+      "muspell": "Muspell’s Child",
+      "fortune": "Fortune",
+      "rebirth": "Rebirth",
+      "replenishment": "Replenishment",
+      "resistMagic": "Resist Magic",
+      "magicProtection": "Magic Protection",
+      "seidrShield": "Seiðr Shield",
+      "justice": "Justice",
+      "temper": "Tempered weapon",
+      "haste": "Haste",
+      "sanctuary": "Sanctuary",
+      "dead": "Dead"
+    },
+    "EstadoTexto": {
+      "cursed": "Resilience is halved until the curse is lifted.",
+      "deprived": "You can’t recover Resilience or take reactions until you rest at a bonfire.",
+      "poisoned": "Take damage every turn, bypassing Def. A successful Str save or resting at a bonfire cleanses it. The manual gives no figure: the Warden sets the damage.",
+      "toxic": "Each point takes 1 slot and costs you 1 Str each turn. Rest at a bonfire to purge it.",
+      "bleeding": "Damage at the start of each turn until it stops.",
+      "burning": "Take an action to put it out.",
+      "armLost": "Str drops by d4, 1 fewer slot and one item in hand at a time. Restored at a bonfire.",
+      "legLost": "Dex drops by d6 and speed is halved. Restored at a bonfire.",
+      "dazed": "Loses the next turn.",
+      "prone": "On the ground.",
+      "disarmed": "Take an action to retrieve the weapon.",
+      "halved": "Moves at half speed.",
+      "grabbed": "Can’t move or react.",
+      "noReaction": "Can’t use a reaction this turn.",
+      "sundered": "-1 Def.",
+      "raging": "+3 Def and double damage in melee.",
+      "ignited": "Double damage in melee, ignoring mundane Def.",
+      "armoured": "+2 Def.",
+      "innerFire": "+1 Def and d6 temporary Res.",
+      "muspell": "Immune to fire. Melee attackers take d6 fire damage.",
+      "fortune": "Next save with advantage.",
+      "rebirth": "Next failed critical damage save: regain full Res and clear 2 Fatigue.",
+      "replenishment": "Restores 1 Res at the start of each turn.",
+      "resistMagic": "Magical attacks against you have damage disadvantage.",
+      "magicProtection": "Ignores up to 8 magic damage; advantage on magical saves.",
+      "seidrShield": "Negates all physical damage from the next attack.",
+      "justice": "The next creature to hit you physically takes d12 magic damage.",
+      "temper": "Weapon damage becomes d12.",
+      "haste": "Double speed and an extra action each turn.",
+      "sanctuary": "Can’t attack for one turn.",
+      "dead": "Fallen."
+    },
+    "Defensa": {
+      "mundane": "Mundane",
+      "magic": "Magic",
+      "fire": "Fire",
+      "ice": "Ice",
+      "lightning": "Lightning",
+      "poison": "Poison"
+    },
+    "Cualidad": {
+      "key": "Key item",
+      "bulky": "Bulky",
+      "small": "Small",
+      "rare": "Rare",
+      "dual": "Dual",
+      "ranged": "Ranged",
+      "magic": "Magical",
+      "scroll": "Scroll",
+      "blast": "Blast",
+      "equipped": "Equipped",
+      "reroll": "Re-roll 1s in melee",
+      "noArmour": "Cancels armour Def"
+    },
+    "Armadura": {
+      "armadura": "Worn as",
+      "body": "Body",
+      "helmet": "Helmet or hood",
+      "shield": "Shield"
+    },
+    "Forma": {
+      "forma": "Kind",
+      "seer": "Runestone",
+      "skald": "Saga",
+      "pyre": "Flame rune"
+    },
+    "Foco": {
+      "foco": "Lets you cast",
+      "seer": "Runestones",
+      "skald": "Sagas",
+      "pyre": "Flame runes"
+    },
+    "Uso": {
+      "uso": "When used",
+      "apple": "Clears 1 Fatigue",
+      "stockfish": "Restores 1 Spirit",
+      "waters": "Heals or harms undead",
+      "oil": "Thrown, d8 blast",
+      "bundle": "Burns for 1 Vigour",
+      "bale": "Lights a bonfire",
+      "skeletonKey": "Tries a lock",
+      "jawbone": "Calls the ancestors",
+      "effigy": "Summons an ally",
+      "memento": "Returns to the bonfire"
+    },
+    "Hoja": {
+      "nombre": "Name",
+      "retrato": "Change image",
+      "editar": "Edit values",
+      "res": "Resilience",
+      "relativo": "Type a number, or +3 and -2 to add and subtract.",
+      "vigour": "Vigour",
+      "vigourMax": "Starting Vigour",
+      "vitality": "Vitality",
+      "def": "Defence",
+      "mead": "Mead",
+      "maximo": "{c}, maximum",
+      "estados": "Add condition",
+      "armas": "Weapons",
+      "clicAtacar": "Click to roll damage against your targets. Shift for options.",
+      "noCumple": "Below requirement",
+      "habilidades": "Skills",
+      "sinHabilidades": "Equip a weapon or key item to gain its skills.",
+      "reacciones": "Reactions",
+      "sinReacciones": "not available now",
+      "conjuros": "Spells",
+      "inventario": "Inventory",
+      "tumulo": "{n} of {m} slots taken",
+      "libre": "Free slot. Click to add Fatigue",
+      "fatigue": "Fatigue",
+      "fatiga1": "1 Fatigue",
+      "menosFatiga": "Remove 1 Fatigue",
+      "masFatiga": "Add 1 Fatigue",
+      "menosToxina": "Remove 1 toxic",
+      "souls": "Souls",
+      "menosAlmas": "Remove 1 soul",
+      "masAlmas": "Add 1 soul",
+      "velocidad": "Speed",
+      "huecos": "Slots",
+      "anadeHuecos": "Extra slots",
+      "ocupa": "slots: {n}",
+      "lleno": "Every slot is taken: your Resilience is 0 until you free one.",
+      "claves": "You carry more than one key item. The rules allow one at a time.",
+      "sinObjetos": "Drag items here from the compendiums.",
+      "equipo": "Equipment",
+      "cargas": "Charges",
+      "cantidad": "Quantity",
+      "masDef": "{n} Def",
+      "masHuecos": "+{n} slots",
+      "saga": "Saga",
+      "bonfire": "Last bonfire",
+      "introspeccion": "Tried introspection today",
+      "borrar": "Delete",
+      "borrarTexto": "Delete “{i}”?",
+      "dano": "Damage",
+      "alcance": "Range",
+      "elemento": "Element",
+      "cura": "Heals",
+      "efecto": "Effect",
+      "recarga": "Recharge",
+      "requisito": "Requires",
+      "descripcion": "Description",
+      "elegirHabilidades": "Choose its skills",
+      "notas": "Notes"
+    },
+    "Boton": {
+      "si": "Yes",
+      "no": "Cancel",
+      "tirar": "Roll",
+      "atacar": "Attack",
+      "usar": "Use",
+      "lanzar": "Cast",
+      "equipar": "Equip or put away",
+      "reaccionar": "React",
+      "encajar": "Take {n}",
+      "resolver": "Save",
+      "deshacer": "Undo",
+      "beber": "Drink",
+      "descansar": "Rest",
+      "recoger": "Claim the souls"
+    },
+    "Tirada": {
+      "salvacion": "{c} save",
+      "critica": "Critical damage save",
+      "pide": "{c} save needed",
+      "pasa": "Passed",
+      "falla": "Failed",
+      "contra": "{c} {n} or less",
+      "ventaja": "Advantage",
+      "normal": "Normal",
+      "desventaja": "Disadvantage",
+      "motivo": "Reason",
+      "torpe": "Bulky armour: disadvantage",
+      "legendaria": "Advantage on critical damage saves"
+    },
+    "Dano": {
+      "sinArmas": "Unarmed",
+      "cuando": "Advantage: two weapons, two hands, a helpless foe, or several attackers on the same target. Disadvantage: through cover or with bound hands.",
+      "ignora": "Ignores Defence",
+      "magico": "Magical",
+      "explosivo": "Blast",
+      "dano": "{n} damage",
+      "sangra": "Bleeds for {n} damage during {n} rounds.",
+      "atroz": "Dire strike",
+      "resuelto": "Resolved",
+      "asaltos": "Rounds: {n}",
+      "resiste": "resistant ({q})",
+      "debil": "weak ({q})",
+      "inmune": "Immune ({q})",
+      "def": "Def absorbs {n}",
+      "absorbe": "Magic Protection absorbs {n}",
+      "recibe": "Takes {n}",
+      "nada": "No damage",
+      "pierde": "Loses {n} {c}",
+      "contra": {
+        "adv": "You miss. The target attacks you with damage advantage.",
+        "double": "You miss. The target retaliates at double damage."
+      }
+    },
+    "Reaccion": {
+      "titulo": "React to {n}",
+      "llega": "{n} damage is coming; your Defence takes off {d}.",
+      "falla": {
+        "d4": "The attack is reduced to d4",
+        "adv": "The attack gains advantage",
+        "dis": "The attack has disadvantage",
+        "double": "The attack does double damage"
+      }
+    },
+    "Combate": {
+      "sorpresa": "Has the enemy surprised you?",
+      "noSorpresa": "No, I act first",
+      "siSorpresa": "Yes, Dex save",
+      "motivoSorpresa": "Surprised: act before your opponents",
+      "renace": "Regains full Resilience and clears 2 Fatigue.",
+      "regenera": "Regenerates {n} Res"
+    },
+    "Rabia": {
+      "acaba": "The rage ends",
+      "texto": "Pass a Spi save to regain control and gain 2 Fatigue. If you fail, or choose to, you lose 1 Spirit and keep raging, with a 50% chance to attack friends.",
+      "falla": "Let the beast win",
+      "bestia": "The beast takes control",
+      "bestiaTexto": "Lose 1 Spirit. Keep raging with a 50% chance to attack friendly targets."
+    },
+    "Hoguera": {
+      "titulo": "Rest at the bonfire",
+      "texto": "You recover all Resilience and ability scores, clear your Fatigue and refill your mead. Slain foes return to life.",
+      "lugar": "Name of this bonfire",
+      "ultima": "the last bonfire",
+      "gasta": "Spend souls to grow. Left:",
+      "fardo": "Burn a sacrificial bundle: +1 Vigour",
+      "recupera": "Resilience, abilities and mead restored; Fatigue cleared",
+      "vigor": "Vigour +1",
+      "vuelven": "Most slain foes rise again. The powerful and the unique do not.",
+      "revivir": "Raise the fallen foes",
+      "revividos": "Foes risen: {n}",
+      "bebe": "Drinks mead",
+      "ayudaBeber": "One action: 10 Res and clears 2 Fatigue.",
+      "trago": "Recovers {r} Res and clears {f} Fatigue.",
+      "quedan": "Sips left: {n}"
+    },
+    "Calma": {
+      "titulo": "Clear Fatigue",
+      "texto": "You carry {n} Fatigue. In a moment of calm you can:",
+      "almaTexto": "Spend 1 soul to clear d4 Fatigue.",
+      "introTexto": "Try introspection, once per day: roll d6. Under your Vigour ({n}) you clear that much Fatigue; over it, you lose 1 Vigour.",
+      "alma": "Spend a soul",
+      "intro": "Introspection",
+      "quita": "Clears {n} Fatigue",
+      "pierde": "Loses 1 Vigour",
+      "nada": "Nothing happens"
+    },
+    "Muerte": {
+      "titulo": "You died",
+      "adventurer": "The world fades to black. The last bonfire awaits.",
+      "ally": "The spirit dissipates into mist and returns home. It can be summoned again at the same cost.",
+      "fetch": "The spectral form dissipates and the spirit is banished from the area forever. It rewards 1 Soul or an important item it held in life.",
+      "boton": "Awaken at the bonfire",
+      "confirma": "Does {n} die?",
+      "estas": "You have died. You will awaken at the last bonfire with all your items, 1 less Vigour and no souls.",
+      "despierta": "Awakens at the bonfire",
+      "despiertaTexto": "Wakes at {l}. Vigour left: {n}.",
+      "caen": "{n} souls lie where they fell. {l}",
+      "perdidas": "{n} souls from the last death are lost forever.",
+      "lasPerdidas": "Retrieve {n} dropped souls",
+      "recupera": "Retrieves {n} souls",
+      "perdido": "Lost to the darkness",
+      "perdidoTexto": "{n} has no Vigour left and becomes a shade, neither dead nor alive.",
+      "cae": "Falls",
+      "reforma": "Reforms",
+      "almas": "Gains {n} soul"
+    },
+    "Magia": {
+      "adverso": "{c} save against ill effects",
+      "adversoMotivo": "Casting while deprived or in danger",
+      "recibir": "Receive the effect",
+      "hogar": "Go back",
+      "vuelve": "Returns to {l}",
+      "lanzado": "After casting",
+      "cura": "Recovers {n} Res",
+      "purga": "Purged",
+      "cargas": "Charges: {n} of {m}"
+    },
+    "Usa": {
+      "comer": "Eat it",
+      "dar": "Feed an animal",
+      "comido": "Restores 1 point of Spirit.",
+      "dado": "The wild animal is a friend until sunset.",
+      "beber": "Drink",
+      "lanzar": "Throw",
+      "fardo": "Burn it when you rest at a bonfire.",
+      "hoguera": "Lights a bonfire",
+      "habla": "Your ancestors answer",
+      "venga": "A vengeful spirit comes",
+      "calla": "Silence",
+      "abre": "The lock opens",
+      "rompe": "The key breaks",
+      "nada": "It does not open",
+      "efigie": "Spend 1 Vigour to summon the hero carved in the stone? You must be resting at a bonfire.",
+      "llamado": "A hero joins you at the bonfire, with 1 sip of mead.",
+      "recuerdo": "You will lose your {n} souls and awaken at the last bonfire."
+    },
+    "Creacion": {
+      "titulo": "Create Adventurer",
+      "vacia": "This Adventurer has no past yet.",
+      "intro": "Roll or write each part. Your starting class sets your first equipment, not who you can become.",
+      "todo": "Roll everything",
+      "rasgos": "Roll traits",
+      "car": "Ability scores",
+      "cambia": "Roll 3d6 in order. You may swap two: click one, then the other.",
+      "cambiado": "You have made your swap.",
+      "elige": "Choose one",
+      "acabar": "Light the first bonfire",
+      "hecho": "A new {c} wakes.",
+      "sustituye": "This replaces the Adventurer’s items and scores. Continue?",
+      "clase": "Set the class to {c} and add its starting equipment?",
+      "arrastra": "Drag this class onto an Adventurer to give them its equipment."
+    },
+    "TipoM": {
+      "humanoid": "Humanoid",
+      "beast": "Beast",
+      "colossus": "Colossus",
+      "demon": "Demon",
+      "dragon": "Dragon",
+      "horror": "Horror",
+      "jotunn": "Jotunn",
+      "ooze": "Ooze",
+      "spirit": "Spirit",
+      "undead": "Undead",
+      "legendary": "Legendary"
+    },
+    "TipoTexto": {
+      "humanoid": "Thinking and self-aware, often organised in communities. Attempts to flee if its life is threatened.",
+      "beast": "Wild animal. Typically won’t attack unless hunting or provoked. Attempts to flee if its life is threatened.",
+      "colossus": "Towering figure created by the gods as a guardian, now left to run amok.",
+      "demon": "Child of chaos, innately formed through magic, often with elemental properties.",
+      "dragon": "Gargantuan serpent, often thousands of years old. Attacks if confronted; unlikely to flee.",
+      "horror": "Natural form twisted and corrupted by ancient magic or meddling of the gods.",
+      "jotunn": "Powerful supernatural being opposed to the gods. Unpredictable, but defends itself if attacked.",
+      "ooze": "Shapeless by-product of ancient magic; absorbs the essence of its environment.",
+      "spirit": "Supernatural being of the primordial forces of nature. Many delight in tormenting adventurers.",
+      "undead": "Walks after death. Immune to sleep or other mind-altering magic.",
+      "legendary": "Gargantuan titan, staggeringly powerful and nearly immortal."
+    },
+    "Mover": {
+      "mover": "Movement",
+      "fly": "fly",
+      "swim": "swim"
+    },
+    "Monstruo": {
+      "immune": "Immune",
+      "resist": "Resistant",
+      "weak": "Weak",
+      "critAdv": "Critical saves with advantage",
+      "siempre": "Always",
+      "primera": "First one only",
+      "regen": "Res regained each round",
+      "respawn": "Returns when someone rests at a bonfire",
+      "tipos": "Types",
+      "ataques": "Attacks",
+      "masAtaque": "Add attack",
+      "rasgos": "Traits",
+      "masRasgo": "Add trait",
+      "salva": "Save it calls for",
+      "sufre": "Suffered on a failure",
+      "restaurar": "Restore"
+    },
+    "Accion": {
+      "titulo": "Enemy action",
+      "disarm": "Disarm",
+      "grab": "Grab",
+      "attack": "Attack",
+      "feint": "Feint",
+      "wild": "Wild attack"
+    },
+    "AccionTexto": {
+      "disarm": "Str save or drop weapon or key item; an action to retrieve it",
+      "grab": "Dex save or lose Reaction for 1 turn",
+      "attack": "",
+      "feint": "Wit save or waste a Reaction evading a false attack",
+      "wild": "Spi save or falter from the ferocious attack and take double damage"
+    },
+    "Reaccion2": {
+      "titulo": "First reaction",
+      "helpful": "Helpful",
+      "talkative": "Talkative",
+      "unsure": "Unsure",
+      "unfriendly": "Unfriendly",
+      "hostile": "Hostile"
+    },
+    "Mesa": {
+      "titulo": "Warden’s fire",
+      "miHoja": "Open my Adventurer",
+      "grupo": "Adventurers",
+      "descenso": "Delve",
+      "oraculo": "Oracle",
+      "nadie": "Give a player ownership of an Adventurer to see them here.",
+      "dia": "New day",
+      "diaHecho": "Everyone can try introspection again."
+    },
+    "Oraculo": {
+      "titulo": "Oracle",
+      "favor": "Favour or Sorrow",
+      "favorTexto": "For a yes or no question.",
+      "runas": "Reading the Runes",
+      "runasTexto": "Focus, emotion and rune for a more complicated question.",
+      "destino": "Die of Fate",
+      "destinoTexto": "When you want an element of chance.",
+      "destinoBien": "Favours the player",
+      "destinoMal": "Bad luck",
+      "presagioTexto": "A message from spirits, the gods, or the land."
+    },
+    "Favor": {
+      "favour": "Favour",
+      "favourBut": "Favour with complication",
+      "complication": "Complication",
+      "sorrow": "Sorrow",
+      "sorrowBut": "Sorrow with complication"
+    },
+    "Lugar": {
+      "cairn": "Cairn",
+      "outpost": "Outpost",
+      "ruins": "Ruins",
+      "village": "Village",
+      "cave": "Cave",
+      "stronghold": "Stronghold"
+    },
+    "Encuentro": {
+      "treasure": "Treasure",
+      "mystery": "Mystery",
+      "mundane": "Mundane",
+      "obstacle": "Obstacle",
+      "conflict": "Conflict"
+    },
+    "Resolucion": {
+      "titulo": "Resolution",
+      "objetivo": "Objective reached",
+      "pista": "Clue: -1 to the next Resolution",
+      "reves": "Setback: +1 to the next Resolution",
+      "fracaso": "Four setbacks: the delve fails."
+    },
+    "Descenso": {
+      "intro": "A random dungeon: its place, its size and what brings you there.",
+      "lugar": "Location",
+      "azar": "Random (d6)",
+      "nuevo": "Start a delve",
+      "zonas": "{n} areas",
+      "quedan": "Dungeon size: {n}.",
+      "cuenta": "Clues: {p}. Setbacks: {r}.",
+      "entrar": "Enter an area",
+      "despejar": "Area cleared",
+      "desafio": "You have located your objective. The real challenge begins.",
+      "cumplir": "Objective complete",
+      "cumplido": "Objective complete",
+      "premio": "Each Adventurer gains 1 soul.",
+      "dejar": "Abandon this delve"
+    },
+    "Aviso": {
+      "lleno": "{n} has no free slots: Resilience is reduced to 0.",
+      "privado": "{n} is deprived and can’t recover Resilience.",
+      "requisito": "{i} requires {c} {n}.",
+      "anillos": "You can wear two rings, one on each hand.",
+      "reaccion": "Use it from the chat card of the attack.",
+      "sinReaccion": "{n} can’t react now.",
+      "sinHidromiel": "The flask is empty. Rest at a bonfire to refill it.",
+      "sinFatiga": "You have no Fatigue.",
+      "sinCargas": "{i} has no charges left.",
+      "soloNoMuertos": "Sacred waters only harm undead.",
+      "nadaPerdido": "You have not lost any ability points.",
+      "foco": {
+        "seer": "To cast from a runestone you need a staff in the other hand.",
+        "skald": "To recite a saga you need to hold a runic focus.",
+        "pyre": "To cast a flame rune you need to wear fire grippers."
+      },
+      "elige": "Select a token you own, or choose a character in your user settings.",
+      "deshecho": "Undone for {n}.",
+      "unaRuna": "Fire grippers store one flame rune. Replace {a} with {b}?",
+      "noCabe": "{i} doesn’t fit: {n} free slots.",
+      "noTiene": "{n} doesn’t have {i}."
+    },
+    "Ajuste": {
+      "variante": "Skill values",
+      "varianteNota": "The manual gives different figures for some skills on the class pages and in the equipment list: Sunder, Greystone, Parry, Backstab and Heal.",
+      "varianteClase": "Class pages",
+      "varianteLista": "Equipment and spell lists",
+      "autoDano": "Apply damage to monsters automatically",
+      "autoDanoNota": "When an attack has targets, the Warden’s client applies it to monsters. Adventurers always choose their reaction first.",
+      "idiomas": "Show the compendiums in both languages",
+      "idiomasNota": "By default you only see those in your language."
+    }
+  }
+}

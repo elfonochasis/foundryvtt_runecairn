@@ -1,0 +1,21 @@
+<div class="rc-pagina">
+  <div class="rc-crea-cabeza"><p>{{localize "RC.Creacion.intro"}}</p><button type="button" class="rc-boton" data-action="todo"><i class="fa-solid fa-dice" inert></i>{{localize "RC.Creacion.todo"}}</button></div>
+  <section>
+    <h2>{{localize "RC.Hoja.nombre"}}</h2>
+    <div class="rc-fila"><input class="rc-nombre" type="text" name="nombre" value="{{e.nombre}}" aria-label="{{localize "RC.Hoja.nombre"}}"><button type="button" class="rc-boton" data-action="nombre">d100</button></div>
+    <p class="rc-tallado" aria-hidden="true">{{runas}}</p>
+    <div class="rc-rasgos">{{#each rasgos}}<label class="rc-campo"><span>{{label}}</span><input type="text" data-rasgo="{{k}}" value="{{v}}"></label>{{/each}}<button type="button" class="rc-boton" data-action="rasgos">{{localize "RC.Creacion.rasgos"}}</button></div>
+  </section>
+  <section>
+    <h2>{{localize "RC.Creacion.car"}}</h2>
+    <p class="rc-ayuda">{{#if e.cambiado}}{{localize "RC.Creacion.cambiado"}}{{else}}{{localize "RC.Creacion.cambia"}}{{/if}}</p>
+    <div class="rc-crea-car">{{#each car}}<button type="button" data-action="cambiar" data-i="{{i}}" aria-pressed="{{sel}}" class="rc-cifra {{#if sel}}rc-si{{/if}}"><strong>{{v}}</strong><span>{{label}}</span></button>{{/each}}<button type="button" class="rc-boton" data-action="car">3d6</button></div>
+    <div class="rc-crea-car rc-crea-res"><button type="button" class="rc-cifra" data-action="uno" data-k="vigour"><strong>{{#if e.vigour}}{{e.vigour}}{{else}}d6{{/if}}</strong><span>{{localize "RC.Hoja.vigour"}}</span></button><button type="button" class="rc-cifra" data-action="uno" data-k="vitality"><strong>{{#if e.vitality}}{{e.vitality}}{{else}}d6{{/if}}</strong><span>{{localize "RC.Hoja.vitality"}}</span></button><div class="rc-cifra rc-suma"><strong>{{#if res}}{{res}}{{/if}}</strong><span>{{localize "RC.Hoja.res"}}</span></div></div>
+  </section>
+  <section>
+    <h2>{{localize "TYPES.Item.class"}}</h2>
+    <div class="rc-clases">{{#each clases}}<button type="button" data-action="clase" data-k="{{k}}" aria-pressed="{{sel}}" class="{{#if sel}}rc-si{{/if}}"><img class="rc-fondo" src="{{lamina}}" alt=""><strong>{{n}}</strong><small>{{car}}</small></button>{{/each}}</div>
+    {{#if clase}}<div class="rc-crea-clase"><div>{{{clase.texto}}}</div><ul>{{#each clase.equipo}}<li><img src="{{img}}" alt="">{{n}}</li>{{/each}}{{#if clase.opciones}}<li class="rc-elige"><span>{{localize "RC.Creacion.elige"}}</span>{{#each clase.opciones}}<button type="button" data-action="elige" data-k="{{k}}" aria-pressed="{{sel}}" class="{{#if sel}}rc-si{{/if}}"><img src="{{img}}" alt="">{{n}}</button>{{/each}}</li>{{/if}}</ul></div>{{/if}}
+  </section>
+  <button type="button" class="rc-boton rc-ancho rc-fuego" data-action="acabar" {{#unless listo}}disabled{{/unless}}><i class="fa-solid fa-fire" inert></i>{{localize "RC.Creacion.acabar"}}</button>
+</div>
