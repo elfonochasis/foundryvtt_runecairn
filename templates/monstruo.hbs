@@ -2,7 +2,7 @@
   <header class="rc-bicho">
     <button type="button" class="rc-lamina" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
     {{#if editable}}<button type="button" class="rc-lapiz {{#if edicion}}rc-si{{/if}}" data-action="editar" aria-pressed="{{edicion}}" aria-label="{{localize "RC.Hoja.editar"}}"><i class="fa-solid fa-feather" inert></i></button>{{/if}}
-    <div class="rc-titular"><input class="rc-nombre" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}><p class="rc-tipos">{{#each tipos}}<span data-tooltip="{{texto}}"><img src="{{img}}" alt="">{{label}}</span>{{/each}}</p></div>
+    <div class="rc-titular"><input class="rc-nombre" style="--n:{{actor.name.length}}" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}><p class="rc-tipos">{{#each tipos}}<span data-tooltip="{{texto}}"><img src="{{img}}" alt="">{{label}}</span>{{/each}}</p></div>
   </header>
   <section class="rc-bloque">
     <div class="rc-resnum"><label for="{{actor.id}}-res">{{localize "RC.Hoja.res"}}</label><input id="{{actor.id}}-res" type="number" name="system.res.value" value="{{s.res.value}}" min="0" {{#unless editable}}disabled{{/unless}}><span>/ {{s.res.max}}</span></div>

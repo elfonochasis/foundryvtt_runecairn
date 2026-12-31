@@ -22,6 +22,19 @@ function recordarAbiertos(hoja) {
   hoja.element.querySelectorAll("details").forEach((d, i) => { d.open = hoja._abiertos.has(i); d.addEventListener("toggle", () => hoja._abiertos[d.open ? "add" : "delete"](i)); });
 }
 
+/** ¿Es una lámina de fondo claro? Se mira el borde de la imagen en pequeño, una vez por archivo. */
+const CLARAS = new Map();
+export async function aclarar(boton) {
+  const img = boton?.querySelector("img"), src = img?.getAttribute("src"); if (!src) return;
+  if (!CLARAS.has(src)) try {
+    await img.decode(); const L = 16, l = Object.assign(document.createElement("canvas"), { width: L, height: L }).getContext("2d"); l.drawImage(img, 0, 0, L, L);
+    const p = l.getImageData(0, 0, L, L).data; let suma = 0, n = 0;
+    for (let i = 0; i < L * L; i++) if (i < L || i % L === 0 || i % L === L - 1) { const a = p[i * 4 + 3] / 255; suma += (p[i * 4] * .3 + p[i * 4 + 1] * .59 + p[i * 4 + 2] * .11) * a + 255 * (1 - a); n++; }   // lo transparente cuenta como papel
+    CLARAS.set(src, suma / n > 150);
+  } catch { return; }   // imagen de otro servidor o rota: se queda como oscura
+  boton.classList.toggle("rc-clara", CLARAS.get(src));
+}
+
 class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
   static DEFAULT_OPTIONS = {
     classes: [ID, "rc-hoja"], window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false },
@@ -45,7 +58,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
     });
   }
   async _onRender(ctx, o) {
-    await super._onRender(ctx, o); recordarAbiertos(this);
+    await super._onRender(ctx, o); recordarAbiertos(this); aclarar(this.element.querySelector(".rc-lamina"));
     this.element.querySelectorAll("[data-item-id][draggable='true']").forEach(el => el.addEventListener("dragstart", ev => { const i = this.item(el); if (i) ev.dataTransfer.setData("text/plain", JSON.stringify(i.toDragData())); }));
     // Las cantidades y cargas de la lista se editan sin abrir el objeto.
     this.element.querySelectorAll("[data-campo]").forEach(el => el.addEventListener("change", ev => { ev.stopPropagation(); return this.item(el)?.update({ [el.dataset.campo]: Math.max(0, Math.trunc(Number(el.value) || 0)) }); }));
@@ -90,7 +103,7 @@ export class HojaAventurero extends HojaBase {
       muerto: a.statuses.has("dead"), llamas: Array.from({ length: Math.max(s.vigour.max, s.vigour.value) }, (_, i) => ({ n: i + 1, viva: i < s.vigour.value })), tragos: Array.from({ length: Math.max(s.mead.max, s.mead.value) }, (_, i) => i < s.mead.value),
       resPct: s.res.max ? Math.round(100 * Math.min(1, s.res.value / s.res.max)) : 0, armas: de("weapon").map(i => ({ ...ver(i), habs: activas.filter(h => h.id === i.id), dado: i.system.dmg.replace(/^1d/, "d"), ventaja: i.system.dual || i.system.bulky, alcance: i.system.range })), conjuros: de("spell").map(i => ({ ...ver(i), dado: i.system.dmg.replace(/^1d/, "d"), forma: t(i.system.scroll ? "Cualidad.scroll" : `Forma.${i.system.school}`) })),
       activas: activas.filter(h => !armas.has(h.id)), reacciones: [...["roll", "withdraw"].map(k => habilidad({ k })), ...todas.filter(h => h.reaccion)],
-      vitrina, sinHueco, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3
+      encuadre: C.encuadre(a.img), vitrina, sinHueco, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3
     });
   }
   async _onRender(ctx, o) {
@@ -151,7 +164,7 @@ async function tabla2d6(actor, grupo, tabla) {
 export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = { classes: [ID, "rc-hoja", "rc-objeto"], position: { width: 560, height: 640 }, window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false }, actions: { elegirImagen } };
   static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [".rc-pagina"] } };
-  async _onRender(ctx, o) { await super._onRender(ctx, o); recordarAbiertos(this); }
+  async _onRender(ctx, o) { await super._onRender(ctx, o); recordarAbiertos(this); aclarar(this.element.querySelector(".rc-lamina")); }
   _processFormData(ev, form, datos) {
     const d = super._processFormData(ev, form, datos), s = d.system; if (!s) return d;
     for (const g of ["skills", "clears"]) if (s[g] && !Array.isArray(s[g])) s[g] = Object.keys(s[g]).filter(k => s[g][k]);

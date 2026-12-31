@@ -1,8 +1,8 @@
 <div class="rc-pagina {{#if muerto}}rc-muerto{{/if}}">
   <header class="rc-cabeza">
-    <button type="button" class="rc-lamina" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
+    <button type="button" class="rc-lamina" style="{{encuadre}}" data-action="elegirImagen" aria-label="{{localize "RC.Hoja.retrato"}}"><img src="{{actor.img}}" alt=""></button>
     <div class="rc-quien">
-      <input class="rc-nombre" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}>
+      <input class="rc-nombre" style="--n:{{actor.name.length}}" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "RC.Hoja.nombre"}}" {{#unless editable}}disabled{{/unless}}>
       {{#if editable}}<button type="button" class="rc-lapiz {{#if edicion}}rc-si{{/if}}" data-action="editar" aria-pressed="{{edicion}}" data-tooltip="{{localize "RC.Hoja.editar"}}" aria-label="{{localize "RC.Hoja.editar"}}"><i class="fa-solid fa-feather" inert></i></button>{{/if}}
       {{#if edicion}}
       <div class="rc-fila">

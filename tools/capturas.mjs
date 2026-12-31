@@ -16,6 +16,8 @@ const nucleo = `@layer core { *{box-sizing:border-box} body{margin:0;background:
  h1,h2,h3{margin:0 0 .5rem;font-weight:bold;border-bottom:1px solid #999} ul,ol{margin:.5em 0;padding-left:20px} li{margin-bottom:.5em} p{margin:.5em 0} img{border:1px solid #000;max-width:100%} fieldset{border:1px solid #999;border-radius:4px;padding:8px}
  .application{display:flex;flex-direction:column;position:relative;border-radius:6px} .window-header{display:flex;align-items:center;height:36px;padding:0 8px;flex:none} .window-title{flex:1} .window-content{flex:1;display:flex;flex-direction:column;padding:16px;overflow:hidden;min-height:0} .form-footer{display:flex;gap:8px;margin-top:14px} prose-mirror{display:block}
  .chat{width:300px;display:grid;gap:10px;align-content:start;padding:0;margin:0} .chat-message{list-style:none;background:#e2ded1;color:#222;padding:8px;border-radius:4px;font-size:14px;margin:0} }`;
+// La hoja lo hace en _onRender; aquí no hay Foundry que lo llame.
+const aclarar = `const CLARAS = new Map(); ${B.aclarar.toString()}`;
 const url = h => h.replaceAll("systems/runecairn/", "/");
 const ventana = (clases, titulo, cuerpo, w, h) => `<div class="application runecairn ${clases}" style="width:${w}px;${h ? `height:${h}px` : ""}"><header class="window-header"><h4 class="window-title" style="margin:0">${titulo}</h4><button class="header-control" style="width:24px;background:none;border:0"><i class="fa-solid fa-xmark"></i></button></header><section class="window-content">${cuerpo}</section></div>`;
 const parte = h => `<div data-application-part="hoja">${h}</div>`;
@@ -27,7 +29,7 @@ async function foto(nombre, html, ancho, alto, antes) {
   const p = await nav.newPage({ viewport: { width: ancho, height: alto }, deviceScaleFactor: 1.5, reducedMotion: "reduce" }), f = `${salida}/_${nombre}.html`;
   p.on("response", r => { if (r.status() === 404 && !r.url().endsWith("favicon.ico")) console.log(nombre, "404", r.url()); });
   fs.writeFileSync(f, `<!doctype html><meta charset="utf-8"><style>${nucleo}</style><link rel="stylesheet" href="/styles/runecairn.css"><link rel="stylesheet" href="/fa/css/all.min.css"><body>${url(html)}`);
-  await p.goto(`http://127.0.0.1:${servidor.address().port}/_${nombre}.html`); await p.waitForTimeout(500); if (antes) await p.evaluate(antes);
+  await p.goto(`http://127.0.0.1:${servidor.address().port}/_${nombre}.html`); await p.evaluate(`(async () => { ${aclarar} for (const b of document.querySelectorAll(".rc-lamina")) await aclarar(b); })()`); await p.waitForTimeout(500); if (antes) await p.evaluate(antes);
   const malos = await p.evaluate(() => {
     const t = [...document.querySelectorAll(".runecairn *, .rc-carta *")];
     return [...t.filter(e => e.scrollWidth > e.clientWidth + 2 && e.clientWidth && getComputedStyle(e).display !== "inline" && !e.matches("select, svg, svg *, .rc-pagina, .rc-sierpe span, .rc-tragos, .rc-opciones input")).map(e => `desborda ${e.tagName}.${e.className}: ${String(e.value || e.textContent).trim().slice(0, 40)}`), ...t.filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 12).map(e => `letra pequeña: ${e.textContent.trim().slice(0, 20)}`)];
@@ -43,6 +45,8 @@ await foto("hoja", ventana(H, lind.name, await hoja(lind), 940, 1640), 940, 1640
 const bodil = new B.RCActor({ ...de("adventurers", "hero:bodil"), img: retrato("criaturas/viking") }); await bodil.update({ "system.role": "adventurer", "system.lost": { souls: 3, where: l === "es" ? "Túmulo de Hrafn" : "Hrafn’s cairn" }, "system.toxic": 1, "system.fatigue": 2, "system.res.value": 1, "system.mead.max": 2 }); await bodil.estado("poisoned"); await bodil.estado("toxic"); await bodil.estado("armoured");
 await foto("hoja-guerrera", ventana(H, bodil.name, await hoja(bodil), 940, 1900), 940, 1900);
 await foto("hoja-edicion", ventana(H, lind.name, await hoja(lind, true), 940, 1800), 940, 1800);
+if (process.env.CLASES) await foto("clases", `<div style="display:grid;grid-template-columns:repeat(3,940px);gap:8px">${(await Promise.all([["warrior", "bodil"], ["skald", "lind"], ["scout", "bodil"], ["seer", "bodil"], ["berserkr", "bodil"], ["pyre", "bodil"], ["", "bodil"]].map(async ([k, h]) => ventana(H, "", await hoja(new B.RCActor({ ...de("adventurers", `hero:${h}`), name: k || "nave", img: retrato(C.LAMINAS[k]) })), 940, 600)))).join("")}</div>`, 2840, 1830);
+await foto("hoja-media", ventana(H, "", await hoja(new B.RCActor({ ...de("adventurers", "hero:bodil"), name: "Sigríður Hallgrímsdóttir" })), 760, 1100), 760, 1100);
 await foto("hoja-estrecha", ventana(H, bodil.name, await hoja(bodil), 480, 2600), 480, 2600);
 const m1 = new B.RCActor(de("monsters", "monster:swamp-seer")), m2 = new B.RCActor(de("monsters", "monster:troll")); await m2.update({ "system.res.value": 7 });
 await foto("monstruos", `<div style="display:flex;gap:14px">${ventana(M, m1.name, await hoja(m1), 620, 1060)}${ventana(M, m2.name, await hoja(m2), 620, 1060)}</div>`, 1254, 1060);

@@ -2,6 +2,9 @@
 export const ID = "runecairn";
 export const RUTA = `systems/${ID}`;
 export const icono = n => `${RUTA}/assets/iconos/${n}.svg`;
+/** Encuadre de las láminas propias en la cabecera: su protagonista queda a la izquierda, lejos de los datos. */
+const ENCUADRES = { guerrero: "--zoom:-1 1;--lado:0;--alto:0%", explorador: "--zoom:-1 1;--lado:0;--alto:0%", vidente: "--lado:0;--alto:6%", piromante: "--zoom:-1 1;--lado:0;--alto:4%", nave: "--zoom:-1 1;--lado:-4%;--alto:6%" };
+export const encuadre = img => ENCUADRES[/\/arte\/([\w-]+)\.webp$/.exec(img)?.[1]] ?? "";
 /** Grabados de The Viking Age recortados con tools/grabados.py. */
 export const pieza = n => `${RUTA}/assets/piezas/${n}.webp`;
 /** Las armas largas tienen además su versión tendida, que cruza la hoja. */
