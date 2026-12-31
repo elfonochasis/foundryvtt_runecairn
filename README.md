@@ -20,6 +20,8 @@ https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/sy
 
 Cada commit en `main` publica una versión nueva y Foundry avisa de la actualización.
 
+**[Guía de uso](docs/wiki/Home.md):** primera partida, hoja, combate, panel del Guardián y ajustes.
+
 ## La hoja
 
 - **Clic** tira al momento; **Mayús+clic** abre las opciones (ventaja, desventaja, ignorar la Defensa).
