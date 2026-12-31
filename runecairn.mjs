@@ -51,8 +51,8 @@ Hooks.on("updateCombat", async (combate, cambios, o) => {
 // Los compendios van en los dos idiomas; solo se muestran los del idioma de quien juega.
 Hooks.on("renderCompendiumDirectory", (app, html) => {
   const raiz = html instanceof HTMLElement ? html : html[0], otro = game.i18n.lang === "es" ? "en" : "es", todos = game.settings.get(ID, "idiomas");
-  for (const li of raiz.querySelectorAll("[data-pack]")) if (li.dataset.pack.startsWith(`${ID}.`) && li.dataset.pack.endsWith(`-${otro}`)) li.hidden = !todos, li.style.display = todos ? "" : "none";
-  for (const f of raiz.querySelectorAll("li.folder")) { const l = [...f.querySelectorAll("[data-pack]")]; if (l.length && l.every(x => x.hidden)) f.style.display = "none"; }
+  for (const li of raiz.querySelectorAll("[data-pack]")) if (li.dataset.pack.startsWith(`${ID}.`) && li.dataset.pack.endsWith(`-${otro}`)) li.classList.toggle("rc-oculto", !todos);
+  for (const f of raiz.querySelectorAll("li.folder")) { const l = [...f.querySelectorAll("[data-pack]")]; if (l.length) f.classList.toggle("rc-oculto", l.every(x => x.classList.contains("rc-oculto"))); }
 });
 
 Hooks.on("getSceneControlButtons", controles => {

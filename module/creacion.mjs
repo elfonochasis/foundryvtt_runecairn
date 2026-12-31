@@ -31,7 +31,7 @@ export class Creacion extends foundry.applications.api.HandlebarsApplicationMixi
       clase(ev, el) { this.e.clase = el.dataset.k; return this.render(); }, elige(ev, el) { this.e.elige = el.dataset.k; return this.render(); }, async acabar() { return this.#acabar(); }
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/creacion.hbs`, scrollable: [".rc-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/creacion.hbs`, scrollable: [""] } };
   constructor(actor, o = {}) { super(o); this.actor = actor; this.e = { nombre: actor.name, rasgos: {}, car: [], sel: null, cambiado: false, vigour: 0, vitality: 0, clase: "", elige: "" }; }
   get title() { return t("Creacion.titulo"); }
   async #nombre() { this.e.nombre = NOMBRES[(await tirar("1d100")).total - 1]; }

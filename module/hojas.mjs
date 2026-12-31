@@ -84,7 +84,7 @@ export class HojaAventurero extends HojaBase {
       compendio(ev, el) { return game.packs.get(C.pack(el.dataset.pack))?.render({ force: true }); }
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/aventurero.hbs`, scrollable: [".rc-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/aventurero.hbs`, scrollable: [""] } };
   /** Una reacción pulsada desde la hoja, sin golpe en el chat: solo la tirada y su Fatiga. */
   async #base(k) { const a = this.actor, h = T.habilidad(k); if (a.system.sinReaccion) return void ui.notifications.warn(t("Aviso.sinReaccion", { n: a.name })); await T.salvacion(a, h.salv, { motivo: t(`Hab.${k}.n`) }); if (h.fatiga) await a.fatigar(h.fatiga); }
 
@@ -103,7 +103,7 @@ export class HojaAventurero extends HojaBase {
       muerto: a.statuses.has("dead"), llamas: Array.from({ length: Math.max(s.vigour.max, s.vigour.value) }, (_, i) => ({ n: i + 1, viva: i < s.vigour.value })), tragos: Array.from({ length: Math.max(s.mead.max, s.mead.value) }, (_, i) => i < s.mead.value),
       resPct: s.res.max ? Math.round(100 * Math.min(1, s.res.value / s.res.max)) : 0, armas: de("weapon").map(i => ({ ...ver(i), habs: activas.filter(h => h.id === i.id), dado: i.system.dmg.replace(/^1d/, "d"), ventaja: i.system.dual || i.system.bulky, alcance: i.system.range })), conjuros: de("spell").map(i => ({ ...ver(i), dado: i.system.dmg.replace(/^1d/, "d"), forma: t(i.system.scroll ? "Cualidad.scroll" : `Forma.${i.system.school}`) })),
       activas: activas.filter(h => !armas.has(h.id)), reacciones: [...["roll", "withdraw"].map(k => habilidad({ k })), ...todas.filter(h => h.reaccion)],
-      encuadre: C.encuadre(a.img), vitrina, sinHueco, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3
+      resLarga: Math.max(s.res.value, s.res.max) > 9, encuadre: C.encuadre(a.img), vitrina, sinHueco, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3
     });
   }
   async _onRender(ctx, o) {
@@ -138,7 +138,7 @@ export class HojaMonstruo extends HojaBase {
       quitarFila(ev, el) { const g = el.dataset.g, l = this.actor.toObject().system[g]; l.splice(el.dataset.i, 1); return this.actor.update({ [`system.${g}`]: l }); }
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/monstruo.hbs`, scrollable: [".rc-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/monstruo.hbs`, scrollable: [""] } };
   _processFormData(ev, form, datos) {
     const d = super._processFormData(ev, form, datos), s = d.system, base = this.actor.toObject().system; if (!s) return d;
     for (const g of ["attacks", "lines"]) if (s[g] && !Array.isArray(s[g])) s[g] = aLista(s[g], base[g]);
@@ -163,7 +163,7 @@ async function tabla2d6(actor, grupo, tabla) {
 
 export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
   static DEFAULT_OPTIONS = { classes: [ID, "rc-hoja", "rc-objeto"], position: { width: 560, height: 640 }, window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false }, actions: { elegirImagen } };
-  static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [".rc-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [""] } };
   async _onRender(ctx, o) { await super._onRender(ctx, o); recordarAbiertos(this); aclarar(this.element.querySelector(".rc-lamina")); }
   _processFormData(ev, form, datos) {
     const d = super._processFormData(ev, form, datos), s = d.system; if (!s) return d;

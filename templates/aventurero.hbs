@@ -15,7 +15,7 @@
       {{/if}}
       <div class="rc-vital">
         <div class="rc-res {{#if pocaRes}}rc-poca{{/if}}">
-          <div class="rc-resnum"><label for="{{actor.id}}-res">{{localize "RC.Hoja.res"}}</label><input id="{{actor.id}}-res" type="text" inputmode="numeric" data-relativo value="{{s.res.value}}" data-tooltip="{{localize "RC.Hoja.relativo"}}" {{#unless editable}}disabled{{/unless}}><span>/ {{s.res.max}}</span>{{#if s.temp}}<em>+{{s.temp}}</em>{{/if}}</div>
+          <div class="rc-resnum {{#if resLarga}}rc-larga{{/if}}"><label for="{{actor.id}}-res">{{localize "RC.Hoja.res"}}</label><input id="{{actor.id}}-res" type="text" inputmode="numeric" data-relativo value="{{s.res.value}}" data-tooltip="{{localize "RC.Hoja.relativo"}}" {{#unless editable}}disabled{{/unless}}><span>/ {{s.res.max}}</span>{{#if s.temp}}<em>+{{s.temp}}</em>{{/if}}</div>
           <div class="rc-barra" style="--pct:{{resPct}}%"><i></i></div>
           <dl>
             <div><dt>{{localize "RC.Hoja.vigour"}}</dt><dd class="rc-llamas">{{#each llamas}}<button type="button" data-action="vigor" data-n="{{n}}" class="{{#unless viva}}rc-apagada{{/unless}}" {{#unless ../edicion}}tabindex="-1"{{/unless}} aria-label="{{localize "RC.Hoja.vigour"}} {{n}}"></button>{{/each}}</dd></div>
@@ -100,7 +100,7 @@
     {{#if edicion}}<div class="rc-rasgos">{{#each rasgos}}<label class="rc-campo"><span>{{label}}</span><input type="text" name="system.traits.{{k}}" value="{{v}}"></label>{{/each}}</div>{{/if}}
     <label class="rc-campo rc-ultima"><span>{{localize "RC.Hoja.bonfire"}}</span><input type="text" name="system.bonfire" value="{{s.bonfire}}" {{#unless editable}}disabled{{/unless}}></label>
     <label class="rc-marca"><input type="checkbox" name="system.introspection" {{checked s.introspection}} {{#unless editable}}disabled{{/unless}}><span>{{localize "RC.Hoja.introspeccion"}}</span></label>
-    {{#if editable}}<prose-mirror name="system.notes" value="{{fuente.notes}}" toggled document-uuid="{{actor.uuid}}">{{{notas}}}</prose-mirror>{{else}}<div>{{{notas}}}</div>{{/if}}
+    {{#if editable}}<h3>{{localize "RC.Hoja.notas"}}</h3><prose-mirror name="system.notes" value="{{fuente.notes}}" toggled document-uuid="{{actor.uuid}}">{{{notas}}}</prose-mirror>{{else}}<div>{{{notas}}}</div>{{/if}}
     {{#if editable}}<div class="rc-anadir"><button type="button" class="rc-enlace" data-action="presagio">{{localize "RC.Presagio"}}</button><button type="button" class="rc-enlace" data-action="critica">{{localize "RC.Tirada.critica"}}</button>{{#unless muerto}}<button type="button" class="rc-enlace" data-action="morir">{{localize "RC.Muerte.titulo"}}</button>{{/unless}}</div>{{/if}}
   </section>
 </div>

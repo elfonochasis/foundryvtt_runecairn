@@ -58,7 +58,7 @@ export class Mesa extends foundry.applications.api.HandlebarsApplicationMixin(fo
       dia: async () => { for (const a of aventureros()) await a.update({ "system.introspection": false }); ui.notifications.info(t("Mesa.diaHecho")); }, revivir: async () => (await import("./acciones.mjs")).revivir()
     }
   };
-  static PARTS = { hoja: { template: `${RUTA}/templates/mesa.hbs`, scrollable: [".rc-pagina"] } };
+  static PARTS = { hoja: { template: `${RUTA}/templates/mesa.hbs`, scrollable: [""] } };
   p = game.user.isGM ? "grupo" : "oraculo";
   get title() { return t(game.user.isGM ? "Mesa.titulo" : "Oraculo.titulo"); }
   async _prepareContext() {
