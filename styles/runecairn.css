@@ -235,3 +235,8 @@
 @container hoja (max-width: 420px) { .rc-bloque, .rc-cosa, .rc-preguntas { grid-template-columns: minmax(0, 1fr) !important; } .rc-vitrina { grid-template-columns: 1fr 1fr !important; } }
 @media (prefers-reduced-motion: reduce) { .runecairn *, .rc-carta * { transition: none !important; } }
 @supports (field-sizing: content) { .runecairn .rc-pagina .rc-resnum input { width: auto; } }
+
+/* Texto largo de un <prose-mirror toggled> cerrado: que crezca con la hoja en vez de quedarse en un recuadro con su propio scroll. */
+prose-mirror.inactive { height: auto; overflow: visible; }
+prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
+prose-mirror.active { min-height: 260px; }
