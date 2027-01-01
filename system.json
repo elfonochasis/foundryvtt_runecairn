@@ -281,5 +281,6 @@
   "download": "https://github.com/elfonochasis/foundryvtt_runecairn/releases/latest/download/runecairn.zip",
   "license": "LICENSE.txt",
   "bugs": "https://github.com/elfonochasis/foundryvtt_runecairn/issues",
-  "readme": "https://github.com/elfonochasis/foundryvtt_runecairn#readme"
+  "readme": "https://github.com/elfonochasis/foundryvtt_runecairn#readme",
+  "media": [{"type": "cover", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/hoja.jpg"}, {"type": "screenshot", "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/hoja.jpg"}]
 }
