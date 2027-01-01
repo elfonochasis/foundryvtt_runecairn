@@ -3,6 +3,7 @@ import * as T from "./tiradas.mjs";
 import * as A from "./acciones.mjs";
 import { confirma, esc } from "./cartas.mjs";
 import { Creacion, ponerClase } from "./creacion.mjs";
+import { delFormulario, listaViva } from "./guardado.mjs";
 const { ID, RUTA, t } = C;
 const { HandlebarsApplicationMixin } = foundry.applications.api, { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
 const enriquecer = (doc, v) => foundry.applications.ux.TextEditor.implementation.enrichHTML(v ?? "", { relativeTo: doc, secrets: doc.isOwner });
@@ -36,6 +37,8 @@ export async function aclarar(boton) {
 }
 
 class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: [ID, "rc-hoja"], window: { resizable: true }, form: { submitOnChange: true, closeOnSubmit: false },
     actions: {
@@ -134,8 +137,8 @@ export class HojaMonstruo extends HojaBase {
       pedir(ev, el) { const l = this.actor.system.lines[el.dataset.i]; return T.pedirSalvacion(this.actor, { k: l.save, dis: l.dis, efecto: l.effect, dmg: l.dmg, texto: l.text }); },
       async tactica() { return tabla2d6(this.actor, "Accion", C.ACCIONES); }, async animo() { return tabla2d6(this.actor, "Reaccion2", C.REACCIONES); },
       restaurar() { const a = this.actor; return a.update({ "system.res.value": a.system.res.max, ...Object.fromEntries(C.CARACTERISTICAS.map(k => [`system.${k}.value`, a.system[k].max])) }).then(() => a.estado("dead", false)); },
-      fila(ev, el) { const g = el.dataset.g, l = this.actor.toObject().system[g]; l.push({}); return this.actor.update({ [`system.${g}`]: l }); },
-      quitarFila(ev, el) { const g = el.dataset.g, l = this.actor.toObject().system[g]; l.splice(el.dataset.i, 1); return this.actor.update({ [`system.${g}`]: l }); }
+      fila(ev, el) { const g = el.dataset.g, l = listaViva(this, `system.${g}`); l.push({}); return this.actor.update({ [`system.${g}`]: l }); },
+      quitarFila(ev, el) { const g = el.dataset.g, l = listaViva(this, `system.${g}`); l.splice(el.dataset.i, 1); return this.actor.update({ [`system.${g}`]: l }); }
     }
   };
   static PARTS = { hoja: { template: `${RUTA}/templates/monstruo.hbs`, scrollable: [""] } };
@@ -166,7 +169,7 @@ export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
   static PARTS = { hoja: { template: `${RUTA}/templates/objeto.hbs`, scrollable: [""] } };
   async _onRender(ctx, o) { await super._onRender(ctx, o); recordarAbiertos(this); aclarar(this.element.querySelector(".rc-lamina")); }
   _processFormData(ev, form, datos) {
-    const d = super._processFormData(ev, form, datos), s = d.system; if (!s) return d;
+    const d = delFormulario(this, super._processFormData(ev, form, datos)), s = d.system; if (!s) return d;
     for (const g of ["skills", "clears"]) if (s[g] && !Array.isArray(s[g])) s[g] = Object.keys(s[g]).filter(k => s[g][k]);
     return d;
   }
