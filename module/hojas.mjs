@@ -103,7 +103,7 @@ export class HojaAventurero extends HojaBase {
     return Object.assign(ctx, {
       clase: s.clase ? t(`Clase.${s.clase}`) : "", papel: s.role !== "adventurer" ? t(`Papel.${s.role}`) : "",
       sinCrear: !s.clase && !a.items.size, rasgos, frase: rasgos.map(r => r.v).filter(Boolean).join(", "), clases: mapa(Object.keys(C.CLASES), "Clase", "—"), papeles: mapa(C.ROLES, "Papel"),
-      muerto: a.statuses.has("dead"), llamas: Array.from({ length: Math.max(s.vigour.max, s.vigour.value) }, (_, i) => ({ n: i + 1, viva: i < s.vigour.value })), tragos: Array.from({ length: Math.max(s.mead.max, s.mead.value) }, (_, i) => i < s.mead.value),
+      muerto: a.statuses.has("dead"), llamas: Array.from({ length: Math.min(200, Math.max(s.vigour.max, s.vigour.value)) }, (_, i) => ({ n: i + 1, viva: i < s.vigour.value })), tragos: Array.from({ length: Math.min(200, Math.max(s.mead.max, s.mead.value)) }, (_, i) => i < s.mead.value),
       resPct: s.res.max ? Math.round(100 * Math.min(1, s.res.value / s.res.max)) : 0, armas: de("weapon").map(i => ({ ...ver(i), habs: activas.filter(h => h.id === i.id), dado: i.system.dmg.replace(/^1d/, "d"), ventaja: i.system.dual || i.system.bulky, alcance: i.system.range })), conjuros: de("spell").map(i => ({ ...ver(i), dado: i.system.dmg.replace(/^1d/, "d"), forma: t(i.system.scroll ? "Cualidad.scroll" : `Forma.${i.system.school}`) })),
       activas: activas.filter(h => !armas.has(h.id)), reacciones: [...["roll", "withdraw"].map(k => habilidad({ k })), ...todas.filter(h => h.reaccion)],
       resLarga: Math.max(s.res.value, s.res.max) > 9, encuadre: C.encuadre(a.img), vitrina, sinHueco, claves: a.items.filter(i => i.system.key).length > 1, pocaRes: s.res.max > 0 && s.res.value <= s.res.max / 3

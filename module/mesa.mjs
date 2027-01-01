@@ -66,7 +66,7 @@ export class Mesa extends foundry.applications.api.HandlebarsApplicationMixin(fo
     return {
       dj, p: { [this.p]: true }, pestanas: (dj ? ["grupo", "descenso", "oraculo"] : ["oraculo"]).map(k => ({ k, label: t(`Mesa.${k}`), sel: k === this.p })),
       grupo: aventureros().map(a => ({ uuid: a.uuid, name: a.name, img: a.img, s: a.system, clase: a.system.clase ? t(`Clase.${a.system.clase}`) : "", muerto: a.statuses.has("dead"), pct: a.system.res.max ? Math.round(100 * a.system.res.value / a.system.res.max) : 0, estados: Object.keys(C.ESTADOS).filter(k => k !== "dead" && a.statuses.has(k)).map(k => ({ img: C.icono(`estado-${k}`), n: t(`Estado.${k}`) })) })),
-      d: d.lugar ? { ...d, nombre: t(`Lugar.${d.lugar}`), texto: tx(OBJETIVOS[d.lugar][d.objetivo]), [d.estado]: true, zonas: Array.from({ length: d.tam }, (_, i) => i < d.tam - d.quedan), registro: d.registro.map(x => ({ ...x, label: t(["objetivo", "pista", "reves"].includes(x.tipo) ? "Resolucion.titulo" : `Encuentro.${x.tipo}`) })) } : null,
+      d: d.lugar ? { ...d, nombre: t(`Lugar.${d.lugar}`), texto: tx(OBJETIVOS[d.lugar][d.objetivo]), [d.estado]: true, zonas: Array.from({ length: Math.min(200, d.tam) }, (_, i) => i < d.tam - d.quedan), registro: d.registro.map(x => ({ ...x, label: t(["objetivo", "pista", "reves"].includes(x.tipo) ? "Resolucion.titulo" : `Encuentro.${x.tipo}`) })) } : null,
       lugares: { "": t("Descenso.azar"), ...Object.fromEntries(C.LUGARES.map(([k]) => [k, t(`Lugar.${k}`)])) }
     };
   }
