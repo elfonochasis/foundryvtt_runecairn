@@ -1,5 +1,8 @@
 // Tablas del manual, cada texto en [inglés, español].
-export const tx = par => (Array.isArray(par) ? par[game.i18n.lang === "es" ? 1 : 0] : par);
+/** Hash del texto español de un par [español, inglés]: su clave es «RC.Par.<hash>» en lang/*.json. */
+const hashPar = s => { let h = 0x811c9dc5; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); };
+const parTraducido = p => { const k = `RC.Par.${hashPar(p[1])}`; return globalThis.game?.i18n?.has?.(k, false) ? game.i18n.localize(k) : null; };
+export const tx = par => (Array.isArray(par) && parTraducido(par)) || (Array.isArray(par) ? par[game.i18n.lang === "es" ? 1 : 0] : par);
 
 /** Nombres (d100) y rasgos (d10), páginas 82 y 83 de Wardensaga. */
 export const NOMBRES = ["Åge", "Alvar", "Anna", "Anri", "Ari", "Arne", "Arnkatla", "Åse", "Astrid", "Auður", "Birger", "Bjørn", "Bo", "Bodil", "Darri", "Edda", "Einar", "Emil", "Erik", "Estrid", "Flóki", "Flosi", "Freyja", "Frida", "Frode", "Funi", "Gertrud", "Gorm", "Gro", "Guðmundr", "Guðrún", "Gunhild", "Gunnar", "Halfdan", "Hallbera", "Harald", "Harpa", "Hekla", "Helgi", "Hilda", "Hilmir", "Hrefna", "Inga", "Ingibjörg", "Ingólfur", "Jóhanna", "Jón", "Kaðlín", "Kåre", "Karitas", "Katla", "Ketill", "Knud", "Kristín", "Kristján", "Leif", "Lind", "Liv", "Logi", "Lukka", "Magnús", "Margrét", "María", "Njal", "Nói", "Ødger", "Ólafur", "Orri", "Randi", "Revna", "Roar", "Rune", "Saga", "Salvar", "Sif", "Sigmar", "Signe", "Sigrid", "Sigríður", "Sigrún", "Skarde", "Stefán", "Sten", "Sune", "Sunna", "Svend", "Thurid", "Þuríður", "Thyra", "Toke", "Tora", "Torsten", "Tove", "Troels", "Trygve", "Ulfhild", "Valgerður", "Vilmar", "Von", "Yrsa"];

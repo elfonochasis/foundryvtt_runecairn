@@ -24,6 +24,8 @@ Cada commit en `main` publica una versión nueva y Foundry avisa de la actualiza
 
 **[Guía de uso](docs/wiki/Home.md):** primera partida, hoja, combate, panel del Guardián y ajustes.
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_runecairn/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## La hoja
 
 - **Clic** tira al momento; **Mayús+clic** abre las opciones (ventaja, desventaja, ignorar la Defensa).
@@ -79,6 +81,10 @@ La aventura *Beneath the Broken Sword* no va incluida: no he encontrado una lice
 ## Errores y otros sistemas
 
 En la pestaña de ajustes de Foundry, **Soporte y comunidad** abre una incidencia con el diagnóstico ya escrito y enseña el resto de sistemas. También en [Incidencias](https://github.com/elfonochasis/foundryvtt_runecairn/issues) y en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_runecairn/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Licencias
 

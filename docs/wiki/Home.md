@@ -2,6 +2,8 @@
 
 Sistema no oficial para jugar a *Runecairn*, de Colin Le Sueur, en Foundry VTT 14 y 13. La interfaz y los compendios están en español e inglés.
 
+Esta wiki explica **cómo funciona en Foundry VTT**: dónde está cada cosa, qué hace solo y cómo se configura. Las reglas del juego no se explican aquí: para eso están los manuales, que hacen falta para jugar.
+
 ![Hoja de Aventurero](https://raw.githubusercontent.com/elfonochasis/foundryvtt_runecairn/main/docs/capturas/hoja.jpg)
 
 **Manifiesto para instalar:**
@@ -36,3 +38,4 @@ Esta wiki explica cómo se usa el sistema. Las reglas del juego están en el man
 - [Qué hace solo el sistema](Automatizaciones.md)
 - [Dudas del manual y cómo se resuelven](Dudas-del-manual.md)
 - [Problemas frecuentes y cómo avisar de un error](Problemas-frecuentes.md)
+- [Traducir](Traducir.md)

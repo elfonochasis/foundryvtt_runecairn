@@ -13,3 +13,4 @@
 - [Automatizaciones](Automatizaciones.md)
 - [Dudas del manual](Dudas-del-manual.md)
 - [Problemas frecuentes](Problemas-frecuentes.md)
+- [Traducir](Traducir.md)
